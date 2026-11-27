@@ -1,0 +1,15 @@
+{
+  "name": "tadagbe-policy-manager",
+  "version": "0.1.0",
+  "description": "Tadagbé Policy Manager — gestion technique des contrats, tarification, coassurance et génération de polices (prototype V1).",
+  "private": true,
+  "main": "server.js",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "start:prod": "node --disable-warning=ExperimentalWarning -e \"process.env.TPM_ENV='production';require('./server.js')\"",
+    "test": "node --disable-warning=ExperimentalWarning --test tests/*.test.js"
+  },
+  "dependencies": { "pdfkit": "0.15.0" },
+  "license": "UNLICENSED"
+}
