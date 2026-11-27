@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tadagbé Policy Manager</title>
+<meta name="description" content="Gestion technique des contrats d'assurance, tarification, coassurance et génération de polices — Tadagbé (courtier).">
+<meta name="theme-color" content="#0f5c4d">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Policy Manager">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div id="env"></div>
+<div id="app"><div class="chargement">Chargement…</div></div>
+<div id="modal" class="modal" hidden><div class="modal-box" role="dialog" aria-modal="true"><div class="modal-head"><h2 id="modal-titre"></h2><button type="button" class="ghost" data-act="fermer-modal" aria-label="Fermer">✕</button></div><div id="modal-corps" class="modal-corps"></div><div id="modal-pied" class="modal-pied"></div></div></div>
+<div id="toast" class="toast" hidden></div>
+<script src="/core/format.js"></script>
+<script src="/core/branches.js"></script>
+<script src="/core/calcul.js"></script>
+<script src="/core/coassurance.js"></script>
+<script src="/core/workflow.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

@@ -54,7 +54,7 @@ r("GET", "/api/alertes", "dossiers.lire", u => u.role === "partenaire" ? [] : S.
 
 r("GET", "/api/dossiers", "dossiers.lire", u => S.dossiersListe(u));
 r("POST", "/api/dossiers", "dossiers.ecrire", (u, b) => ({ id: S.creerDossier(u, b) }));
-r("GET", "/api/dossiers/:id", "dossiers.lire", (u, b, p) => { S.accesDossier(u, +p.id); const d = S.dossier(+p.id, u); return u.role === "partenaire" ? S.vuePartenaire(d, u.compagnie_id) : peut(u.role, "commissions.voir") ? d : d; });
+r("GET", "/api/dossiers/:id", "dossiers.lire", (u, b, p) => { S.accesDossier(u, +p.id); const d = S.dossier(+p.id, u); return u.role === "partenaire" ? S.vuePartenaire(d, u.compagnie_id) : d; });
 r("PUT", "/api/dossiers/:id", "dossiers.ecrire", (u, b, p) => { S.modifierDossier(u, +p.id, b); return S.dossier(+p.id, u); });
 r("POST", "/api/dossiers/:id/sites", "dossiers.ecrire", (u, b, p) => ({ id: S.enregistrerSite(u, +p.id, null, b) }));
 r("PUT", "/api/dossiers/:id/sites/:sid", "dossiers.ecrire", (u, b, p) => ({ id: S.enregistrerSite(u, +p.id, +p.sid, b) }));

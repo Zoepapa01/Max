@@ -7,6 +7,9 @@ Prototype de CRM pour un cabinet de courtage en assurance au Bénin : annuaire d
 - Fond de carte : `app/public/benin-geo.json` (frontières Natural Earth, domaine public).
 - Tests de bout en bout : `node app/tests/e2e.js <node_modules contenant leaflet, xlsx, jspdf, jspdf-autotable>` (Playwright, base simulée par `tests/mock-claude.js`).
 
+## Module Tadagbé Policy Manager
+Gestion technique des contrats, tarification, coassurance et génération de polices : voir [`policy-manager/README.md`](policy-manager/README.md).
+
 ## Données
 Base partagée de l'artifact (collections `entreprises` publique ; `prospects`, `activites`, `dossiers`, `audit`, `meta` réservées aux commerciaux ; `config` modifiable par les administrateurs ; `sauvegardes` réservée aux administrateurs). Les règles d'accès sont appliquées par la base.
 
