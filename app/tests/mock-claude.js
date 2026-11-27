@@ -4,7 +4,7 @@
   const KEY = "mock:store"; const role = localStorage.getItem("mock:role") || "admin";
   const load = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } };
   let store = load(); const save = () => localStorage.setItem(KEY, JSON.stringify(store));
-  const CONF = ["prospects", "activites", "dossiers", "audit"]; const ADMIN = ["config", "sauvegardes"];
+  const CONF = ["prospects", "activites", "dossiers", "audit", "sites", "photos", "meta"]; const ADMIN = ["config", "sauvegardes"];
   const canRead = col => !(role === "lecture" && CONF.includes(col)) && !(col === "sauvegardes" && role !== "admin");
   const canWrite = col => role !== "lecture" && !(ADMIN.includes(col) && role !== "admin");
   const listeners = new Set(); const notify = () => setTimeout(() => listeners.forEach(f => f()), 5);

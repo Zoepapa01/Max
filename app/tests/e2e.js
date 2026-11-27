@@ -12,7 +12,7 @@ let pass = 0, fail = 0; const ok = (c, m) => { if (c) { pass++; console.log("  �
   await ctx.route("https://fonts.googleapis.com/**", r => r.fulfill({ body: "", contentType: "text/css" }));
   await ctx.addInitScript({ path: path.join(__dirname, "mock-claude.js") });
   const page = await ctx.newPage(); const errors = [];
-  page.on("pageerror", e => errors.push(e.message)); page.on("console", m => { if (m.type() === "error") errors.push(m.text()); });
+  page.on("pageerror", e => errors.push(e.message + " | " + (e.stack || "").split("\n").slice(1, 4).join(" "))); page.on("console", m => { if (m.type() === "error") errors.push(m.text()); });
   const URL = "http://localhost:8765/test.html";
   await page.goto(URL); await page.evaluate(() => { localStorage.clear(); localStorage.setItem("mock:role", "admin"); }); await page.goto(URL + "#annuaire");
   await page.waitForSelector("text=L'annuaire est vide");
@@ -136,6 +136,42 @@ let pass = 0, fail = 0; const ok = (c, m) => { if (c) { pass++; console.log("  �
   await page.goto(URL + "#prospection"); await page.waitForSelector(".board"); await page.screenshot({ path: path.join(SHOTS, "shot-pipeline.png") });
   await page.goto(URL + "#dossier-" + dosId); await page.waitForSelector("text=Contrat souscrit (Module 5)"); await page.click("[data-act=pdf-dossier]"); await page.waitForTimeout(500);
   ok((await page.evaluate(() => window.__downloads.length)) >= 4, "synthèse PDF du dossier produite");
+
+
+  console.log("Dossier client (kit)");
+  await page.goto(URL + "#fiche-" + alphaId); await page.click("[data-act=new-site]"); await page.click("#ns-ok"); await page.waitForSelector("#kit-step");
+  ok((await page.inputValue("#k_client_raisonIfu")).includes("3202400000001"), "raison sociale et IFU repris de la fiche");
+  await page.fill("#k_client_batiments", "Entrepôt 1 200 m², charpente métallique");
+  await page.click("[data-act=kit-step][data-s=biens]"); await page.click("[data-act=kit-row-add][data-t=biens]");
+  ok((await page.inputValue("#k_biens_0_code")) === "B-01", "code bien attribué automatiquement");
+  await page.fill("#k_biens_0_description", "Chariot élévateur"); await page.fill("#k_biens_0_qte", "2"); await page.fill("#k_biens_0_pu", "12500000"); await page.fill("#k_biens_0_source", "Facture 2025");
+  ok((await page.textContent("[data-calc='biens.0.total']")).replace(/\s/g, "") === "25000000", "valeur totale = quantité × valeur unitaire");
+  await page.click("[data-act=kit-step][data-s=capitaux]"); await page.click("[data-act=kit-cap-from-biens]"); await page.click("[data-act=kit-cap-pe]");
+  ok((await page.textContent("[data-calc='capitaux.0.inventaire']")).replace(/\s/g, "") === "25000000", "valeur d'inventaire reprise dans les capitaux");
+  await page.fill("#k_capitaux_0_propose", "30000000");
+  ok((await page.textContent("[data-calc='capitaux.0.ecart']")).replace(/\s/g, "") === "+5000000" && await page.isVisible("text=écart de"), "écart calculé et signalé tant qu'il n'est pas justifié");
+  await page.fill("#k_capitaux_1_propose", "40000000");
+  await page.click("[data-act=kit-step][data-s=consultation]"); await page.click("[data-act=kit-dem-from-cap]");
+  ok((await page.textContent("[data-calc='demandes.0.capital']")).replace(/\s/g, "") === "30000000", "capital proposé repris dans la demande de cotation");
+  await page.click("[data-act=kit-step][data-s=visite]");
+  await page.fill("#k_visite_constats_0_constat", "Absence de mur coupe-feu"); await page.selectOption("#k_visite_constats_0_priorite", "Élevée");
+  await page.setInputFiles("input[data-photo-for='C-01']", path.join(SHOTS, "shot-mobile.png")); await page.waitForTimeout(800);
+  ok(await page.locator("[data-photos='C-01'] img").count() === 1, "photo compressée et rattachée au constat");
+  await page.click("[data-act=kit-step][data-s=offres]");
+  await page.click("[data-act=kit-row-add][data-t=synthese]"); await page.fill("#k_offres_synthese_0_assureur", "Assureur A"); await page.fill("#k_offres_synthese_0_prime", "900000");
+  await page.click("[data-act=kit-row-add][data-t=synthese]"); await page.fill("#k_offres_synthese_1_assureur", "Assureur B"); await page.fill("#k_offres_synthese_1_prime", "750000");
+  await page.click("[data-act=kit-det-fill]"); await page.waitForTimeout(200);
+  ok(await page.locator("text=Comparatif par garantie").count() === 1 && await page.isVisible("text=la moins chère"), "comparatif par garantie et meilleure offre");
+  await page.waitForTimeout(1800);
+  ok((await page.textContent("#kit-save")).startsWith("Enregistré"), "enregistrement automatique");
+  await page.click("[data-act=kit-pdf]"); await page.click("[data-act=kit-xlsx]"); await page.waitForTimeout(800);
+  const kd = await page.evaluate(() => window.__downloads.map(d => d.filename));
+  ok(kd.some(f => /SDT-001_dossier\.pdf$/.test(f)) && kd.some(f => /SDT-001_.*\.xlsx$/.test(f)), "dossier PDF (avec photos) et export Excel");
+  await page.screenshot({ path: path.join(SHOTS, "shot-kit-offres.png") });
+  await page.reload(); await page.waitForSelector("#kit-step");
+  await page.click("[data-act=kit-step][data-s=client]");
+  ok((await page.inputValue("#k_client_batiments")).startsWith("Entrepôt 1 200"), "dossier client relu depuis la base après rechargement");
+  await page.click("[data-act=kit-step][data-s=capitaux]"); await page.screenshot({ path: path.join(SHOTS, "shot-kit-capitaux.png") });
 
   console.log("Droits : lecture seule");
   await page.evaluate(() => localStorage.setItem("mock:role", "lecture")); await page.goto(URL + "#annuaire"); await page.reload(); await page.waitForSelector("#ann-count");

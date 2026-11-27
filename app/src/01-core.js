@@ -3,7 +3,7 @@
    Tadagbé Business CRM — noyau : référentiels, utilitaires, données
    ===================================================================== */
 
-const APP_VERSION = "0.1.0";
+const APP_VERSION = "0.2.0";
 
 /* ---------- Référentiels ---------- */
 const STATUTS = [
@@ -149,9 +149,9 @@ const S = {
   ready: false, dbMissing: false,
   me: { id: null, name: "", avatarUrl: "", isOwner: false, canEdit: false },
   isAdmin: false, canWrite: false, readOnlyForced: false,
-  entreprises: new Map(), prospects: new Map(), activites: new Map(), dossiers: new Map(),
+  entreprises: new Map(), prospects: new Map(), activites: new Map(), dossiers: new Map(), sites: new Map(),
   audit: [], params: { ...PARAMS_DEFAUT }, ignores: new Set(), sauvegardes: [],
-  loaded: { entreprises: false, prospects: false, activites: false, dossiers: false },
+  loaded: { entreprises: false, prospects: false, activites: false, dossiers: false, sites: false },
   profiles: {}, slowNote: false,
   route: { view: "tableau", arg: null },
   f: ls("filtres") || { q: "", ville: "", secteur: "", statut: "", source: "", mine: false, optout: "" },
@@ -239,6 +239,7 @@ function subscribe() {
   db.collection("prospects").onSnapshot(into("prospects"), onErr("prospects"));
   db.collection("activites").orderBy("date", "desc").limit(1000).onSnapshot(into("activites"), onErr("activites"));
   db.collection("dossiers").onSnapshot(into("dossiers"), onErr("dossiers"));
+  db.collection("sites").onSnapshot(into("sites"), onErr("sites"));
   db.collection("audit").orderBy("ts", "desc").limit(300).onSnapshot(s => { S.audit = s.docs.map(d => ({ ...d.data(), id: d.id })); scheduleRender(); }, () => {});
   db.doc("config/parametres").onSnapshot(s => { S.params = { ...PARAMS_DEFAUT, ...(s.exists ? s.data() : {}) }; scheduleRender(); }, () => {});
   db.doc("meta/doublons").onSnapshot(s => { S.ignores = new Set((s.exists && s.data().ignores) || []); scheduleRender(); }, () => {});

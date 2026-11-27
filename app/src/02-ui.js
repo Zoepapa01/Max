@@ -6,6 +6,7 @@ const ICONS = {
   annuaire: '<path d="M4 4h12a2 2 0 0 1 2 2v14H6a2 2 0 0 1-2-2V4zm4 4v2h6V8H8zm0 4v2h6v-2H8zM20 6h1v14h-1z"/>',
   prospection: '<path d="M3 4h4v16H3zM10 4h4v11h-4zM17 4h4v7h-4z"/>',
   agenda: '<path d="M7 2v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2V2h-2v2H9V2H7zm-2 8h14v10H5V10zm2 2v3h3v-3H7z"/>',
+  kit: '<path d="M6 2h9l5 5v15H6V2zm8 1.5V8h4.5L14 3.5zM9 11v2h8v-2H9zm0 4v2h8v-2H9zM3 6h2v16h12v2H3V6z"/>',
   dossiers: '<path d="M4 4h6l2 2h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1zm4 7v2h8v-2H8z"/>',
   doublons: '<path d="M8 3h11a2 2 0 0 1 2 2v11h-2V5H8V3zM3 8a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8z"/>',
   import: '<path d="M11 3h2v9l3-3 1.4 1.4L12 15.8l-5.4-5.4L8 9l3 3V3zM4 17h16v4H4z"/>',
@@ -15,14 +16,14 @@ const ICONS = {
 const NAV = [
   { g: "Pilotage" }, { k: "tableau", l: "Tableau de bord" },
   { g: "Prospection" }, { k: "annuaire", l: "Annuaire des entreprises" }, { k: "prospection", l: "Pipeline commercial" }, { k: "agenda", l: "Agenda et rappels", count: true },
-  { g: "Assurance" }, { k: "dossiers", l: "Dossiers d'assurance" },
+  { g: "Assurance" }, { k: "kit", l: "Dossiers clients" }, { k: "dossiers", l: "Dossiers d'assurance" },
   { g: "Données" }, { k: "doublons", l: "Doublons" }, { k: "import", l: "Importer des données" }, { k: "admin", l: "Administration" }, { k: "feuille", l: "Feuille de route" },
 ];
 
 function renderNav() {
   const alerts = rappels().filter(r => r.alerte).length;
   $("#nav").innerHTML = NAV.map(n => n.g ? `<div class="nav-group">${esc(n.g)}</div>` :
-    `<a href="#${n.k}" ${S.route.view === n.k || (n.k === "annuaire" && S.route.view === "fiche") || (n.k === "dossiers" && S.route.view === "dossier") ? 'aria-current="page"' : ""}><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">${ICONS[n.k]}</svg>${esc(n.l)}${n.count && alerts && S.canWrite ? `<span class="count">${alerts}</span>` : ""}</a>`).join("");
+    `<a href="#${n.k}" ${S.route.view === n.k || (n.k === "annuaire" && S.route.view === "fiche") || (n.k === "dossiers" && S.route.view === "dossier") || (n.k === "kit" && S.route.view === "site") ? 'aria-current="page"' : ""}><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">${ICONS[n.k]}</svg>${esc(n.l)}${n.count && alerts && S.canWrite ? `<span class="count">${alerts}</span>` : ""}</a>`).join("");
   const role = S.isAdmin ? "Administrateur" : S.canWrite ? "Commercial" : "Lecture seule";
   $("#side-foot").innerHTML = `${S.me.id ? `<div class="who">${S.me.avatarUrl ? `<img src="${esc(S.me.avatarUrl)}" alt="">` : ""}<div><div>${esc(S.me.name || "Utilisateur connecté")}</div><div class="small" style="color:var(--side-fg-2)">${role}</div></div></div>` : `<div>${role}</div>`}<div>Version ${APP_VERSION} · prototype</div>`;
 }
@@ -30,7 +31,7 @@ function renderNav() {
 /* ---------- Routeur ---------- */
 function parseHash() {
   const h = (location.hash || "").slice(1);
-  const m = h.match(/^(fiche|dossier)-([A-Za-z0-9_-]+)$/);
+  const m = h.match(/^(fiche|dossier|site)-([A-Za-z0-9_-]+)$/);
   if (m) return { view: m[1], arg: m[2] };
   return { view: NAV.some(n => n.k === h) ? h : "tableau", arg: null };
 }
@@ -52,6 +53,7 @@ function render(full) {
   const sel = fid && "selectionStart" in ae ? [ae.selectionStart, ae.selectionEnd] : null;
   if (!full && S.route.view === "annuaire" && S.annuaireMode === "carte" && mapState.map) { updateAnnuaireCounts(); refreshMap(); return; }
   const v = VIEWS[S.route.view] || VIEWS.tableau;
+  if (!full && v.noAuto && $("#kit-step")) return; // saisie en cours : pas de rafraîchissement
   main.innerHTML = banners() + v(S.route.arg);
   if (v.after) v.after(S.route.arg);
   if (fid) { const el = document.getElementById(fid); if (el) { el.focus(); if (sel && el.setSelectionRange) try { el.setSelectionRange(sel[0], sel[1]); } catch (e) {} } }
