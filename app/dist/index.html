@@ -1,0 +1,1745 @@
+<title>Tadagbé Business CRM</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+ .leaflet-pane,.leaflet-tile,.leaflet-marker-icon,.leaflet-marker-shadow,.leaflet-tile-container,.leaflet-pane > svg,.leaflet-pane > canvas,.leaflet-zoom-box,.leaflet-image-layer,.leaflet-layer{position:absolute;left:0;top:0;}.leaflet-container{overflow:hidden;}.leaflet-tile,.leaflet-marker-icon,.leaflet-marker-shadow{-webkit-user-select:none;-moz-user-select:none;user-select:none;-webkit-user-drag:none;}.leaflet-tile::selection{background:transparent;}.leaflet-safari .leaflet-tile{image-rendering:-webkit-optimize-contrast;}.leaflet-safari .leaflet-tile-container{width:1600px;height:1600px;-webkit-transform-origin:0 0;}.leaflet-marker-icon,.leaflet-marker-shadow{display:block;}.leaflet-container .leaflet-overlay-pane svg{max-width:none !important;max-height:none !important;}.leaflet-container .leaflet-marker-pane img,.leaflet-container .leaflet-shadow-pane img,.leaflet-container .leaflet-tile-pane img,.leaflet-container img.leaflet-image-layer,.leaflet-container .leaflet-tile{max-width:none !important;max-height:none !important;width:auto;padding:0;}.leaflet-container img.leaflet-tile{mix-blend-mode:plus-lighter;}.leaflet-container.leaflet-touch-zoom{-ms-touch-action:pan-x pan-y;touch-action:pan-x pan-y;}.leaflet-container.leaflet-touch-drag{-ms-touch-action:pinch-zoom;touch-action:none;touch-action:pinch-zoom;}.leaflet-container.leaflet-touch-drag.leaflet-touch-zoom{-ms-touch-action:none;touch-action:none;}.leaflet-container{-webkit-tap-highlight-color:transparent;}.leaflet-container a{-webkit-tap-highlight-color:rgba(51,181,229,0.4);}.leaflet-tile{filter:inherit;visibility:hidden;}.leaflet-tile-loaded{visibility:inherit;}.leaflet-zoom-box{width:0;height:0;-moz-box-sizing:border-box;box-sizing:border-box;z-index:800;}.leaflet-overlay-pane svg{-moz-user-select:none;}.leaflet-pane{z-index:400;}.leaflet-tile-pane{z-index:200;}.leaflet-overlay-pane{z-index:400;}.leaflet-shadow-pane{z-index:500;}.leaflet-marker-pane{z-index:600;}.leaflet-tooltip-pane{z-index:650;}.leaflet-popup-pane{z-index:700;}.leaflet-map-pane canvas{z-index:100;}.leaflet-map-pane svg{z-index:200;}.leaflet-vml-shape{width:1px;height:1px;}.lvml{behavior:url(#default#VML);display:inline-block;position:absolute;}.leaflet-control{position:relative;z-index:800;pointer-events:visiblePainted;pointer-events:auto;}.leaflet-top,.leaflet-bottom{position:absolute;z-index:1000;pointer-events:none;}.leaflet-top{top:0;}.leaflet-right{right:0;}.leaflet-bottom{bottom:0;}.leaflet-left{left:0;}.leaflet-control{float:left;clear:both;}.leaflet-right .leaflet-control{float:right;}.leaflet-top .leaflet-control{margin-top:10px;}.leaflet-bottom .leaflet-control{margin-bottom:10px;}.leaflet-left .leaflet-control{margin-left:10px;}.leaflet-right .leaflet-control{margin-right:10px;}.leaflet-fade-anim .leaflet-popup{opacity:0;-webkit-transition:opacity 0.2s linear;-moz-transition:opacity 0.2s linear;transition:opacity 0.2s linear;}.leaflet-fade-anim .leaflet-map-pane .leaflet-popup{opacity:1;}.leaflet-zoom-animated{-webkit-transform-origin:0 0;-ms-transform-origin:0 0;transform-origin:0 0;}svg.leaflet-zoom-animated{will-change:transform;}.leaflet-zoom-anim .leaflet-zoom-animated{-webkit-transition:-webkit-transform 0.25s cubic-bezier(0,0,0.25,1);-moz-transition:-moz-transform 0.25s cubic-bezier(0,0,0.25,1);transition:transform 0.25s cubic-bezier(0,0,0.25,1);}.leaflet-zoom-anim .leaflet-tile,.leaflet-pan-anim .leaflet-tile{-webkit-transition:none;-moz-transition:none;transition:none;}.leaflet-zoom-anim .leaflet-zoom-hide{visibility:hidden;}.leaflet-interactive{cursor:pointer;}.leaflet-grab{cursor:-webkit-grab;cursor:-moz-grab;cursor:grab;}.leaflet-crosshair,.leaflet-crosshair .leaflet-interactive{cursor:crosshair;}.leaflet-popup-pane,.leaflet-control{cursor:auto;}.leaflet-dragging .leaflet-grab,.leaflet-dragging .leaflet-grab .leaflet-interactive,.leaflet-dragging .leaflet-marker-draggable{cursor:move;cursor:-webkit-grabbing;cursor:-moz-grabbing;cursor:grabbing;}.leaflet-marker-icon,.leaflet-marker-shadow,.leaflet-image-layer,.leaflet-pane > svg path,.leaflet-tile-container{pointer-events:none;}.leaflet-marker-icon.leaflet-interactive,.leaflet-image-layer.leaflet-interactive,.leaflet-pane > svg path.leaflet-interactive,svg.leaflet-image-layer.leaflet-interactive path{pointer-events:visiblePainted;pointer-events:auto;}.leaflet-container{background:#ddd;outline-offset:1px;}.leaflet-container a{color:#0078A8;}.leaflet-zoom-box{border:2px dotted #38f;background:rgba(255,255,255,0.5);}.leaflet-container{font-family:"Helvetica Neue",Arial,Helvetica,sans-serif;font-size:12px;font-size:0.75rem;line-height:1.5;}.leaflet-bar{box-shadow:0 1px 5px rgba(0,0,0,0.65);border-radius:4px;}.leaflet-bar a{background-color:#fff;border-bottom:1px solid #ccc;width:26px;height:26px;line-height:26px;display:block;text-align:center;text-decoration:none;color:black;}.leaflet-bar a,.leaflet-control-layers-toggle{background-position:50% 50%;background-repeat:no-repeat;display:block;}.leaflet-bar a:hover,.leaflet-bar a:focus{background-color:#f4f4f4;}.leaflet-bar a:first-child{border-top-left-radius:4px;border-top-right-radius:4px;}.leaflet-bar a:last-child{border-bottom-left-radius:4px;border-bottom-right-radius:4px;border-bottom:none;}.leaflet-bar a.leaflet-disabled{cursor:default;background-color:#f4f4f4;color:#bbb;}.leaflet-touch .leaflet-bar a{width:30px;height:30px;line-height:30px;}.leaflet-touch .leaflet-bar a:first-child{border-top-left-radius:2px;border-top-right-radius:2px;}.leaflet-touch .leaflet-bar a:last-child{border-bottom-left-radius:2px;border-bottom-right-radius:2px;}.leaflet-control-zoom-in,.leaflet-control-zoom-out{font:bold 18px 'Lucida Console',Monaco,monospace;text-indent:1px;}.leaflet-touch .leaflet-control-zoom-in,.leaflet-touch .leaflet-control-zoom-out{font-size:22px;}.leaflet-control-layers{box-shadow:0 1px 5px rgba(0,0,0,0.4);background:#fff;border-radius:5px;}.leaflet-control-layers-toggle{background-image:url(images/layers.png);width:36px;height:36px;}.leaflet-retina .leaflet-control-layers-toggle{background-image:url(images/layers-2x.png);background-size:26px 26px;}.leaflet-touch .leaflet-control-layers-toggle{width:44px;height:44px;}.leaflet-control-layers .leaflet-control-layers-list,.leaflet-control-layers-expanded .leaflet-control-layers-toggle{display:none;}.leaflet-control-layers-expanded .leaflet-control-layers-list{display:block;position:relative;}.leaflet-control-layers-expanded{padding:6px 10px 6px 6px;color:#333;background:#fff;}.leaflet-control-layers-scrollbar{overflow-y:scroll;overflow-x:hidden;padding-right:5px;}.leaflet-control-layers-selector{margin-top:2px;position:relative;top:1px;}.leaflet-control-layers label{display:block;font-size:13px;font-size:1.08333em;}.leaflet-control-layers-separator{height:0;border-top:1px solid #ddd;margin:5px -10px 5px -6px;}.leaflet-default-icon-path{background-image:url(images/marker-icon.png);}.leaflet-container .leaflet-control-attribution{background:#fff;background:rgba(255,255,255,0.8);margin:0;}.leaflet-control-attribution,.leaflet-control-scale-line{padding:0 5px;color:#333;line-height:1.4;}.leaflet-control-attribution a{text-decoration:none;}.leaflet-control-attribution a:hover,.leaflet-control-attribution a:focus{text-decoration:underline;}.leaflet-attribution-flag{display:inline !important;vertical-align:baseline !important;width:1em;height:0.6669em;}.leaflet-left .leaflet-control-scale{margin-left:5px;}.leaflet-bottom .leaflet-control-scale{margin-bottom:5px;}.leaflet-control-scale-line{border:2px solid #777;border-top:none;line-height:1.1;padding:2px 5px 1px;white-space:nowrap;-moz-box-sizing:border-box;box-sizing:border-box;background:rgba(255,255,255,0.8);text-shadow:1px 1px #fff;}.leaflet-control-scale-line:not(:first-child){border-top:2px solid #777;border-bottom:none;margin-top:-2px;}.leaflet-control-scale-line:not(:first-child):not(:last-child){border-bottom:2px solid #777;}.leaflet-touch .leaflet-control-attribution,.leaflet-touch .leaflet-control-layers,.leaflet-touch .leaflet-bar{box-shadow:none;}.leaflet-touch .leaflet-control-layers,.leaflet-touch .leaflet-bar{border:2px solid rgba(0,0,0,0.2);background-clip:padding-box;}.leaflet-popup{position:absolute;text-align:center;margin-bottom:20px;}.leaflet-popup-content-wrapper{padding:1px;text-align:left;border-radius:12px;}.leaflet-popup-content{margin:13px 24px 13px 20px;line-height:1.3;font-size:13px;font-size:1.08333em;min-height:1px;}.leaflet-popup-content p{margin:17px 0;margin:1.3em 0;}.leaflet-popup-tip-container{width:40px;height:20px;position:absolute;left:50%;margin-top:-1px;margin-left:-20px;overflow:hidden;pointer-events:none;}.leaflet-popup-tip{width:17px;height:17px;padding:1px;margin:-10px auto 0;pointer-events:auto;-webkit-transform:rotate(45deg);-moz-transform:rotate(45deg);-ms-transform:rotate(45deg);transform:rotate(45deg);}.leaflet-popup-content-wrapper,.leaflet-popup-tip{background:white;color:#333;box-shadow:0 3px 14px rgba(0,0,0,0.4);}.leaflet-container a.leaflet-popup-close-button{position:absolute;top:0;right:0;border:none;text-align:center;width:24px;height:24px;font:16px/24px Tahoma,Verdana,sans-serif;color:#757575;text-decoration:none;background:transparent;}.leaflet-container a.leaflet-popup-close-button:hover,.leaflet-container a.leaflet-popup-close-button:focus{color:#585858;}.leaflet-popup-scrolled{overflow:auto;}.leaflet-oldie .leaflet-popup-content-wrapper{-ms-zoom:1;}.leaflet-oldie .leaflet-popup-tip{width:24px;margin:0 auto;-ms-filter:"progid:DXImageTransform.Microsoft.Matrix(M11=0.70710678,M12=0.70710678,M21=-0.70710678,M22=0.70710678)";filter:progid:DXImageTransform.Microsoft.Matrix(M11=0.70710678,M12=0.70710678,M21=-0.70710678,M22=0.70710678);}.leaflet-oldie .leaflet-control-zoom,.leaflet-oldie .leaflet-control-layers,.leaflet-oldie .leaflet-popup-content-wrapper,.leaflet-oldie .leaflet-popup-tip{border:1px solid #999;}.leaflet-div-icon{background:#fff;border:1px solid #666;}.leaflet-tooltip{position:absolute;padding:6px;background-color:#fff;border:1px solid #fff;border-radius:3px;color:#222;white-space:nowrap;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;pointer-events:none;box-shadow:0 1px 3px rgba(0,0,0,0.4);}.leaflet-tooltip.leaflet-interactive{cursor:pointer;pointer-events:auto;}.leaflet-tooltip-top:before,.leaflet-tooltip-bottom:before,.leaflet-tooltip-left:before,.leaflet-tooltip-right:before{position:absolute;pointer-events:none;border:6px solid transparent;background:transparent;content:"";}.leaflet-tooltip-bottom{margin-top:6px;}.leaflet-tooltip-top{margin-top:-6px;}.leaflet-tooltip-bottom:before,.leaflet-tooltip-top:before{left:50%;margin-left:-6px;}.leaflet-tooltip-top:before{bottom:0;margin-bottom:-12px;border-top-color:#fff;}.leaflet-tooltip-bottom:before{top:0;margin-top:-12px;margin-left:-6px;border-bottom-color:#fff;}.leaflet-tooltip-left{margin-left:-6px;}.leaflet-tooltip-right{margin-left:6px;}.leaflet-tooltip-left:before,.leaflet-tooltip-right:before{top:50%;margin-top:-6px;}.leaflet-tooltip-left:before{right:0;margin-right:-12px;border-left-color:#fff;}.leaflet-tooltip-right:before{left:0;margin-left:-12px;border-right-color:#fff;}@media print{.leaflet-control{-webkit-print-color-adjust:exact;print-color-adjust:exact;}}
+/* Mise en page : barre latérale fixe + zone de travail ; sur mobile, barre supérieure + menu déroulant.
+   Palette : bleu lagune (Nokoué) + ocre « terre de barre » en signal, neutres teintés de bleu-vert. */
+:root{
+  --bg:#f3f6f6; --surface:#ffffff; --surface-2:#eaf0f0; --line:#d5dfdf; --line-strong:#b6c6c6;
+  --fg:#14211f; --fg-2:#4a5c59; --fg-3:#73847f;
+  --accent:#0b5d57; --accent-2:#0e766e; --accent-soft:#d8ecea; --on-accent:#ffffff;
+  --ochre:#b8741a; --ochre-soft:#f6e7cf;
+  --ok:#2c7a3f; --ok-soft:#dcefe0; --warn:#a06200; --warn-soft:#fbecd2; --bad:#b3322b; --bad-soft:#f7dcda; --info:#2f5f9e; --info-soft:#dde7f6;
+  --side:#0d2e2b; --side-fg:#d6e6e3; --side-fg-2:#8fb0ab; --side-active:#174a45;
+  --shadow:0 1px 2px rgba(12,40,37,.06),0 4px 16px rgba(12,40,37,.06);
+  --f-display:"Sora","Segoe UI",system-ui,sans-serif;
+  --f-body:"Inter","Segoe UI",system-ui,-apple-system,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,"SFMono-Regular",Menlo,monospace;
+  --r:8px;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0c1514; --surface:#121e1d; --surface-2:#182826; --line:#243735; --line-strong:#33504c;
+  --fg:#e4eeec; --fg-2:#a9bcb8; --fg-3:#7f938f;
+  --accent:#4fb8ad; --accent-2:#6fcdc2; --accent-soft:#163a37; --on-accent:#06201d;
+  --ochre:#e0a24c; --ochre-soft:#3a2a12;
+  --ok:#6cc483; --ok-soft:#183322; --warn:#e7ad4f; --warn-soft:#3a2b10; --bad:#ef7c74; --bad-soft:#3d1a18; --info:#86ade6; --info-soft:#18273d;
+  --side:#08100f; --side-fg:#cfe0dd; --side-fg-2:#7e9a96; --side-active:#163532;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 4px 16px rgba(0,0,0,.25); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0c1514; --surface:#121e1d; --surface-2:#182826; --line:#243735; --line-strong:#33504c;
+  --fg:#e4eeec; --fg-2:#a9bcb8; --fg-3:#7f938f;
+  --accent:#4fb8ad; --accent-2:#6fcdc2; --accent-soft:#163a37; --on-accent:#06201d;
+  --ochre:#e0a24c; --ochre-soft:#3a2a12;
+  --ok:#6cc483; --ok-soft:#183322; --warn:#e7ad4f; --warn-soft:#3a2b10; --bad:#ef7c74; --bad-soft:#3d1a18; --info:#86ade6; --info-soft:#18273d;
+  --side:#08100f; --side-fg:#cfe0dd; --side-fg-2:#7e9a96; --side-active:#163532;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 4px 16px rgba(0,0,0,.25); color-scheme:dark}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{background:var(--bg);color:var(--fg);font-family:var(--f-body);font-size:14px;line-height:1.5}
+h1,h2,h3,h4{font-family:var(--f-display);margin:0;text-wrap:balance;letter-spacing:-.01em}
+h1{font-size:1.55rem;font-weight:600}
+h2{font-size:1.15rem;font-weight:600}
+h3{font-size:.98rem;font-weight:600}
+p{margin:0}
+a{color:var(--accent)}
+.mono{font-family:var(--f-mono);font-size:.92em}
+.num{font-variant-numeric:tabular-nums}
+.muted{color:var(--fg-2)}
+.small{font-size:.85rem}
+.eyebrow{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--fg-3);font-weight:600}
+
+/* Structure */
+.app{display:grid;grid-template-columns:232px 1fr;min-height:100%}
+.side{background:var(--side);color:var(--side-fg);display:flex;flex-direction:column;position:sticky;top:0;height:100vh;padding:18px 12px;gap:18px;overflow-y:auto}
+.brand{display:flex;gap:10px;align-items:center;padding:0 6px}
+.brand-mark{width:34px;height:34px;border-radius:8px;background:linear-gradient(135deg,var(--ochre),#8a4f0c);display:grid;place-items:center;font-family:var(--f-display);font-weight:700;color:#fff;font-size:15px;flex:none}
+.brand-name{font-family:var(--f-display);font-weight:600;font-size:.98rem;line-height:1.15}
+.brand-name small{display:block;font-family:var(--f-body);font-weight:400;font-size:.72rem;color:var(--side-fg-2)}
+.nav{display:flex;flex-direction:column;gap:2px}
+.nav-group{font-size:.68rem;letter-spacing:.09em;text-transform:uppercase;color:var(--side-fg-2);padding:12px 10px 4px;font-weight:600}
+.nav a{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:6px;color:var(--side-fg);text-decoration:none;font-size:.9rem}
+.nav a:hover{background:rgba(255,255,255,.05)}
+.nav a[aria-current="page"]{background:var(--side-active);color:#fff;box-shadow:inset 3px 0 0 var(--ochre)}
+.nav a .count{margin-left:auto;font-size:.72rem;background:var(--ochre);color:#1b1205;border-radius:10px;padding:0 7px;font-weight:600}
+.nav svg{width:17px;height:17px;flex:none;opacity:.85}
+.side-foot{margin-top:auto;font-size:.78rem;color:var(--side-fg-2);padding:0 6px;display:flex;flex-direction:column;gap:6px}
+.who{display:flex;align-items:center;gap:8px;color:var(--side-fg)}
+.who img{width:26px;height:26px;border-radius:50%}
+.mobile-bar{display:none}
+.main{min-width:0;padding-block:22px 60px;padding-left:max(28px,env(safe-area-inset-left,0px));padding-right:max(28px,env(safe-area-inset-right,0px));max-width:1440px;width:100%}
+.page-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:18px}
+.page-head .sub{color:var(--fg-2);margin-top:4px;max-width:70ch}
+.actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+
+/* Bandeau état */
+.banner{border-radius:var(--r);padding:10px 14px;margin-bottom:14px;display:flex;gap:10px;align-items:flex-start;font-size:.9rem;border:1px solid}
+.banner.info{background:var(--info-soft);border-color:transparent;color:var(--fg)}
+.banner.warn{background:var(--warn-soft);border-color:transparent}
+.banner.bad{background:var(--bad-soft);border-color:transparent}
+.banner b{font-weight:600}
+
+/* Boutons, champs */
+button,.btn{font:inherit;font-weight:500;border-radius:6px;border:1px solid var(--line-strong);background:var(--surface);color:var(--fg);padding:7px 12px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;line-height:1.3;text-decoration:none}
+button:hover{border-color:var(--accent)}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+button.primary{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+button.primary:hover{background:var(--accent-2)}
+button.danger{color:var(--bad);border-color:var(--bad)}
+button.ghost{border-color:transparent;background:transparent}
+button.ghost:hover{background:var(--surface-2)}
+button.sm{padding:4px 9px;font-size:.84rem}
+button:disabled{opacity:.5;cursor:not-allowed}
+label{display:flex;flex-direction:column;gap:4px;font-size:.82rem;color:var(--fg-2);font-weight:500;min-width:0}
+input,select,textarea{font:inherit;font-size:.92rem;color:var(--fg);background:var(--surface);border:1px solid var(--line-strong);border-radius:6px;padding:7px 9px;width:100%;min-width:0}
+textarea{resize:vertical;min-height:80px}
+input[type=checkbox]{width:auto}
+.check{flex-direction:row;align-items:center;gap:8px;color:var(--fg);font-weight:400;font-size:.9rem}
+.grid{display:grid;gap:12px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.span2{grid-column:span 2}
+.span-all{grid-column:1/-1}
+fieldset{border:1px solid var(--line);border-radius:var(--r);padding:12px 14px 14px;margin:0;min-width:0}
+legend{font-family:var(--f-display);font-weight:600;font-size:.88rem;padding:0 6px;color:var(--fg)}
+
+/* Panneaux */
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);min-width:0}
+.panel-h{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.panel-b{padding:14px 16px}
+.stack{display:flex;flex-direction:column;gap:14px}
+.row{display:flex;gap:14px;flex-wrap:wrap}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:16px;align-items:start}
+
+/* KPIs */
+.kpis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin-bottom:16px}
+.kpis.k3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.kpi{background:var(--surface);padding:14px 16px;display:flex;flex-direction:column;gap:4px}
+.kpi .v{font-family:var(--f-display);font-size:1.5rem;font-weight:600;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.kpi .l{font-size:.8rem;color:var(--fg-2)}
+.kpi .d{font-size:.75rem;color:var(--fg-3)}
+
+/* Tableaux */
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;font-size:.88rem}
+th{text-align:left;font-weight:600;font-size:.74rem;letter-spacing:.05em;text-transform:uppercase;color:var(--fg-3);padding:9px 12px;border-bottom:1px solid var(--line);white-space:nowrap;background:var(--surface)}
+td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+tbody tr:hover{background:var(--surface-2)}
+tr.click{cursor:pointer}
+td.r,th.r{text-align:right}
+.cell-title{font-weight:600;color:var(--fg)}
+.cell-sub{font-size:.8rem;color:var(--fg-3)}
+
+/* Pastilles statut */
+.pill{display:inline-flex;align-items:center;gap:5px;border-radius:999px;padding:2px 9px;font-size:.76rem;font-weight:600;white-space:nowrap;background:var(--surface-2);color:var(--fg-2)}
+.pill::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
+.pill.s-neutral{background:var(--surface-2);color:var(--fg-2)}
+.pill.s-info{background:var(--info-soft);color:var(--info)}
+.pill.s-accent{background:var(--accent-soft);color:var(--accent)}
+.pill.s-ochre{background:var(--ochre-soft);color:var(--ochre)}
+.pill.s-ok{background:var(--ok-soft);color:var(--ok)}
+.pill.s-bad{background:var(--bad-soft);color:var(--bad)}
+.pill.s-warn{background:var(--warn-soft);color:var(--warn)}
+.tag{display:inline-block;border:1px solid var(--line-strong);border-radius:4px;padding:0 6px;font-size:.74rem;color:var(--fg-2);white-space:nowrap}
+.tag.optout{border-color:var(--bad);color:var(--bad);font-weight:600}
+.tag.conf{border-color:var(--ochre);color:var(--ochre)}
+
+/* Filtres */
+.filters{display:grid;grid-template-columns:2fr repeat(5,minmax(0,1fr));gap:10px;align-items:end;padding:12px 16px;border-bottom:1px solid var(--line)}
+.seg{display:inline-flex;border:1px solid var(--line-strong);border-radius:6px;overflow:hidden}
+.seg button{border:0;border-radius:0;padding:6px 12px}
+.seg button[aria-pressed="true"]{background:var(--accent);color:var(--on-accent)}
+
+/* Carte */
+#map{height:560px;background:var(--surface-2);border-radius:0 0 var(--r) var(--r)}
+.leaflet-container{font-family:var(--f-body);background:#b4d4e2}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .leaflet-container{background:#0f2430}}
+:root[data-theme="dark"] .leaflet-container{background:#0f2430}
+.leaflet-popup-content-wrapper,.leaflet-popup-tip{background:var(--surface);color:var(--fg)}
+.leaflet-popup-content{margin:10px 12px;font-size:.86rem}
+.map-legend{display:flex;flex-wrap:wrap;gap:10px;padding:10px 16px;border-top:1px solid var(--line);font-size:.8rem;color:var(--fg-2)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px;vertical-align:-1px}
+
+/* Pipeline */
+.board{display:grid;grid-auto-flow:column;grid-auto-columns:240px;gap:12px;overflow-x:auto;padding-bottom:8px}
+.lane{background:var(--surface-2);border-radius:var(--r);padding:8px;display:flex;flex-direction:column;gap:8px;min-height:120px}
+.lane-h{display:flex;justify-content:space-between;align-items:center;padding:2px 4px;font-weight:600;font-size:.84rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:9px 10px;cursor:pointer;display:flex;flex-direction:column;gap:4px}
+.card:hover{border-color:var(--accent)}
+.card .t{font-weight:600;font-size:.88rem;line-height:1.3}
+.card .m{font-size:.77rem;color:var(--fg-3)}
+
+/* Fiche */
+.tabs{display:flex;gap:2px;border-bottom:1px solid var(--line);margin-bottom:14px;overflow-x:auto}
+.tabs button{border:0;border-radius:0;background:transparent;padding:9px 14px;color:var(--fg-2);border-bottom:2px solid transparent;white-space:nowrap}
+.tabs button[aria-selected="true"]{color:var(--fg);border-bottom-color:var(--accent);font-weight:600}
+.kv{display:grid;grid-template-columns:170px minmax(0,1fr);gap:8px 14px;font-size:.9rem}
+.kv dt{color:var(--fg-3)}
+.kv dd{margin:0;overflow-wrap:anywhere}
+.timeline{display:flex;flex-direction:column}
+.tl{display:grid;grid-template-columns:34px minmax(0,1fr);gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
+.tl-ico{width:30px;height:30px;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-size:.72rem;font-weight:700;font-family:var(--f-mono)}
+.tl-h{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.tl p{white-space:pre-wrap;color:var(--fg-2);margin-top:3px;font-size:.88rem}
+
+/* Barres */
+.bars{display:flex;flex-direction:column;gap:7px}
+.bar-row{display:grid;grid-template-columns:150px minmax(0,1fr) 64px;gap:10px;align-items:center;font-size:.84rem}
+.bar-row .lbl{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bar-track{height:10px;background:var(--surface-2);border-radius:3px;overflow:hidden}
+.bar-fill{height:100%;background:var(--accent);border-radius:3px}
+.bar-fill.o{background:var(--ochre)}
+.funnel .bar-row{grid-template-columns:170px minmax(0,1fr) 64px}
+
+/* Modale */
+.modal-back{position:fixed;inset:0;background:rgba(6,20,18,.5);display:flex;align-items:flex-start;justify-content:center;padding:max(24px,env(safe-area-inset-top,0px)) max(12px,env(safe-area-inset-right,0px)) 24px max(12px,env(safe-area-inset-left,0px));z-index:2000;overflow-y:auto}
+.modal{background:var(--surface);border-radius:10px;width:100%;max-width:820px;box-shadow:0 20px 60px rgba(0,0,0,.3);display:flex;flex-direction:column}
+.modal.narrow{max-width:520px}
+.modal-h{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border-bottom:1px solid var(--line);gap:10px}
+.modal-b{padding:16px 18px;display:flex;flex-direction:column;gap:14px}
+.modal-f{display:flex;justify-content:flex-end;gap:8px;padding:12px 18px;border-top:1px solid var(--line);flex-wrap:wrap}
+.toast-zone{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:8px;z-index:3000}
+.toast{background:var(--fg);color:var(--bg);padding:10px 14px;border-radius:8px;font-size:.88rem;box-shadow:var(--shadow);max-width:360px}
+.toast.err{background:var(--bad);color:#fff}
+.empty{padding:34px 20px;text-align:center;color:var(--fg-2);display:flex;flex-direction:column;align-items:center;gap:10px}
+.empty h3{color:var(--fg)}
+.empty p{max-width:56ch}
+.progress{height:8px;background:var(--surface-2);border-radius:4px;overflow:hidden}
+.progress > div{height:100%;background:var(--accent);transition:width .2s}
+pre.code{background:var(--surface-2);border:1px solid var(--line);border-radius:6px;padding:10px 12px;font-family:var(--f-mono);font-size:.78rem;overflow-x:auto;white-space:pre;margin:0}
+.roadmap li{margin-bottom:6px}
+.roadmap{padding-left:18px;margin:0}
+.dup-pair{display:grid;grid-template-columns:1fr 1fr auto;gap:12px;padding:12px 16px;border-bottom:1px solid var(--line);align-items:start}
+.list-plain{list-style:none;margin:0;padding:0}
+.list-plain li{padding:8px 0;border-bottom:1px solid var(--line)}
+.right{margin-left:auto}
+.hide-sm{}
+.loading{display:flex;gap:10px;align-items:center;color:var(--fg-2);padding:40px 0;justify-content:center}
+@media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important}}
+
+@media (max-width: 1100px){
+  .filters{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .filters .q{grid-column:1/-1}
+  .cols{grid-template-columns:minmax(0,1fr)}
+  .g4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .kpis.k3{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width: 820px){
+  .app{grid-template-columns:minmax(0,1fr)}
+  body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:1001;background:var(--side)}
+  .mobile-bar{display:flex;position:sticky;top:env(safe-area-inset-top,0px);z-index:1000;background:var(--side);color:var(--side-fg);align-items:center;justify-content:space-between;padding-block:10px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+  .mobile-bar button{background:transparent;color:var(--side-fg);border-color:var(--side-active)}
+  .side{display:none;position:fixed;inset:0;z-index:1500;height:100%;padding-top:calc(18px + env(safe-area-inset-top,0px));padding-left:max(12px,env(safe-area-inset-left,0px))}
+  .side.open{display:flex}
+  .main{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:16px 60px}
+  .g2,.g3,.g4{grid-template-columns:minmax(0,1fr)}
+  .span2{grid-column:auto}
+  .filters{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .kv{grid-template-columns:minmax(0,1fr)}
+  .kv dt{margin-top:6px}
+  .bar-row,.funnel .bar-row{grid-template-columns:100px minmax(0,1fr) 54px}
+  .dup-pair{grid-template-columns:minmax(0,1fr)}
+  .hide-sm{display:none}
+  #map{height:420px}
+  h1{font-size:1.3rem}
+}
+</style>
+
+<div class="mobile-bar">
+  <div class="brand"><div class="brand-mark">Tb</div><div class="brand-name">Tadagbé Business CRM</div></div>
+  <button id="menu-btn" type="button" aria-label="Ouvrir le menu">Menu</button>
+</div>
+<div class="app">
+  <aside class="side" id="side">
+    <div class="brand"><div class="brand-mark">Tb</div><div class="brand-name">Tadagbé Business<small>CRM · Courtage en assurance</small></div></div>
+    <nav class="nav" id="nav" aria-label="Navigation principale"></nav>
+    <div class="side-foot" id="side-foot"></div>
+  </aside>
+  <main class="main" id="main">
+    <div class="loading">Chargement de Tadagbé Business CRM…</div>
+  </main>
+</div>
+<div id="modal-root"></div>
+<div class="toast-zone" id="toasts" aria-live="polite"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.8.2/jspdf.plugin.autotable.min.js"></script>
+<script>
+"use strict";
+/* =====================================================================
+   Tadagbé Business CRM — noyau : référentiels, utilitaires, données
+   ===================================================================== */
+
+const APP_VERSION = "0.1.0";
+
+/* ---------- Référentiels ---------- */
+const STATUTS = [
+  { k: "a_contacter",   l: "À contacter",          s: "neutral", c: "#8a9a96" },
+  { k: "contacte",      l: "Contacté",             s: "info",    c: "#4a7fc1" },
+  { k: "interesse",     l: "Intéressé",            s: "accent",  c: "#0e8a80" },
+  { k: "non_interesse", l: "Non intéressé",        s: "bad",     c: "#c4574f" },
+  { k: "deja_assure",   l: "Déjà assuré",          s: "warn",    c: "#b98a2a" },
+  { k: "a_recontacter", l: "À recontacter",        s: "ochre",   c: "#c98422" },
+  { k: "rdv_fixe",      l: "Rendez-vous fixé",     s: "accent",  c: "#11766d" },
+  { k: "analyse",       l: "Analyse des besoins",  s: "accent",  c: "#0b6159" },
+  { k: "offre_prep",    l: "Offre en préparation", s: "info",    c: "#3b6bb0" },
+  { k: "offre_envoyee", l: "Offre envoyée",        s: "info",    c: "#2d5793" },
+  { k: "negociation",   l: "En négociation",       s: "ochre",   c: "#a8650f" },
+  { k: "conclu",        l: "Contrat conclu",       s: "ok",      c: "#2c7a3f" },
+  { k: "refusee",       l: "Offre refusée",        s: "bad",     c: "#9b2f29" },
+];
+const STATUT = Object.fromEntries(STATUTS.map(s => [s.k, s]));
+const ST_CONTACTES = new Set(STATUTS.map(s => s.k).filter(k => k !== "a_contacter"));
+const ST_INTERESSES = new Set(["interesse", "rdv_fixe", "analyse", "offre_prep", "offre_envoyee", "negociation", "conclu", "refusee"]);
+const ST_OFFRE_ENVOYEE = new Set(["offre_envoyee", "negociation", "conclu", "refusee"]);
+
+const SECTEURS = [
+  "Commerce et distribution", "Industrie et transformation", "BTP et immobilier", "Transport et logistique",
+  "Hôtellerie, restauration et tourisme", "Santé et pharmacie", "Éducation et formation", "Banque, finance et assurance",
+  "Agriculture et agro-industrie", "Télécoms, informatique et médias", "Services aux entreprises", "Énergie et carburants",
+  "Artisanat", "Associations, ONG et institutions", "Autre",
+];
+
+const DEPARTEMENTS = {
+  "Alibori": ["Banikoara", "Gogounou", "Kandi", "Karimama", "Malanville", "Ségbana"],
+  "Atacora": ["Boukoumbé", "Cobly", "Kérou", "Kouandé", "Matéri", "Natitingou", "Péhunco", "Tanguiéta", "Toucountouna"],
+  "Atlantique": ["Abomey-Calavi", "Allada", "Kpomassè", "Ouidah", "Sô-Ava", "Toffo", "Tori-Bossito", "Zè"],
+  "Borgou": ["Bembéréké", "Kalalé", "N'Dali", "Nikki", "Parakou", "Pèrèrè", "Sinendé", "Tchaourou"],
+  "Collines": ["Bantè", "Dassa-Zoumè", "Glazoué", "Ouèssè", "Savalou", "Savè"],
+  "Couffo": ["Aplahoué", "Djakotomey", "Dogbo", "Klouékanmè", "Lalo", "Toviklin"],
+  "Donga": ["Bassila", "Copargo", "Djougou", "Ouaké"],
+  "Littoral": ["Cotonou"],
+  "Mono": ["Athiémé", "Bopa", "Comè", "Grand-Popo", "Houéyogbé", "Lokossa"],
+  "Ouémé": ["Adjarra", "Adjohoun", "Aguégués", "Akpro-Missérété", "Avrankou", "Bonou", "Dangbo", "Porto-Novo", "Sèmè-Kpodji"],
+  "Plateau": ["Adja-Ouèrè", "Ifangni", "Kétou", "Pobè", "Sakété"],
+  "Zou": ["Abomey", "Agbangnizoun", "Bohicon", "Covè", "Djidja", "Ouinhi", "Za-Kpota", "Zagnanado", "Zogbodomey"],
+};
+const COMMUNES = Object.entries(DEPARTEMENTS).flatMap(([d, cs]) => cs.map(c => ({ c, d })));
+const DEP_OF = Object.fromEntries(COMMUNES.map(x => [x.c, x.d]));
+const VILLES_PRIORITAIRES = ["Cotonou", "Porto-Novo"];
+const QUARTIERS = {
+  "Cotonou": ["Akpakpa", "Agla", "Cadjèhoun", "Dantokpa", "Fidjrossè", "Ganhi", "Gbégamey", "Haie Vive", "Houéyiho", "Jéricho", "Mènontin", "Missèbo", "Sainte-Rita", "Saint-Michel", "Vèdoko", "Zogbo", "Zongo", "Gbèdjromèdé", "Placodji", "Tokpa-Hoho"],
+  "Porto-Novo": ["Adjina", "Attakè", "Avassa", "Djègan-Kpèvi", "Dowa", "Hounsouko", "Houinmè", "Louho", "Ouando", "Tokpota", "Djassin", "Gbodjè"],
+};
+const CENTRES = { "Cotonou": [6.3654, 2.4183], "Porto-Novo": [6.4969, 2.6289], "Abomey-Calavi": [6.4485, 2.3557], "Ouidah": [6.3631, 2.0851], "Parakou": [9.3372, 2.6303], "Bohicon": [7.1782, 2.0667], "Natitingou": [10.3042, 1.3796], "Lokossa": [6.6387, 1.7167], "Djougou": [9.7085, 1.6660], "Kandi": [11.1342, 2.9386], "Abomey": [7.1829, 1.9912], "Sèmè-Kpodji": [6.3667, 2.6167] };
+
+const ACT_TYPES = {
+  appel:        { l: "Appel téléphonique", i: "TEL" },
+  email:        { l: "E-mail",             i: "@"   },
+  rdv:          { l: "Rendez-vous",        i: "RDV" },
+  compte_rendu: { l: "Compte rendu",       i: "CR"  },
+  note:         { l: "Note interne",       i: "N"   },
+};
+
+const BRANCHES = {
+  incendie:   "Incendie et dommages aux biens",
+  pertes:     "Pertes d'exploitation",
+  bris:       "Bris de machines",
+  transport:  "Transport de marchandises",
+  rc:         "Responsabilité civile",
+  flotte:     "Flotte automobile",
+  vol:        "Vol",
+  autres:     "Autres assurances",
+};
+const QUESTIONNAIRES_DEFAUT = {
+  incendie: ["Nature des bâtiments (construction, toiture)", "Superficie totale (m²)", "Valeur des bâtiments (FCFA)", "Valeur du contenu, matériel et stocks (FCFA)", "Moyens de prévention incendie (extincteurs, RIA, détection)", "Activités dangereuses ou produits inflammables stockés", "Gardiennage / surveillance"],
+  pertes: ["Marge brute annuelle (FCFA)", "Période d'indemnisation souhaitée (mois)", "Dépendance vis-à-vis de fournisseurs ou clients clés", "Existence d'un plan de continuité d'activité"],
+  bris: ["Liste des machines et équipements principaux", "Valeur à neuf totale (FCFA)", "Âge moyen des équipements", "Contrats de maintenance en place", "Groupe électrogène / onduleurs"],
+  transport: ["Nature des marchandises transportées", "Mode de transport (maritime, routier, aérien)", "Trajets habituels (ex. Port de Cotonou → Niger)", "Valeur annuelle transportée (FCFA)", "Valeur maximale par expédition (FCFA)", "Incoterms habituellement utilisés"],
+  rc: ["Nature exacte des activités", "Chiffre d'affaires annuel (FCFA)", "Effectif", "Accueil de public dans les locaux", "Produits livrés / responsabilité produits", "Sous-traitance"],
+  flotte: ["Nombre de véhicules", "Catégories (tourisme, utilitaires, poids lourds, deux-roues)", "Usage (personnel, marchandises, transport de personnes)", "Garanties actuelles (RC, dommages, vol, incendie)", "Conducteurs habituels et âge moyen", "Sinistralité automobile sur 3 ans"],
+  vol: ["Valeur des biens exposés au vol (FCFA)", "Espèces conservées sur place (FCFA)", "Moyens de protection (alarme, grilles, coffre)", "Gardiennage de nuit"],
+  autres: ["Besoin exprimé (santé groupe, retraite, homme-clé, cyber, etc.)", "Nombre de personnes concernées", "Budget indicatif (FCFA)"],
+};
+const DOSSIER_STATUTS = ["Brouillon", "Analyse en cours", "Prêt pour cotation", "En cotation", "Offre présentée", "Contrat souscrit", "Classé sans suite"];
+const PAIEMENT_STATUTS = ["En attente", "Payé partiellement", "Payé", "Impayé"];
+
+const PARAMS_DEFAUT = {
+  rappelRelanceJours: 1,
+  rappelRdvJours: 1,
+  echeanceJours: [90, 60, 30, 7],
+  tauxCommissionDefaut: 15,
+  mentionOpposition: "Conformément à la loi n° 2017-20 portant Code du numérique en République du Bénin, vous pouvez vous opposer à tout moment à la réception de nos sollicitations en répondant « STOP » à ce message.",
+  signature: "Cabinet Tadagbé — Courtage en assurance\nCotonou, Bénin",
+  questionnaires: null,
+};
+
+/* ---------- Utilitaires ---------- */
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const uid = (p = "") => p + Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
+const nowIso = () => new Date().toISOString();
+const today = () => new Date().toISOString().slice(0, 10);
+const fmtDate = d => { if (!d) return "—"; const x = new Date(d); return isNaN(x) ? esc(d) : x.toLocaleDateString("fr-FR", { day: "2-digit", month: "short", year: "numeric" }); };
+const fmtDateTime = d => { if (!d) return "—"; const x = new Date(d); return isNaN(x) ? esc(d) : x.toLocaleString("fr-FR", { day: "2-digit", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit" }); };
+const fmtNum = n => (n == null || n === "" || isNaN(n)) ? "—" : Number(n).toLocaleString("fr-FR");
+const fmtFcfa = n => (n == null || n === "" || isNaN(n)) ? "—" : Math.round(Number(n)).toLocaleString("fr-FR") + " FCFA";
+const toNum = v => { if (v == null || v === "") return null; const n = Number(String(v).replace(/[\s  ]/g, "").replace(",", ".")); return isNaN(n) ? null : n; };
+const daysBetween = (a, b) => Math.round((new Date(b) - new Date(a)) / 86400000);
+const startOfDay = d => { const x = new Date(d); x.setHours(0, 0, 0, 0); return x; };
+
+function norm(s) {
+  return String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "")
+    .replace(/[^a-z0-9 ]+/g, " ")
+    .replace(/\b(sarl|sarlu|suarl|sa|sas|sasu|ets|etablissements?|ste|societe|groupe|group|cie|compagnie|gie|scs|snc|ltd|inc|benin|the|le|la|les|l|de|du|des|d|et)\b/g, " ")
+    .replace(/\s+/g, " ").trim();
+}
+function phoneKey(p) {
+  let d = String(p || "").replace(/\D/g, "");
+  if (d.startsWith("00229")) d = d.slice(5); else if (d.startsWith("229")) d = d.slice(3);
+  if (d.length === 10 && d.startsWith("01")) d = d.slice(2); // numérotation à 10 chiffres (depuis 2024)
+  return d.length >= 8 ? d.slice(-8) : "";
+}
+function bigrams(s) { const a = new Map(); const t = " " + s + " "; for (let i = 0; i < t.length - 1; i++) { const g = t.slice(i, i + 2); a.set(g, (a.get(g) || 0) + 1); } return a; }
+function dice(a, b) {
+  if (!a || !b) return 0; if (a === b) return 1;
+  const A = bigrams(a), B = bigrams(b); let inter = 0, na = 0, nb = 0;
+  for (const v of A.values()) na += v; for (const v of B.values()) nb += v;
+  for (const [g, v] of A) if (B.has(g)) inter += Math.min(v, B.get(g));
+  return (2 * inter) / (na + nb);
+}
+function distM(a, b) {
+  if (a.lat == null || b.lat == null || a.lon == null || b.lon == null) return null;
+  const R = 6371000, r = Math.PI / 180, dLa = (b.lat - a.lat) * r, dLo = (b.lon - a.lon) * r;
+  const h = Math.sin(dLa / 2) ** 2 + Math.cos(a.lat * r) * Math.cos(b.lat * r) * Math.sin(dLo / 2) ** 2;
+  return 2 * R * Math.asin(Math.sqrt(h));
+}
+function validIfu(v) { return !v || /^\d{13}$/.test(String(v).replace(/\s/g, "")); }
+function safeUrl(u) { if (!u) return ""; let s = String(u).trim(); if (!/^https?:\/\//i.test(s)) s = "https://" + s; return /^https:\/\//i.test(s) || /^http:\/\//i.test(s) ? s.replace(/^http:/i, "https:") : ""; }
+function debounce(fn, ms) { let t; return (...a) => { clearTimeout(t); t = setTimeout(() => fn(...a), ms); }; }
+function ls(k, v) { try { if (v === undefined) return JSON.parse(localStorage.getItem("tbcrm:" + k)); localStorage.setItem("tbcrm:" + k, JSON.stringify(v)); } catch (e) { return null; } }
+
+/* ---------- État global ---------- */
+const S = {
+  db: null, user: null, downloads: null, sample: null,
+  ready: false, dbMissing: false,
+  me: { id: null, name: "", avatarUrl: "", isOwner: false, canEdit: false },
+  isAdmin: false, canWrite: false, readOnlyForced: false,
+  entreprises: new Map(), prospects: new Map(), activites: new Map(), dossiers: new Map(),
+  audit: [], params: { ...PARAMS_DEFAUT }, ignores: new Set(), sauvegardes: [],
+  loaded: { entreprises: false, prospects: false, activites: false, dossiers: false },
+  profiles: {}, slowNote: false,
+  route: { view: "tableau", arg: null },
+  f: ls("filtres") || { q: "", ville: "", secteur: "", statut: "", source: "", mine: false, optout: "" },
+  annuaireMode: "liste", page: 0, ficheTab: "infos",
+};
+
+/* ---------- Accès aux données ---------- */
+const COLS = ["entreprises", "prospects", "activites", "dossiers"];
+
+function toast(msg, err = false) {
+  const z = $("#toasts"); const t = document.createElement("div");
+  t.className = "toast" + (err ? " err" : ""); t.textContent = msg; z.appendChild(t);
+  setTimeout(() => t.remove(), err ? 6000 : 3200);
+}
+function dbErr(e) {
+  const code = e && e.code;
+  if (code === "invalid_argument") { S.readOnlyForced = true; S.canWrite = S.isAdmin && S.canWrite; return "Écriture refusée : votre niveau d'accès ne permet pas cette modification."; }
+  if (code === "quota_exceeded") return "Capacité de la base atteinte : supprimez ou archivez des fiches avant d'en créer de nouvelles.";
+  if (code === "resource_exhausted") return "Trop d'opérations simultanées. Patientez quelques secondes puis réessayez.";
+  if (code === "revoked") return "Votre accès a été retiré pendant la session.";
+  return "La base de données ne répond pas. Réessayez dans un instant.";
+}
+async function withRetry(fn) {
+  try { return await fn(); }
+  catch (e) {
+    if (e && (e.code === "unavailable" || e.code === "resource_exhausted")) {
+      await new Promise(r => setTimeout(r, 600 + Math.random() * 900));
+      return await fn();
+    }
+    throw e;
+  }
+}
+function requireWrite() {
+  if (!S.db) { toast("Base de données indisponible : ouvrez l'application connecté à claude.ai.", true); return false; }
+  if (!S.canWrite || S.readOnlyForced) { toast("Accès en lecture seule : demandez un accès Contributeur (commercial) ou Éditeur (administrateur).", true); return false; }
+  return true;
+}
+function clean(o) { const r = {}; for (const [k, v] of Object.entries(o)) if (v !== undefined) r[k] = v; return r; }
+
+async function logAudit(action, cible, details = {}) {
+  if (!S.db) return;
+  try {
+    await S.db.collection("audit").doc(uid("a")).set(clean({ ts: nowIso(), auteur: S.me.id || null, action, cible, details }));
+  } catch (e) { /* le journal ne bloque jamais l'action principale */ }
+}
+
+/** Écrit un document complet (avec horodatage) et journalise. */
+async function saveDoc(col, id, data, action, label, opts = {}) {
+  if (!requireWrite()) return false;
+  const prev = S[col] && S[col].get ? S[col].get(id) : null;
+  const body = clean({ ...data, updatedAt: nowIso(), updatedBy: S.me.id || null, createdAt: data.createdAt || (prev && prev.createdAt) || nowIso(), createdBy: data.createdBy || (prev && prev.createdBy) || S.me.id || null });
+  try {
+    await withRetry(() => S.db.collection(col).doc(id).set(body));
+    if (S[col] && S[col].set) S[col].set(id, { ...body, id }); // affichage immédiat
+    if (!opts.silentAudit) {
+      const changes = {};
+      if (prev && opts.diff !== false) for (const k of Object.keys(body)) { if (["updatedAt", "updatedBy", "createdAt", "createdBy", "nomNorm"].includes(k)) continue; const a = JSON.stringify(prev[k] ?? null), b = JSON.stringify(body[k] ?? null); if (a !== b && a.length < 300 && b.length < 300) changes[k] = { avant: prev[k] ?? null, apres: body[k] ?? null }; }
+      logAudit(action, { col, id, label: label || "" }, Object.keys(changes).length ? { changes } : {});
+    }
+    scheduleRender();
+    return true;
+  } catch (e) { toast(dbErr(e), true); return false; }
+}
+async function deleteDoc(col, id, label) {
+  if (!requireWrite()) return false;
+  try {
+    await withRetry(() => S.db.collection(col).doc(id).delete());
+    if (S[col] && S[col].delete) S[col].delete(id);
+    logAudit("suppression", { col, id, label: label || "" });
+    scheduleRender(); return true;
+  } catch (e) { toast(dbErr(e), true); return false; }
+}
+
+/* ---------- Abonnements ---------- */
+function subscribe() {
+  const db = S.db;
+  const timer = setTimeout(() => { S.slowNote = true; scheduleRender(); }, 10000);
+  const done = () => { if (COLS.every(c => S.loaded[c])) { clearTimeout(timer); S.slowNote = false; } };
+  const into = (col) => (snap) => {
+    const m = new Map(); snap.docs.forEach(d => m.set(d.id, { ...d.data(), id: d.id }));
+    S[col] = m; if (!snap.metadata.fromCache) S.loaded[col] = true; done(); scheduleRender();
+  };
+  const onErr = (col) => (e) => { S.loaded[col] = true; done(); if (e.code !== "revoked") console.warn(col, e); scheduleRender(); };
+  db.collection("entreprises").onSnapshot(into("entreprises"), onErr("entreprises"));
+  db.collection("prospects").onSnapshot(into("prospects"), onErr("prospects"));
+  db.collection("activites").orderBy("date", "desc").limit(1000).onSnapshot(into("activites"), onErr("activites"));
+  db.collection("dossiers").onSnapshot(into("dossiers"), onErr("dossiers"));
+  db.collection("audit").orderBy("ts", "desc").limit(300).onSnapshot(s => { S.audit = s.docs.map(d => ({ ...d.data(), id: d.id })); scheduleRender(); }, () => {});
+  db.doc("config/parametres").onSnapshot(s => { S.params = { ...PARAMS_DEFAUT, ...(s.exists ? s.data() : {}) }; scheduleRender(); }, () => {});
+  db.doc("meta/doublons").onSnapshot(s => { S.ignores = new Set((s.exists && s.data().ignores) || []); scheduleRender(); }, () => {});
+  if (S.isAdmin) db.collection("sauvegardes").where("type", "==", "index").onSnapshot(s => { S.sauvegardes = s.docs.map(d => ({ ...d.data(), id: d.id })).sort((a, b) => (b.date || "").localeCompare(a.date || "")); scheduleRender(); }, () => {});
+}
+
+/* ---------- Personnes ---------- */
+async function resolveProfiles(ids) {
+  if (!S.user) return;
+  const want = [...new Set(ids.filter(Boolean))].filter(id => !S.profiles[id]);
+  if (!want.length) return;
+  try { const ps = await S.user.profiles(want); Object.assign(S.profiles, ps); scheduleRender(); } catch (e) {}
+}
+function personName(id) {
+  if (!id) return "—";
+  if (id === S.me.id) return (S.me.name || "Moi") + " (moi)";
+  const p = S.profiles[id];
+  return (p && p.name) || "Utilisateur";
+}
+
+/* ---------- Requêtes métier ---------- */
+const prospectOf = id => S.prospects.get(id) || null;
+const statutOf = id => (prospectOf(id) && prospectOf(id).statut) || "a_contacter";
+const pill = k => { const s = STATUT[k] || STATUT.a_contacter; return `<span class="pill s-${s.s}">${esc(s.l)}</span>`; };
+const isOptOut = id => !!(prospectOf(id) && prospectOf(id).optOut);
+const actsOf = id => [...S.activites.values()].filter(a => a.entrepriseId === id).sort((a, b) => (b.date || "").localeCompare(a.date || ""));
+const dossiersOf = id => [...S.dossiers.values()].filter(d => d.entrepriseId === id);
+const entName = id => (S.entreprises.get(id) || {}).raisonSociale || (S.dossiers.get(id) || {}).entrepriseNom || "Entreprise supprimée";
+
+function filteredEntreprises() {
+  const f = S.f; const q = norm(f.q); const qd = (f.q || "").replace(/\D/g, "");
+  let list = [...S.entreprises.values()];
+  if (f.ville) list = list.filter(e => e.ville === f.ville);
+  if (f.secteur) list = list.filter(e => e.secteur === f.secteur);
+  if (f.source) list = list.filter(e => (e.source || "") === f.source);
+  if (f.statut) list = list.filter(e => statutOf(e.id) === f.statut);
+  if (f.mine) list = list.filter(e => (prospectOf(e.id) || {}).commercial === S.me.id);
+  if (f.optout === "oui") list = list.filter(e => isOptOut(e.id)); else if (f.optout === "non") list = list.filter(e => !isOptOut(e.id));
+  if (q || qd.length >= 4) list = list.filter(e => {
+    const hay = norm([e.raisonSociale, e.activite, e.quartier, e.adresse, e.responsable, e.secteur].join(" "));
+    return (q && hay.includes(q)) || (qd.length >= 4 && ((e.telephone || "").replace(/\D/g, "").includes(qd) || (e.ifu || "").includes(qd) || (e.rccm || "").replace(/\D/g, "").includes(qd))) || (q && norm(e.rccm).includes(q));
+  });
+  return list.sort((a, b) => (a.raisonSociale || "").localeCompare(b.raisonSociale || "", "fr"));
+}
+
+/* ---------- Détection des doublons ---------- */
+function dupReasons(a, b) {
+  const reasons = []; let score = 0;
+  if (a.ifu && b.ifu && a.ifu.replace(/\s/g, "") === b.ifu.replace(/\s/g, "")) { reasons.push("même IFU"); score += 100; }
+  if (a.rccm && b.rccm && norm(a.rccm) === norm(b.rccm)) { reasons.push("même RCCM"); score += 100; }
+  const pa = phoneKey(a.telephone), pb = phoneKey(b.telephone);
+  if (pa && pa === pb) { reasons.push("même téléphone"); score += 60; }
+  if (a.email && b.email && a.email.toLowerCase().trim() === b.email.toLowerCase().trim()) { reasons.push("même e-mail"); score += 60; }
+  const na = a.nomNorm || norm(a.raisonSociale), nb = b.nomNorm || norm(b.raisonSociale);
+  const sim = dice(na, nb); const d = distM(a, b);
+  if (na && na === nb && (a.ville || "") === (b.ville || "")) { reasons.push("même nom dans la même ville"); score += 70; }
+  else if (sim >= 0.82 && (d == null ? (a.ville || "") === (b.ville || "") : d < 400)) { reasons.push(`nom très proche (${Math.round(sim * 100)} %)` + (d != null ? `, à ${Math.round(d)} m` : "")); score += Math.round(sim * 60); }
+  if (d != null && d < 25 && sim >= 0.5) { reasons.push("même emplacement GPS"); score += 25; }
+  return { score, reasons };
+}
+function findDupsFor(cand, exceptId) {
+  const out = [];
+  for (const e of S.entreprises.values()) {
+    if (e.id === exceptId) continue;
+    const r = dupReasons(cand, e); if (r.score >= 60) out.push({ e, ...r });
+  }
+  return out.sort((x, y) => y.score - x.score).slice(0, 5);
+}
+function allDupPairs() {
+  const list = [...S.entreprises.values()]; const pairs = new Map();
+  const add = (a, b) => { if (a.id === b.id) return; const k = [a.id, b.id].sort().join("|"); if (pairs.has(k) || S.ignores.has(k)) return; const r = dupReasons(a, b); if (r.score >= 60) pairs.set(k, { k, a, b, ...r }); };
+  const buckets = new Map(); const push = (key, e) => { if (!key) return; if (!buckets.has(key)) buckets.set(key, []); buckets.get(key).push(e); };
+  for (const e of list) {
+    const n = e.nomNorm || norm(e.raisonSociale);
+    push("n:" + n.slice(0, 4), e); push("p:" + phoneKey(e.telephone), e);
+    if (e.ifu) push("i:" + e.ifu, e); if (e.rccm) push("r:" + norm(e.rccm), e);
+    if (e.email) push("m:" + e.email.toLowerCase(), e);
+  }
+  for (const [key, arr] of buckets) { if (key === "p:" || arr.length > 400) continue; for (let i = 0; i < arr.length; i++) for (let j = i + 1; j < arr.length; j++) add(arr[i], arr[j]); }
+  return [...pairs.values()].sort((x, y) => y.score - x.score);
+}
+
+/* ---------- Rappels ---------- */
+function rappels() {
+  const p = S.params; const now = new Date(); const t0 = startOfDay(now);
+  const items = [];
+  for (const pr of S.prospects.values()) {
+    if (pr.prochaineRelance && !pr.optOut && !["conclu", "non_interesse", "refusee"].includes(pr.statut)) items.push({ type: "relance", date: pr.prochaineRelance, entrepriseId: pr.id, label: "Relance prévue", commercial: pr.commercial });
+  }
+  for (const a of S.activites.values()) {
+    if (a.type === "rdv" && a.date && new Date(a.date) >= t0) items.push({ type: "rdv", date: a.date, entrepriseId: a.entrepriseId, label: a.objet || "Rendez-vous", commercial: a.auteur, lieu: a.lieu });
+    if (a.relance && !a.relanceFaite && (prospectOf(a.entrepriseId) || {}).prochaineRelance !== a.relance) items.push({ type: "relance", date: a.relance, entrepriseId: a.entrepriseId, label: "Relance suite à : " + (a.objet || ACT_TYPES[a.type]?.l || ""), commercial: a.auteur, actId: a.id });
+  }
+  for (const d of S.dossiers.values()) {
+    if (d.contrat && d.contrat.echeance) items.push({ type: "echeance", date: d.contrat.echeance, entrepriseId: d.entrepriseId, label: `Échéance police ${d.contrat.police || ""} (${d.contrat.compagnie || "compagnie ?"})`, dossierId: d.id });
+  }
+  const seuil = (it) => it.type === "echeance" ? Math.max(...(p.echeanceJours || [30])) : it.type === "rdv" ? (p.rappelRdvJours ?? 1) : (p.rappelRelanceJours ?? 1);
+  for (const it of items) { const dd = daysBetween(t0, startOfDay(it.date)); it.jours = dd; it.retard = dd < 0; it.alerte = dd <= seuil(it); }
+  return items.sort((a, b) => (a.date || "").localeCompare(b.date || ""));
+}
+
+/* =====================================================================
+   Interface : navigation, rendu, modales
+   ===================================================================== */
+const ICONS = {
+  tableau: '<path d="M3 13h8V3H3v10zm0 8h8v-6H3v6zm10 0h8V11h-8v10zm0-18v6h8V3h-8z"/>',
+  annuaire: '<path d="M4 4h12a2 2 0 0 1 2 2v14H6a2 2 0 0 1-2-2V4zm4 4v2h6V8H8zm0 4v2h6v-2H8zM20 6h1v14h-1z"/>',
+  prospection: '<path d="M3 4h4v16H3zM10 4h4v11h-4zM17 4h4v7h-4z"/>',
+  agenda: '<path d="M7 2v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2V2h-2v2H9V2H7zm-2 8h14v10H5V10zm2 2v3h3v-3H7z"/>',
+  dossiers: '<path d="M4 4h6l2 2h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1zm4 7v2h8v-2H8z"/>',
+  doublons: '<path d="M8 3h11a2 2 0 0 1 2 2v11h-2V5H8V3zM3 8a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8z"/>',
+  import: '<path d="M11 3h2v9l3-3 1.4 1.4L12 15.8l-5.4-5.4L8 9l3 3V3zM4 17h16v4H4z"/>',
+  admin: '<path d="M12 2 4 5v6c0 5 3.4 9.5 8 11 4.6-1.5 8-6 8-11V5l-8-3zm0 6a3 3 0 1 1 0 6 3 3 0 0 1 0-6z"/>',
+  feuille: '<path d="M5 3h10l4 4v14H5V3zm9 1.5V8h3.5L14 4.5zM8 12v2h8v-2H8zm0 4v2h6v-2H8z"/>',
+};
+const NAV = [
+  { g: "Pilotage" }, { k: "tableau", l: "Tableau de bord" },
+  { g: "Prospection" }, { k: "annuaire", l: "Annuaire des entreprises" }, { k: "prospection", l: "Pipeline commercial" }, { k: "agenda", l: "Agenda et rappels", count: true },
+  { g: "Assurance" }, { k: "dossiers", l: "Dossiers d'assurance" },
+  { g: "Données" }, { k: "doublons", l: "Doublons" }, { k: "import", l: "Importer des données" }, { k: "admin", l: "Administration" }, { k: "feuille", l: "Feuille de route" },
+];
+
+function renderNav() {
+  const alerts = rappels().filter(r => r.alerte).length;
+  $("#nav").innerHTML = NAV.map(n => n.g ? `<div class="nav-group">${esc(n.g)}</div>` :
+    `<a href="#${n.k}" ${S.route.view === n.k || (n.k === "annuaire" && S.route.view === "fiche") || (n.k === "dossiers" && S.route.view === "dossier") ? 'aria-current="page"' : ""}><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">${ICONS[n.k]}</svg>${esc(n.l)}${n.count && alerts && S.canWrite ? `<span class="count">${alerts}</span>` : ""}</a>`).join("");
+  const role = S.isAdmin ? "Administrateur" : S.canWrite ? "Commercial" : "Lecture seule";
+  $("#side-foot").innerHTML = `${S.me.id ? `<div class="who">${S.me.avatarUrl ? `<img src="${esc(S.me.avatarUrl)}" alt="">` : ""}<div><div>${esc(S.me.name || "Utilisateur connecté")}</div><div class="small" style="color:var(--side-fg-2)">${role}</div></div></div>` : `<div>${role}</div>`}<div>Version ${APP_VERSION} · prototype</div>`;
+}
+
+/* ---------- Routeur ---------- */
+function parseHash() {
+  const h = (location.hash || "").slice(1);
+  const m = h.match(/^(fiche|dossier)-([A-Za-z0-9_-]+)$/);
+  if (m) return { view: m[1], arg: m[2] };
+  return { view: NAV.some(n => n.k === h) ? h : "tableau", arg: null };
+}
+window.addEventListener("hashchange", () => { S.route = parseHash(); if (typeof IMP !== "undefined" && IMP && IMP.progress && IMP.progress.finished && S.route.view !== "import") IMP = null; S.page = 0; if (S.route.view !== "fiche") S.ficheTab = "infos"; $("#side").classList.remove("open"); render(true); window.scrollTo(0, 0); });
+const go = h => { location.hash = h; };
+
+let renderQueued = false;
+function scheduleRender() { if (renderQueued) return; renderQueued = true; setTimeout(() => { renderQueued = false; render(false); }, 60); }
+
+const VIEWS = {};
+function render(full) {
+  renderNav();
+  if (!S.ready) return;
+  const main = $("#main");
+  if (full) S.formDirty = false;
+  else if (S.formDirty) return; // ne pas écraser une saisie en cours
+  // Préserve le focus et la saisie dans les champs de filtre lors d'un rafraîchissement.
+  const ae = document.activeElement; const fid = ae && ae.id && main.contains(ae) ? ae.id : null;
+  const sel = fid && "selectionStart" in ae ? [ae.selectionStart, ae.selectionEnd] : null;
+  if (!full && S.route.view === "annuaire" && S.annuaireMode === "carte" && mapState.map) { updateAnnuaireCounts(); refreshMap(); return; }
+  const v = VIEWS[S.route.view] || VIEWS.tableau;
+  main.innerHTML = banners() + v(S.route.arg);
+  if (v.after) v.after(S.route.arg);
+  if (fid) { const el = document.getElementById(fid); if (el) { el.focus(); if (sel && el.setSelectionRange) try { el.setSelectionRange(sel[0], sel[1]); } catch (e) {} } }
+}
+function banners() {
+  let h = "";
+  if (S.dbMissing) h += `<div class="banner bad"><div><b>Base de données indisponible.</b> Ouvrez l'application depuis claude.ai en étant connecté : les données sont enregistrées dans la base partagée de l'application et ne sont pas accessibles hors connexion.</div></div>`;
+  else if (S.slowNote) h += `<div class="banner warn"><div><b>La base de données ne répond pas encore.</b> Les données affichées peuvent être incomplètes ; elles se mettront à jour automatiquement.</div></div>`;
+  if (S.db && (!S.canWrite || S.readOnlyForced)) h += `<div class="banner info"><div><b>Accès en lecture seule.</b> Vous voyez uniquement l'annuaire public des entreprises. Les informations de prospection et les dossiers clients sont réservés aux commerciaux (accès Contributeur) et aux administrateurs (accès Éditeur).</div></div>`;
+  return h;
+}
+
+/* ---------- Modales ---------- */
+function openModal(title, body, footer, cls = "") {
+  const root = $("#modal-root");
+  root.innerHTML = `<div class="modal-back" data-close-back><div class="modal ${cls}" role="dialog" aria-modal="true" aria-labelledby="modal-title"><div class="modal-h"><h2 id="modal-title">${esc(title)}</h2><button type="button" class="ghost" data-close aria-label="Fermer">✕</button></div><div class="modal-b">${body}</div>${footer ? `<div class="modal-f">${footer}</div>` : ""}</div></div>`;
+  const first = root.querySelector("input,select,textarea"); if (first) setTimeout(() => first.focus(), 30);
+  return root.firstElementChild;
+}
+function closeModal() { $("#modal-root").innerHTML = ""; }
+document.addEventListener("click", e => {
+  if (e.target.closest("[data-close]") || (e.target.matches("[data-close-back]"))) closeModal();
+});
+document.addEventListener("keydown", e => { if (e.key === "Escape" && $("#modal-root").innerHTML) closeModal(); });
+function confirmBox(title, text, okLabel, danger = true) {
+  return new Promise(res => {
+    openModal(title, `<p>${esc(text)}</p>`, `<button type="button" data-close>Annuler</button><button type="button" class="${danger ? "danger" : "primary"}" id="cf-ok">${esc(okLabel)}</button>`, "narrow");
+    $("#cf-ok").onclick = () => { closeModal(); res(true); };
+    $$("[data-close]", $("#modal-root")).forEach(b => b.addEventListener("click", () => res(false)));
+  });
+}
+function formData(root) {
+  const o = {};
+  $$("[name]", root).forEach(el => {
+    if (el.type === "checkbox") { if (el.dataset.multi) { (o[el.name] ||= []); if (el.checked) o[el.name].push(el.value); } else o[el.name] = el.checked; }
+    else o[el.name] = el.value.trim();
+  });
+  return o;
+}
+
+/* ---------- Délégation d'événements ---------- */
+const ACTIONS = {};
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-act]"); if (!b) return;
+  const fn = ACTIONS[b.dataset.act]; if (fn) { e.preventDefault(); fn(b.dataset, b, e); }
+});
+document.addEventListener("input", e => { if (e.target.closest("#main form")) S.formDirty = true; });
+$("#menu-btn").addEventListener("click", () => $("#side").classList.toggle("open"));
+
+/* ---------- Composants ---------- */
+const opt = (v, l, cur) => `<option value="${esc(v)}" ${String(cur ?? "") === String(v) ? "selected" : ""}>${esc(l ?? v)}</option>`;
+function villeSelect(name, cur, withEmpty = "—", id = "") {
+  return `<select name="${name}" ${id ? `id="${id}"` : ""}>${withEmpty != null ? opt("", withEmpty, cur) : ""}<optgroup label="Villes prioritaires">${VILLES_PRIORITAIRES.map(v => opt(v, v, cur)).join("")}</optgroup>${Object.entries(DEPARTEMENTS).map(([d, cs]) => `<optgroup label="${esc(d)}">${cs.filter(c => !VILLES_PRIORITAIRES.includes(c)).map(c => opt(c, c, cur)).join("")}</optgroup>`).join("")}</select>`;
+}
+function emptyState(title, text, btn = "") { return `<div class="empty"><h3>${esc(title)}</h3><p>${text}</p>${btn}</div>`; }
+function bars(rows, cls = "") {
+  const max = Math.max(1, ...rows.map(r => r.v));
+  return `<div class="bars ${cls}">${rows.map(r => `<div class="bar-row"><span class="lbl" title="${esc(r.l)}">${esc(r.l)}</span><div class="bar-track"><div class="bar-fill ${r.o ? "o" : ""}" style="width:${(r.v / max * 100).toFixed(1)}%;${r.c ? `background:${r.c}` : ""}"></div></div><span class="num r" style="text-align:right">${esc(r.t ?? fmtNum(r.v))}</span></div>`).join("")}</div>`;
+}
+
+/* =====================================================================
+   Module 1 — Annuaire des entreprises + carte + fiche
+   ===================================================================== */
+const PAGE_SIZE = 50;
+const mapState = { map: null, layer: null, geo: null };
+
+VIEWS.annuaire = function () {
+  const f = S.f; const list = filteredEntreprises(); const total = S.entreprises.size;
+  const sources = [...new Set([...S.entreprises.values()].map(e => e.source).filter(Boolean))].sort();
+  const villes = [...new Set([...S.entreprises.values()].map(e => e.ville).filter(Boolean))];
+  const head = `<div class="page-head"><div><div class="eyebrow">Module 1</div><h1>Annuaire des entreprises</h1><p class="sub">Données publiques des entreprises de Cotonou et Porto-Novo, extensibles à toutes les communes du Bénin. Chaque fiche indique sa source et sa date de vérification.</p></div>
+  <div class="actions"><button type="button" data-act="export-annuaire" data-fmt="csv">CSV</button><button type="button" data-act="export-annuaire" data-fmt="xlsx">Excel</button><button type="button" data-act="export-annuaire" data-fmt="pdf">PDF</button><button type="button" onclick="location.hash='import'">Importer</button><button type="button" class="primary" data-act="new-entreprise">Nouvelle entreprise</button></div></div>`;
+  const filters = `<div class="filters">
+    <label class="q">Rechercher<input id="f-q" type="search" placeholder="Raison sociale, activité, quartier, téléphone, IFU…" value="${esc(f.q)}"></label>
+    <label>Ville${villeSelectFilter(villes, f.ville)}</label>
+    <label>Secteur<select id="f-secteur">${opt("", "Tous", f.secteur)}${SECTEURS.map(s => opt(s, s, f.secteur)).join("")}</select></label>
+    <label>Statut commercial<select id="f-statut" ${S.canWrite ? "" : "disabled"}>${opt("", "Tous", f.statut)}${STATUTS.map(s => opt(s.k, s.l, f.statut)).join("")}</select></label>
+    <label>Source<select id="f-source">${opt("", "Toutes", f.source)}${sources.map(s => opt(s, s, f.source)).join("")}</select></label>
+    <label>Prospection<select id="f-optout" ${S.canWrite ? "" : "disabled"}>${opt("", "Toutes", f.optout)}${opt("non", "Prospectables", f.optout)}${opt("oui", "Refus de prospection", f.optout)}</select></label>
+  </div>`;
+  const bar = `<div class="panel-h"><div class="row" style="align-items:center;gap:10px"><span id="ann-count" class="muted num">${annCountText(list.length, total)}</span>${S.canWrite ? `<label class="check"><input type="checkbox" id="f-mine" ${f.mine ? "checked" : ""}> Mes prospects</label>` : ""}${hasFilters() ? `<button type="button" class="ghost sm" data-act="reset-filters">Effacer les filtres</button>` : ""}</div>
+    <div class="seg" role="group" aria-label="Affichage"><button type="button" data-act="ann-mode" data-m="liste" aria-pressed="${S.annuaireMode === "liste"}">Liste</button><button type="button" data-act="ann-mode" data-m="carte" aria-pressed="${S.annuaireMode === "carte"}">Carte</button></div></div>`;
+  let body;
+  if (!S.loaded.entreprises && !total) body = `<div class="loading">Chargement de l'annuaire…</div>`;
+  else if (!total) body = emptyState("L'annuaire est vide", "Aucune entreprise n'est encore enregistrée. Importez un export OpenStreetMap / Overture (GeoJSON), un fichier Excel ou CSV issu d'un annuaire professionnel, ou créez une fiche à partir d'informations vérifiées.", `<div class="actions"><button type="button" class="primary" onclick="location.hash='import'">Importer des données</button><button type="button" data-act="new-entreprise">Créer une fiche</button></div>`);
+  else if (S.annuaireMode === "carte") body = `<div id="map" role="region" aria-label="Carte des entreprises"></div><div class="map-legend">${STATUTS.map(s => `<span><span class="dot" style="background:${s.c}"></span>${esc(s.l)}</span>`).join("")}<span class="right">Fond : frontières Natural Earth (domaine public). Positions : coordonnées GPS des fiches.</span></div>`;
+  else body = tableEntreprises(list);
+  return head + `<div class="panel">${filters}${bar}${body}</div>`;
+};
+VIEWS.annuaire.after = function () {
+  const set = (k, v) => { S.f[k] = v; S.page = 0; ls("filtres", S.f); scheduleRender(); };
+  const q = $("#f-q"); if (q) q.addEventListener("input", debounce(() => set("q", q.value), 180));
+  ["ville", "secteur", "statut", "source", "optout"].forEach(k => { const el = $("#f-" + k); if (el) el.addEventListener("change", () => set(k, el.value)); });
+  const m = $("#f-mine"); if (m) m.addEventListener("change", () => set("mine", m.checked));
+  if (S.annuaireMode === "carte" && $("#map")) initMap(); else destroyMap();
+};
+function villeSelectFilter(villes, cur) {
+  const others = villes.filter(v => !VILLES_PRIORITAIRES.includes(v)).sort((a, b) => a.localeCompare(b, "fr"));
+  return `<select id="f-ville">${opt("", "Toutes", cur)}${VILLES_PRIORITAIRES.map(v => opt(v, v, cur)).join("")}${others.map(v => opt(v, v, cur)).join("")}</select>`;
+}
+const hasFilters = () => S.f.q || S.f.ville || S.f.secteur || S.f.statut || S.f.source || S.f.mine || S.f.optout;
+const annCountText = (n, t) => `${fmtNum(n)} entreprise${n > 1 ? "s" : ""}${n !== t ? ` sur ${fmtNum(t)}` : ""}`;
+function updateAnnuaireCounts() { const el = $("#ann-count"); if (el) el.textContent = annCountText(filteredEntreprises().length, S.entreprises.size); }
+ACTIONS["reset-filters"] = () => { S.f = { q: "", ville: "", secteur: "", statut: "", source: "", mine: false, optout: "" }; ls("filtres", S.f); render(true); };
+ACTIONS["ann-mode"] = d => { S.annuaireMode = d.m; render(true); };
+ACTIONS["page"] = d => { S.page = Number(d.p); render(true); $("#main").scrollIntoView(); };
+
+function tableEntreprises(list) {
+  if (!list.length) return emptyState("Aucun résultat", "Aucune entreprise ne correspond à ces critères. Modifiez la recherche ou effacez les filtres.");
+  const pages = Math.ceil(list.length / PAGE_SIZE); const p = Math.min(S.page, pages - 1);
+  const rows = list.slice(p * PAGE_SIZE, (p + 1) * PAGE_SIZE).map(e => `<tr class="click" data-act="open-fiche" data-id="${esc(e.id)}">
+    <td><div class="cell-title">${esc(e.raisonSociale)}</div><div class="cell-sub">${esc(e.activite || "Activité non renseignée")}</div></td>
+    <td class="hide-sm">${esc(e.secteur || "—")}</td>
+    <td>${esc(e.ville || "—")}<div class="cell-sub">${esc(e.quartier || "")}</div></td>
+    <td class="hide-sm num">${esc(e.telephone || "—")}</td>
+    <td>${S.canWrite ? pill(statutOf(e.id)) + (isOptOut(e.id) ? ` <span class="tag optout">Opposition</span>` : "") : ""}</td>
+    <td class="hide-sm"><span class="cell-sub">${esc(e.source || "—")}<br>${e.dateVerification ? "vérifié le " + fmtDate(e.dateVerification) : "non vérifié"}</span></td></tr>`).join("");
+  const pager = pages > 1 ? `<div class="panel-h" style="border-top:1px solid var(--line);border-bottom:0"><span class="muted small">Page ${p + 1} sur ${pages}</span><div class="actions"><button type="button" class="sm" data-act="page" data-p="${p - 1}" ${p === 0 ? "disabled" : ""}>Précédente</button><button type="button" class="sm" data-act="page" data-p="${p + 1}" ${p >= pages - 1 ? "disabled" : ""}>Suivante</button></div></div>` : "";
+  return `<div class="table-wrap"><table><thead><tr><th>Entreprise</th><th class="hide-sm">Secteur</th><th>Localisation</th><th class="hide-sm">Téléphone</th><th>${S.canWrite ? "Statut" : ""}</th><th class="hide-sm">Source</th></tr></thead><tbody>${rows}</tbody></table></div>${pager}`;
+}
+ACTIONS["open-fiche"] = d => go("fiche-" + d.id);
+
+/* ---------- Carte (Leaflet, sans tuiles externes) ---------- */
+async function initMap() {
+  if (typeof L === "undefined") { $("#map").innerHTML = emptyState("Carte indisponible", "La bibliothèque cartographique n'a pas pu être chargée."); return; }
+  destroyMap();
+  const map = L.map("map", { preferCanvas: true, zoomControl: true, attributionControl: true }).setView([6.43, 2.52], 11);
+  map.attributionControl.setPrefix(false); map.attributionControl.addAttribution("Frontières © Natural Earth");
+  mapState.map = map;
+  try {
+    if (!mapState.geo) { const r = await fetch("benin-geo.json"); mapState.geo = await r.json(); }
+    if (mapState.map !== map) return;
+    const css = getComputedStyle(document.documentElement);
+    L.geoJSON(mapState.geo, { style: f => ({ color: css.getPropertyValue("--line-strong").trim() || "#999", weight: f.properties.benin ? 1.6 : 0.8, fillColor: f.properties.benin ? css.getPropertyValue("--surface").trim() : css.getPropertyValue("--surface-2").trim(), fillOpacity: 1 }), interactive: false }).addTo(map);
+    for (const [v, c] of Object.entries(CENTRES)) L.marker(c, { icon: L.divIcon({ className: "", html: `<span style="font:600 11px var(--f-body);color:var(--fg-3);white-space:nowrap;text-shadow:0 0 3px var(--surface)">${esc(v)}</span>`, iconSize: [0, 0] }), interactive: false, keyboard: false }).addTo(map);
+  } catch (e) { /* le fond est facultatif */ }
+  refreshMap(true);
+}
+function destroyMap() { if (mapState.map) { mapState.map.remove(); mapState.map = null; mapState.layer = null; } }
+function refreshMap(fit) {
+  const map = mapState.map; if (!map) return;
+  if (mapState.layer) mapState.layer.remove();
+  const layer = L.layerGroup(); const pts = [];
+  for (const e of filteredEntreprises()) {
+    if (e.lat == null || e.lon == null) continue;
+    const s = STATUT[S.canWrite ? statutOf(e.id) : "a_contacter"];
+    const m = L.circleMarker([e.lat, e.lon], { radius: 6, color: "#ffffff", weight: 1, fillColor: s.c, fillOpacity: .9 });
+    const div = document.createElement("div");
+    div.innerHTML = `<b></b><div class="muted small"></div><div style="margin-top:6px"><a href="#fiche-${esc(e.id)}">Ouvrir la fiche</a></div>`;
+    div.querySelector("b").textContent = e.raisonSociale; div.querySelector(".muted").textContent = [e.activite, e.quartier, e.ville].filter(Boolean).join(" · ");
+    m.bindPopup(div); layer.addLayer(m); pts.push([e.lat, e.lon]);
+  }
+  layer.addTo(map); mapState.layer = layer;
+  if (fit && pts.length) map.fitBounds(pts, { padding: [30, 30], maxZoom: 15 });
+}
+
+/* ---------- Fiche entreprise ---------- */
+VIEWS.fiche = function (id) {
+  const e = S.entreprises.get(id);
+  if (!e) return S.loaded.entreprises ? emptyState("Fiche introuvable", "Cette entreprise n'existe pas ou a été supprimée.", `<button type="button" onclick="location.hash='annuaire'">Retour à l'annuaire</button>`) : `<div class="loading">Chargement…</div>`;
+  const pr = prospectOf(id) || {}; const st = statutOf(id);
+  const tabs = [["infos", "Informations publiques"], ...(S.canWrite ? [["prospection", "Prospection"], ["activites", `Activités (${actsOf(id).length})`], ["dossiers", `Dossiers (${dossiersOf(id).length})`]] : []), ["historique", "Historique"]];
+  const tab = tabs.some(t => t[0] === S.ficheTab) ? S.ficheTab : "infos";
+  const head = `<div class="page-head"><div><div class="eyebrow"><a href="#annuaire">Annuaire</a> / ${esc(e.ville || "Ville non renseignée")}</div><h1>${esc(e.raisonSociale)}</h1>
+    <p class="sub">${esc([e.activite, e.secteur].filter(Boolean).join(" · ") || "Activité non renseignée")}</p>
+    <div class="row" style="gap:8px;margin-top:8px">${S.canWrite ? pill(st) : ""}${pr.optOut ? `<span class="tag optout">Refus de prospection depuis le ${fmtDate(pr.optOutDate)}</span>` : ""}${pr.client ? `<span class="tag conf">Client</span>` : ""}${S.canWrite && pr.commercial ? `<span class="tag">Suivi par ${esc(personName(pr.commercial))}</span>` : ""}</div></div>
+    <div class="actions">${S.canWrite ? `<button type="button" data-act="new-activite" data-id="${esc(id)}">Enregistrer une activité</button><button type="button" data-act="draft-email" data-id="${esc(id)}" ${pr.optOut ? "disabled title=\"Refus de prospection enregistré\"" : ""}>Proposer un e-mail</button><button type="button" class="primary" data-act="new-dossier" data-id="${esc(id)}">Créer un dossier d'assurance</button>` : ""}</div></div>`;
+  const tabBar = `<div class="tabs" role="tablist">${tabs.map(([k, l]) => `<button type="button" role="tab" aria-selected="${k === tab}" data-act="fiche-tab" data-t="${k}">${esc(l)}</button>`).join("")}</div>`;
+  let body = "";
+  if (tab === "infos") body = ficheInfos(e);
+  if (tab === "prospection") body = ficheProspection(e, pr);
+  if (tab === "activites") body = ficheActivites(e);
+  if (tab === "dossiers") body = ficheDossiers(e);
+  if (tab === "historique") body = ficheHistorique(e);
+  return head + tabBar + body;
+};
+ACTIONS["fiche-tab"] = d => { S.ficheTab = d.t; render(true); };
+
+function ficheInfos(e) {
+  const dups = findDupsFor(e, e.id);
+  const kv = (l, v, raw) => `<dt>${esc(l)}</dt><dd>${raw ? v : (v ? esc(v) : '<span class="muted">Non renseigné</span>')}</dd>`;
+  const site = safeUrl(e.siteWeb);
+  return `<div class="cols"><div class="stack">
+    ${dups.length ? `<div class="banner warn"><div><b>Doublon possible.</b> ${dups.map(d => `<a href="#fiche-${esc(d.e.id)}">${esc(d.e.raisonSociale)}</a> (${esc(d.reasons.join(", "))})`).join(" ; ")}. Vérifiez puis fusionnez depuis l'écran <a href="#doublons">Doublons</a>.</div></div>` : ""}
+    <div class="panel"><div class="panel-h"><h3>Identification</h3>${S.canWrite ? `<div class="actions"><button type="button" class="sm" data-act="edit-entreprise" data-id="${esc(e.id)}">Modifier</button>${S.isAdmin ? `<button type="button" class="sm danger" data-act="del-entreprise" data-id="${esc(e.id)}">Supprimer</button>` : ""}</div>` : ""}</div><div class="panel-b"><dl class="kv">
+      ${kv("Raison sociale", e.raisonSociale)}${kv("Activité économique", e.activite)}${kv("Secteur d'activité", e.secteur)}
+      ${kv("RCCM", e.rccm ? `<span class="mono">${esc(e.rccm)}</span>` : "", !!e.rccm)}${kv("IFU", e.ifu ? `<span class="mono">${esc(e.ifu)}</span>` : "", !!e.ifu)}
+      ${kv("Responsable", e.responsable)}${kv("Nombre de salariés", e.effectif != null ? fmtNum(e.effectif) : "")}${kv("Chiffre d'affaires", e.chiffreAffaires != null ? fmtFcfa(e.chiffreAffaires) : "")}
+    </dl></div></div>
+    <div class="panel"><div class="panel-h"><h3>Coordonnées</h3></div><div class="panel-b"><dl class="kv">
+      ${kv("Adresse", e.adresse)}${kv("Quartier", e.quartier)}${kv("Commune", e.ville ? `${esc(e.ville)}${DEP_OF[e.ville] ? ` <span class="muted">(${esc(DEP_OF[e.ville])})</span>` : ""}` : "", !!e.ville)}
+      ${kv("Coordonnées GPS", e.lat != null ? `<span class="mono">${Number(e.lat).toFixed(5)}, ${Number(e.lon).toFixed(5)}</span> · <a href="https://www.openstreetmap.org/?mlat=${Number(e.lat)}&mlon=${Number(e.lon)}#map=18/${Number(e.lat)}/${Number(e.lon)}" target="_blank" rel="noopener">Voir sur OpenStreetMap</a>` : "", e.lat != null)}
+      ${kv("Téléphone", e.telephone ? `<span class="num">${esc(e.telephone)}</span>` : "", !!e.telephone)}${kv("E-mail", e.email)}${kv("Site Internet", site ? `<a href="${esc(site)}" target="_blank" rel="noopener">${esc(e.siteWeb)}</a>` : "", !!site)}
+    </dl></div></div></div>
+    <div class="stack"><div class="panel"><div class="panel-h"><h3>Provenance</h3></div><div class="panel-b"><dl class="kv" style="grid-template-columns:110px minmax(0,1fr)">
+      ${kv("Source", e.source)}${kv("Référence", e.sourceRef ? `<span class="mono small">${esc(e.sourceRef)}</span>` : "", !!e.sourceRef)}${kv("Licence", e.licence)}${kv("Vérifiée le", e.dateVerification ? fmtDate(e.dateVerification) : "")}${kv("Créée le", fmtDateTime(e.createdAt), true)}${kv("Modifiée le", fmtDateTime(e.updatedAt), true)}
+    </dl>${S.canWrite ? `<button type="button" class="sm" style="margin-top:12px" data-act="verify-entreprise" data-id="${esc(e.id)}">Marquer comme vérifiée aujourd'hui</button>` : ""}</div></div>
+    <div class="banner info small"><div>Ces informations sont <b>publiques</b> (registres, annuaires, cartographie ouverte). Les éléments confidentiels recueillis auprès du prospect sont conservés à part, dans les onglets Prospection et Dossiers.</div></div></div></div>`;
+}
+
+function ficheProspection(e, pr) {
+  const st = statutOf(e.id);
+  return `<div class="cols"><div class="stack"><div class="panel"><div class="panel-h"><h3>Suivi commercial</h3><span class="tag conf">Confidentiel</span></div><div class="panel-b">
+    <form id="pr-form" class="grid g2">
+      <label>Statut<select name="statut" id="pr-statut">${STATUTS.map(s => opt(s.k, s.l, st)).join("")}</select></label>
+      <label>Prochaine relance<input type="date" name="prochaineRelance" id="pr-relance" value="${esc((pr.prochaineRelance || "").slice(0, 10))}"></label>
+      <label>Interlocuteur<input name="interlocuteur" id="pr-inter" value="${esc(pr.interlocuteur || "")}" placeholder="Nom et fonction"></label>
+      <label>Contact direct<input name="contactDirect" id="pr-contact" value="${esc(pr.contactDirect || "")}" placeholder="Téléphone ou e-mail fourni par le prospect"></label>
+      <label>Assureur actuel<input name="assureurActuel" id="pr-assureur" value="${esc(pr.assureurActuel || "")}"></label>
+      <label>Potentiel estimé (prime annuelle, FCFA)<input name="potentiel" id="pr-potentiel" inputmode="numeric" value="${esc(pr.potentiel ?? "")}"></label>
+      <label class="span-all">Notes<textarea name="notes" id="pr-notes" rows="3">${esc(pr.notes || "")}</textarea></label>
+      <div class="span-all actions"><button type="submit" class="primary">Enregistrer le suivi</button>${pr.commercial !== S.me.id && S.me.id ? `<button type="button" data-act="assign-me" data-id="${esc(e.id)}">M'attribuer ce prospect</button>` : ""}<span class="muted small">Commercial : ${esc(personName(pr.commercial))}</span></div>
+    </form></div></div>
+    <div class="panel"><div class="panel-h"><h3>Opposition à la prospection</h3></div><div class="panel-b stack">
+      ${pr.optOut ? `<div class="banner bad"><div><b>Refus enregistré le ${fmtDate(pr.optOutDate)}.</b> ${esc(pr.optOutMotif || "")} Aucune sollicitation commerciale ne doit être adressée à cette entreprise.</div></div><div><button type="button" data-act="optout-off" data-id="${esc(e.id)}">Lever l'opposition (sur demande écrite du prospect)</button></div>`
+      : `<p class="muted small">Si l'entreprise refuse d'être sollicitée, enregistrez son opposition : les relances, propositions d'e-mail et exports de prospection l'excluront.</p><div><button type="button" class="danger" data-act="optout-on" data-id="${esc(e.id)}">Enregistrer un refus de prospection</button></div>`}
+    </div></div></div>
+    <div class="stack"><div class="panel"><div class="panel-h"><h3>Dernières activités</h3></div><div class="panel-b">${timeline(actsOf(e.id).slice(0, 5)) || '<p class="muted small">Aucune activité enregistrée.</p>'}</div></div></div></div>`;
+}
+VIEWS.fiche.after = function (id) {
+  const f = $("#pr-form"); if (!f) return;
+  f.addEventListener("submit", async ev => {
+    ev.preventDefault(); S.formDirty = false; const d = formData(f); const pr = prospectOf(id) || {};
+    if (pr.optOut && !["non_interesse", "deja_assure", "a_contacter"].includes(d.statut) && d.statut !== pr.statut) { toast("Refus de prospection enregistré : ce statut n'est pas autorisé.", true); return; }
+    const next = { ...pr, statut: d.statut, prochaineRelance: d.prochaineRelance || null, interlocuteur: d.interlocuteur, contactDirect: d.contactDirect, assureurActuel: d.assureurActuel, potentiel: toNum(d.potentiel), notes: d.notes, commercial: pr.commercial || S.me.id, entrepriseNom: entName(id) };
+    delete next.id;
+    if (d.statut !== (pr.statut || "a_contacter")) next.statutDepuis = nowIso();
+    if (d.statut === "conclu") next.client = true;
+    if (await saveDoc("prospects", id, next, "suivi commercial", entName(id))) toast("Suivi enregistré.");
+  });
+};
+ACTIONS["assign-me"] = async d => { const pr = { ...(prospectOf(d.id) || { statut: "a_contacter" }) }; delete pr.id; pr.commercial = S.me.id; pr.entrepriseNom = entName(d.id); if (await saveDoc("prospects", d.id, pr, "attribution", entName(d.id))) toast("Prospect attribué."); };
+ACTIONS["optout-on"] = d => {
+  openModal("Refus de prospection", `<p>L'entreprise <b>${esc(entName(d.id))}</b> ne sera plus sollicitée. Le refus est daté et conservé pour preuve.</p><label>Motif ou canal du refus<input id="oo-motif" placeholder="Ex. refus exprimé par téléphone au standard"></label>`,
+    `<button type="button" data-close>Annuler</button><button type="button" class="danger" id="oo-ok">Enregistrer le refus</button>`, "narrow");
+  $("#oo-ok").onclick = async () => { const pr = { ...(prospectOf(d.id) || { statut: "a_contacter" }) }; delete pr.id; Object.assign(pr, { optOut: true, optOutDate: nowIso(), optOutMotif: $("#oo-motif").value.trim(), optOutPar: S.me.id, prochaineRelance: null, entrepriseNom: entName(d.id) }); if (["a_contacter", "contacte", "a_recontacter", "interesse", "rdv_fixe"].includes(pr.statut)) pr.statut = "non_interesse"; closeModal(); if (await saveDoc("prospects", d.id, pr, "opposition à la prospection", entName(d.id))) toast("Refus de prospection enregistré."); };
+};
+ACTIONS["optout-off"] = async d => { if (!await confirmBox("Lever l'opposition", "Confirmez-vous disposer d'une demande explicite du prospect pour reprendre contact ?", "Lever l'opposition", false)) return; const pr = { ...prospectOf(d.id) }; delete pr.id; pr.optOut = false; pr.optOutLeveeLe = nowIso(); if (await saveDoc("prospects", d.id, pr, "levée d'opposition", entName(d.id))) toast("Opposition levée."); };
+
+function timeline(acts) {
+  if (!acts.length) return "";
+  return `<div class="timeline">${acts.map(a => `<div class="tl"><div class="tl-ico">${esc(ACT_TYPES[a.type]?.i || "?")}</div><div><div class="tl-h"><b>${esc(a.objet || ACT_TYPES[a.type]?.l)}</b><span class="muted small">${fmtDateTime(a.date)}</span></div>
+    <div class="small muted">${esc(ACT_TYPES[a.type]?.l || "")}${a.resultat ? " · " + esc(a.resultat) : ""}${a.lieu ? " · " + esc(a.lieu) : ""} · ${esc(personName(a.auteur))}${a.relance ? ` · relance le ${fmtDate(a.relance)}${a.relanceFaite ? " (faite)" : ""}` : ""}</div>
+    ${a.contenu ? `<p>${esc(a.contenu)}</p>` : ""}${a.emailStatut ? `<div class="small" style="margin-top:4px"><span class="tag">${esc(a.emailStatut)}</span></div>` : ""}
+    <div class="actions" style="margin-top:4px">${a.relance && !a.relanceFaite ? `<button type="button" class="sm ghost" data-act="relance-faite" data-id="${esc(a.id)}">Relance effectuée</button>` : ""}<button type="button" class="sm ghost" data-act="edit-activite" data-id="${esc(a.id)}">Modifier</button></div></div></div>`).join("")}</div>`;
+}
+function ficheActivites(e) {
+  const acts = actsOf(e.id);
+  return `<div class="panel"><div class="panel-h"><h3>Journal des échanges</h3><div class="actions"><button type="button" class="primary sm" data-act="new-activite" data-id="${esc(e.id)}">Enregistrer une activité</button></div></div><div class="panel-b">${timeline(acts) || emptyState("Aucune activité", "Enregistrez ici les appels, e-mails, rendez-vous et comptes rendus, avec la prochaine relance.")}</div></div>`;
+}
+function ficheDossiers(e) {
+  const ds = dossiersOf(e.id);
+  return `<div class="panel"><div class="panel-h"><h3>Dossiers d'assurance</h3><button type="button" class="primary sm" data-act="new-dossier" data-id="${esc(e.id)}">Créer un dossier</button></div>${ds.length ? dossiersTable(ds) : `<div class="panel-b">${emptyState("Aucun dossier", "Créez un dossier dès que le prospect est intéressé : les informations de la fiche y sont reprises automatiquement.")}</div>`}</div>`;
+}
+function ficheHistorique(e) {
+  const ids = new Set([e.id, ...dossiersOf(e.id).map(d => d.id), ...actsOf(e.id).map(a => a.id)]);
+  const rows = S.audit.filter(a => a.cible && ids.has(a.cible.id));
+  return `<div class="panel"><div class="panel-h"><h3>Historique des modifications</h3><span class="muted small">300 dernières opérations de l'application</span></div>${auditTable(rows)}</div>`;
+}
+
+/* ---------- Formulaire entreprise ---------- */
+function entrepriseForm(e = {}) {
+  const v = k => esc(e[k] ?? "");
+  return `<form id="ent-form" class="stack" novalidate>
+  <fieldset><legend>Identification</legend><div class="grid g2">
+    <label class="span2">Raison sociale *<input name="raisonSociale" id="ef-rs" required value="${v("raisonSociale")}"></label>
+    <label>Activité économique<input name="activite" id="ef-act" value="${v("activite")}" placeholder="Ex. Quincaillerie, Transit, Clinique"></label>
+    <label>Secteur d'activité<select name="secteur" id="ef-sect">${opt("", "—", e.secteur)}${SECTEURS.map(s => opt(s, s, e.secteur)).join("")}</select></label>
+    <label>RCCM<input name="rccm" id="ef-rccm" class="mono" value="${v("rccm")}" placeholder="RB/COT/24 B 12345"></label>
+    <label>IFU (13 chiffres)<input name="ifu" id="ef-ifu" class="mono" inputmode="numeric" value="${v("ifu")}"></label>
+    <label>Responsable de l'entreprise<input name="responsable" id="ef-resp" value="${v("responsable")}"></label>
+    <label>Nombre de salariés<input name="effectif" id="ef-eff" inputmode="numeric" value="${v("effectif")}"></label>
+    <label>Chiffre d'affaires (FCFA)<input name="chiffreAffaires" id="ef-ca" inputmode="numeric" value="${v("chiffreAffaires")}"></label>
+  </div></fieldset>
+  <fieldset><legend>Localisation et contact</legend><div class="grid g2">
+    <label>Commune${villeSelect("ville", e.ville || "Cotonou", "—", "ef-ville")}</label>
+    <label>Quartier<input name="quartier" id="ef-quart" list="dl-quartiers" value="${v("quartier")}"></label>
+    <label class="span2">Adresse<input name="adresse" id="ef-adr" value="${v("adresse")}" placeholder="Rue, carré, repère"></label>
+    <label>Latitude<input name="lat" id="ef-lat" inputmode="decimal" value="${v("lat")}" placeholder="6.36…"></label>
+    <label>Longitude<input name="lon" id="ef-lon" inputmode="decimal" value="${v("lon")}" placeholder="2.41…"></label>
+    <label>Téléphone professionnel<input name="telephone" id="ef-tel" inputmode="tel" value="${v("telephone")}" placeholder="+229 01 XX XX XX XX"></label>
+    <label>E-mail professionnel<input name="email" id="ef-mail" type="email" value="${v("email")}"></label>
+    <label class="span2">Site Internet<input name="siteWeb" id="ef-web" value="${v("siteWeb")}"></label>
+  </div><datalist id="dl-quartiers">${[...QUARTIERS.Cotonou, ...QUARTIERS["Porto-Novo"]].map(q => `<option value="${esc(q)}">`).join("")}</datalist></fieldset>
+  <fieldset><legend>Provenance de l'information</legend><div class="grid g3">
+    <label>Source *<input name="source" id="ef-src" list="dl-sources" value="${v("source") || ""}" placeholder="Ex. Annuaire CCI Bénin, site officiel"></label>
+    <label>Référence (URL, identifiant)<input name="sourceRef" id="ef-ref" value="${v("sourceRef")}"></label>
+    <label>Date de vérification<input type="date" name="dateVerification" id="ef-dv" value="${esc((e.dateVerification || today()).slice(0, 10))}"></label>
+  </div><datalist id="dl-sources">${["OpenStreetMap", "Overture Maps", "Registre RCCM (GUFE / APIEx)", "Annuaire professionnel", "Site Internet de l'entreprise", "Contact direct", "Saisie terrain"].map(s => `<option value="${esc(s)}">`).join("")}</datalist></fieldset>
+  <div id="ef-dups"></div></form>`;
+}
+function readEntrepriseForm(f, prev = {}) {
+  const d = formData(f);
+  const lat = toNum(d.lat), lon = toNum(d.lon);
+  const out = { ...prev, raisonSociale: d.raisonSociale, activite: d.activite, secteur: d.secteur, rccm: d.rccm, ifu: d.ifu.replace(/\s/g, ""), responsable: d.responsable, effectif: toNum(d.effectif), chiffreAffaires: toNum(d.chiffreAffaires), ville: d.ville, departement: DEP_OF[d.ville] || "", quartier: d.quartier, adresse: d.adresse, lat, lon, telephone: d.telephone, email: d.email, siteWeb: d.siteWeb, source: d.source, sourceRef: d.sourceRef, dateVerification: d.dateVerification };
+  out.nomNorm = norm(out.raisonSociale); delete out.id;
+  return out;
+}
+function validateEntreprise(x) {
+  if (!x.raisonSociale) return "La raison sociale est obligatoire.";
+  if (!x.source) return "Indiquez la source de l'information : aucune fiche sans provenance.";
+  if (!validIfu(x.ifu)) return "L'IFU doit comporter 13 chiffres.";
+  if ((x.lat != null) !== (x.lon != null)) return "Renseignez la latitude et la longitude, ou aucune des deux.";
+  if (x.lat != null && (x.lat < 6 || x.lat > 12.5 || x.lon < 0.7 || x.lon > 3.9)) return "Les coordonnées GPS sont hors du territoire béninois.";
+  if (x.email && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(x.email)) return "L'adresse e-mail n'est pas valide.";
+  return null;
+}
+function openEntrepriseModal(e) {
+  const isNew = !e;
+  openModal(isNew ? "Nouvelle entreprise" : "Modifier la fiche", entrepriseForm(e || {}), `<button type="button" data-close>Annuler</button><button type="button" class="primary" id="ef-save">${isNew ? "Créer la fiche" : "Enregistrer"}</button>`);
+  const f = $("#ent-form"); let confirmedDup = false;
+  const check = debounce(() => {
+    if (!document.body.contains(f)) return;
+    const x = readEntrepriseForm(f); if (!x.raisonSociale && !x.telephone && !x.ifu) { $("#ef-dups").innerHTML = ""; return; }
+    const d = findDupsFor(x, e && e.id);
+    $("#ef-dups").innerHTML = d.length ? `<div class="banner warn"><div><b>Doublon probable :</b> ${d.map(z => `${esc(z.e.raisonSociale)} — ${esc(z.e.ville || "")} (${esc(z.reasons.join(", "))})`).join(" ; ")}</div></div>` : "";
+    confirmedDup = false;
+  }, 250);
+  f.addEventListener("input", check);
+  $("#ef-save").onclick = async () => {
+    const x = readEntrepriseForm(f, e || {}); const err = validateEntreprise(x);
+    if (err) { toast(err, true); return; }
+    const d = findDupsFor(x, e && e.id);
+    if (isNew && d.length && !confirmedDup) { confirmedDup = true; toast("Doublon probable détecté. Cliquez de nouveau pour créer quand même la fiche.", true); return; }
+    const id = e ? e.id : uid("e");
+    if (await saveDoc("entreprises", id, x, isNew ? "création" : "modification", x.raisonSociale)) { closeModal(); toast(isNew ? "Fiche créée." : "Fiche enregistrée."); if (isNew) go("fiche-" + id); }
+  };
+}
+ACTIONS["new-entreprise"] = () => { if (requireWrite()) openEntrepriseModal(null); };
+ACTIONS["edit-entreprise"] = d => { if (requireWrite()) openEntrepriseModal(S.entreprises.get(d.id)); };
+ACTIONS["verify-entreprise"] = async d => { const e = { ...S.entreprises.get(d.id) }; delete e.id; e.dateVerification = today(); e.verifiePar = S.me.id; if (await saveDoc("entreprises", d.id, e, "vérification", e.raisonSociale)) toast("Date de vérification mise à jour."); };
+ACTIONS["del-entreprise"] = async d => {
+  const e = S.entreprises.get(d.id);
+  if (!await confirmBox("Supprimer la fiche", `Supprimer définitivement « ${e.raisonSociale} » de l'annuaire ? Les activités et dossiers liés sont conservés.`, "Supprimer")) return;
+  if (await deleteDoc("entreprises", d.id, e.raisonSociale)) { toast("Fiche supprimée."); go("annuaire"); }
+};
+
+/* ---------- Activités ---------- */
+function openActiviteModal(entrepriseId, a) {
+  const isNew = !a; a = a || { type: "appel", date: new Date(Date.now() - new Date().getTimezoneOffset() * 60000).toISOString().slice(0, 16) };
+  const dt = (a.date || "").slice(0, 16);
+  openModal(isNew ? "Enregistrer une activité" : "Modifier l'activité", `<p class="muted small">${esc(entName(entrepriseId))}</p><form id="act-form" class="grid g2">
+    <label>Type<select name="type" id="af-type">${Object.entries(ACT_TYPES).map(([k, v]) => opt(k, v.l, a.type)).join("")}</select></label>
+    <label>Date et heure<input type="datetime-local" name="date" id="af-date" value="${esc(dt)}"></label>
+    <label class="span2">Objet<input name="objet" id="af-objet" value="${esc(a.objet || "")}" placeholder="Ex. Premier appel de présentation"></label>
+    <label>Résultat<select name="resultat" id="af-res">${["", "Joint", "Absent / messagerie", "Rappel demandé", "Intéressé", "Pas intéressé", "Rendez-vous obtenu", "Documents demandés", "Réalisé", "Annulé"].map(r => opt(r, r || "—", a.resultat)).join("")}</select></label>
+    <label>Lieu (rendez-vous)<input name="lieu" id="af-lieu" value="${esc(a.lieu || "")}"></label>
+    <label class="span2">Compte rendu / contenu<textarea name="contenu" id="af-contenu" rows="5">${esc(a.contenu || "")}</textarea></label>
+    <label>Prochaine relance<input type="date" name="relance" id="af-relance" value="${esc((a.relance || "").slice(0, 10))}"></label>
+    <label>Nouveau statut du prospect<select name="statut" id="af-statut">${opt("", "Inchangé", "")}${STATUTS.map(s => opt(s.k, s.l, "")).join("")}</select></label>
+  </form>`, `${!isNew ? `<button type="button" class="danger" id="af-del">Supprimer</button>` : ""}<button type="button" data-close>Annuler</button><button type="button" class="primary" id="af-save">Enregistrer</button>`);
+  $("#af-save").onclick = async () => {
+    const d = formData($("#act-form"));
+    if (!d.date) { toast("La date est obligatoire.", true); return; }
+    const pr = prospectOf(entrepriseId);
+    if (pr && pr.optOut && ["email", "appel", "rdv"].includes(d.type) && isNew && !/^(Pas intéressé|Annulé)$/.test(d.resultat)) {
+      if (!await confirmBox("Refus de prospection", "Cette entreprise a refusé la prospection. N'enregistrez une activité que s'il s'agit d'une demande entrante du prospect.", "C'est une demande entrante", false)) return;
+    }
+    const id = a.id || uid("t");
+    const body = { ...a, entrepriseId, entrepriseNom: entName(entrepriseId), type: d.type, date: new Date(d.date).toISOString(), objet: d.objet, resultat: d.resultat, lieu: d.lieu, contenu: d.contenu, relance: d.relance || null, auteur: a.auteur || S.me.id };
+    delete body.id;
+    if (!await saveDoc("activites", id, body, isNew ? "activité ajoutée" : "activité modifiée", entName(entrepriseId))) return;
+    // Mise à jour du suivi : statut, relance, attribution
+    const p2 = { ...(pr || { statut: "a_contacter" }) }; delete p2.id; let changed = false;
+    if (d.statut && d.statut !== p2.statut) { p2.statut = d.statut; p2.statutDepuis = nowIso(); changed = true; if (d.statut === "conclu") p2.client = true; }
+    else if (isNew && (p2.statut || "a_contacter") === "a_contacter" && ["appel", "email", "rdv"].includes(d.type)) { p2.statut = d.type === "rdv" ? "rdv_fixe" : "contacte"; p2.statutDepuis = nowIso(); changed = true; }
+    if (d.relance && d.relance !== p2.prochaineRelance) { p2.prochaineRelance = d.relance; changed = true; }
+    if (!p2.commercial) { p2.commercial = S.me.id; changed = true; }
+    p2.dernierContact = body.date; p2.entrepriseNom = entName(entrepriseId);
+    if (changed || isNew) await saveDoc("prospects", entrepriseId, p2, "suivi commercial", entName(entrepriseId), { silentAudit: !changed });
+    closeModal(); toast("Activité enregistrée.");
+  };
+  const del = $("#af-del"); if (del) del.onclick = async () => { closeModal(); if (await confirmBox("Supprimer l'activité", "Supprimer cette activité du journal ?", "Supprimer")) await deleteDoc("activites", a.id, entName(entrepriseId)); };
+}
+ACTIONS["new-activite"] = d => { if (requireWrite()) openActiviteModal(d.id, null); };
+ACTIONS["edit-activite"] = d => { const a = S.activites.get(d.id); if (a && requireWrite()) openActiviteModal(a.entrepriseId, a); };
+ACTIONS["relance-faite"] = async d => { const a = { ...S.activites.get(d.id) }; delete a.id; a.relanceFaite = true; if (await saveDoc("activites", d.id, a, "relance effectuée", a.entrepriseNom)) toast("Relance marquée comme effectuée."); };
+
+/* =====================================================================
+   Module 2 — Pipeline, agenda, propositions d'e-mails
+   Module 6 — Tableau de bord
+   ===================================================================== */
+function needWriteView(title) {
+  return `<div class="page-head"><div><h1>${esc(title)}</h1></div></div>` + emptyState("Accès réservé", "Cette rubrique contient des informations commerciales confidentielles. Elle est réservée aux commerciaux et aux administrateurs du cabinet.");
+}
+
+VIEWS.prospection = function () {
+  if (!S.canWrite) return needWriteView("Pipeline commercial");
+  const mine = S.f.mine; const q = norm(S.f.pq || "");
+  let prs = [...S.prospects.values()].filter(p => S.entreprises.has(p.id));
+  if (mine) prs = prs.filter(p => p.commercial === S.me.id);
+  if (q) prs = prs.filter(p => norm(entName(p.id)).includes(q));
+  const byStatut = Object.fromEntries(STATUTS.map(s => [s.k, []]));
+  prs.forEach(p => (byStatut[p.statut || "a_contacter"] || byStatut.a_contacter).push(p));
+  const nonSuivies = S.entreprises.size - [...S.prospects.keys()].filter(k => S.entreprises.has(k)).length;
+  const lanes = STATUTS.map(s => {
+    const items = byStatut[s.k].sort((a, b) => (a.prochaineRelance || "9").localeCompare(b.prochaineRelance || "9"));
+    return `<div class="lane"><div class="lane-h"><span><span class="dot" style="background:${s.c}"></span>${esc(s.l)}</span><span class="muted num">${items.length}${s.k === "a_contacter" && nonSuivies > 0 ? ` +${fmtNum(nonSuivies)}` : ""}</span></div>
+    ${items.slice(0, 60).map(p => { const e = S.entreprises.get(p.id); const late = p.prochaineRelance && p.prochaineRelance.slice(0, 10) < today();
+      return `<div class="card" data-act="open-fiche" data-id="${esc(p.id)}" tabindex="0"><div class="t">${esc(e.raisonSociale)}</div><div class="m">${esc([e.ville, e.secteur].filter(Boolean).join(" · "))}</div>
+      ${p.prochaineRelance ? `<div class="m" style="${late ? "color:var(--bad);font-weight:600" : ""}">Relance ${fmtDate(p.prochaineRelance)}</div>` : ""}${p.optOut ? `<span class="tag optout">Opposition</span>` : ""}${p.potentiel ? `<div class="m num">Potentiel ${fmtFcfa(p.potentiel)}</div>` : ""}</div>`; }).join("")}
+    ${items.length > 60 ? `<div class="m muted small">… et ${items.length - 60} autres</div>` : ""}
+    ${s.k === "a_contacter" && nonSuivies > 0 ? `<a class="small" href="#annuaire">${fmtNum(nonSuivies)} entreprise(s) de l'annuaire jamais contactée(s)</a>` : ""}</div>`;
+  }).join("");
+  return `<div class="page-head"><div><div class="eyebrow">Module 2</div><h1>Pipeline commercial</h1><p class="sub">Les 13 étapes de prospection, de la première prise de contact à la conclusion du contrat. Ouvrez une carte pour mettre à jour le statut ou enregistrer un échange.</p></div>
+  <div class="actions"><input id="p-q" type="search" placeholder="Filtrer par nom" value="${esc(S.f.pq || "")}" style="width:200px"><label class="check"><input type="checkbox" id="p-mine" ${mine ? "checked" : ""}> Mes prospects</label><button type="button" data-act="export-prospects" data-fmt="xlsx">Exporter (Excel)</button></div></div>
+  <div class="board">${lanes}</div>`;
+};
+VIEWS.prospection.after = function () {
+  const q = $("#p-q"); if (q) q.addEventListener("input", debounce(() => { S.f.pq = q.value; scheduleRender(); }, 180));
+  const m = $("#p-mine"); if (m) m.addEventListener("change", () => { S.f.mine = m.checked; ls("filtres", S.f); scheduleRender(); });
+};
+
+/* ---------- Agenda ---------- */
+VIEWS.agenda = function () {
+  if (!S.canWrite) return needWriteView("Agenda et rappels");
+  const all = rappels(); const mineOnly = S.f.agMine;
+  const items = mineOnly ? all.filter(i => !i.commercial || i.commercial === S.me.id) : all;
+  const groups = [["En retard", i => i.jours < 0], ["Aujourd'hui", i => i.jours === 0], ["Demain", i => i.jours === 1], ["7 prochains jours", i => i.jours > 1 && i.jours <= 7], ["Plus tard", i => i.jours > 7]];
+  const tl = { rdv: "RDV", relance: "REL", echeance: "ÉCH" };
+  const sec = groups.map(([l, fn]) => { const xs = items.filter(fn); if (!xs.length) return ""; return `<div class="panel"><div class="panel-h"><h3>${esc(l)}</h3><span class="muted num">${xs.length}</span></div><div class="panel-b"><div class="timeline">${xs.map(i => `<div class="tl"><div class="tl-ico" style="${i.retard ? "background:var(--bad-soft);color:var(--bad)" : i.type === "echeance" ? "background:var(--ochre-soft);color:var(--ochre)" : ""}">${tl[i.type]}</div><div><div class="tl-h"><a href="#fiche-${esc(i.entrepriseId)}"><b>${esc(entName(i.entrepriseId))}</b></a><span class="small ${i.retard ? "" : "muted"}" style="${i.retard ? "color:var(--bad);font-weight:600" : ""}">${i.type === "rdv" ? fmtDateTime(i.date) : fmtDate(i.date)}${i.retard ? ` · ${-i.jours} j de retard` : ""}</span></div><div class="small muted">${esc(i.label)}${i.lieu ? " · " + esc(i.lieu) : ""}${i.commercial ? " · " + esc(personName(i.commercial)) : ""}</div>
+      <div class="actions" style="margin-top:4px">${i.actId ? `<button type="button" class="sm ghost" data-act="relance-faite" data-id="${esc(i.actId)}">Relance effectuée</button>` : ""}${i.type !== "echeance" ? `<button type="button" class="sm ghost" data-act="new-activite" data-id="${esc(i.entrepriseId)}">Enregistrer l'échange</button>` : `<a class="small" href="#dossier-${esc(i.dossierId)}">Ouvrir le dossier</a>`}</div></div></div>`).join("")}</div></div></div>`; }).join("");
+  const p = S.params;
+  return `<div class="page-head"><div><div class="eyebrow">Module 2</div><h1>Agenda et rappels</h1><p class="sub">Rendez-vous, relances et échéances de contrats. Les alertes apparaissent ${p.rappelRelanceJours} jour(s) avant une relance, ${p.rappelRdvJours} jour(s) avant un rendez-vous et ${esc((p.echeanceJours || []).join(", "))} jours avant une échéance (réglable dans Administration).</p></div>
+  <div class="actions"><label class="check"><input type="checkbox" id="ag-mine" ${mineOnly ? "checked" : ""}> Mes rappels uniquement</label></div></div>
+  <div class="stack">${sec || emptyState("Aucun rappel", "Les relances et rendez-vous saisis dans les fiches entreprises apparaîtront ici, triés par date.")}</div>`;
+};
+VIEWS.agenda.after = () => { const m = $("#ag-mine"); if (m) m.addEventListener("change", () => { S.f.agMine = m.checked; scheduleRender(); }); };
+
+/* ---------- Propositions d'e-mails (validation humaine obligatoire) ---------- */
+const MODELES_EMAIL = {
+  presentation: { l: "Présentation du cabinet", sujet: "Protéger l'activité de {raison} : proposition d'échange",
+    corps: "Madame, Monsieur{resp},\n\nJe me permets de vous contacter au nom du cabinet Tadagbé, courtier en assurance installé au Bénin. Nous accompagnons les entreprises du secteur {secteur} à {ville} dans l'analyse de leurs risques et la recherche des meilleures garanties auprès des compagnies agréées.\n\nPour une activité comme la vôtre ({activite}), les points d'attention habituels sont : {risques}.\n\nSeriez-vous disponible pour un échange de 20 minutes, sans engagement, afin d'examiner vos contrats actuels et vos besoins ?\n\nJe vous remercie de votre attention.\n\n{signature}\n\n{opposition}" },
+  relance: { l: "Relance après premier contact", sujet: "Suite à notre échange — {raison}",
+    corps: "Madame, Monsieur{resp},\n\nSuite à notre récent échange, je reviens vers vous concernant la couverture d'assurance de {raison}.\n\nComme convenu, je peux vous proposer une analyse gratuite de vos contrats existants et une mise en concurrence des compagnies sur les garanties suivantes : {risques}.\n\nQuelles disponibilités auriez-vous la semaine prochaine ?\n\n{signature}\n\n{opposition}" },
+  rdv: { l: "Confirmation de rendez-vous", sujet: "Confirmation de notre rendez-vous — {raison}",
+    corps: "Madame, Monsieur{resp},\n\nJe vous confirme notre rendez-vous. Afin de préparer au mieux notre entretien, pourriez-vous rassembler si possible : vos contrats d'assurance en cours, le relevé de sinistres des trois dernières années et une estimation de la valeur de vos biens et stocks ?\n\nAu plaisir de vous rencontrer.\n\n{signature}" },
+};
+const RISQUES_SECTEUR = {
+  "Commerce et distribution": "incendie et dégâts sur les stocks, vol, responsabilité civile vis-à-vis de la clientèle",
+  "Industrie et transformation": "incendie, bris de machines, pertes d'exploitation, responsabilité civile produits",
+  "BTP et immobilier": "tous risques chantier, responsabilité civile décennale et professionnelle, engins",
+  "Transport et logistique": "flotte automobile, marchandises transportées, responsabilité du transporteur",
+  "Hôtellerie, restauration et tourisme": "incendie, responsabilité civile vis-à-vis des clients, pertes d'exploitation",
+  "Santé et pharmacie": "responsabilité civile professionnelle, matériel médical, stocks de médicaments",
+  "Agriculture et agro-industrie": "incendie des récoltes et stocks, matériel agricole, transport",
+  "Énergie et carburants": "incendie et explosion, responsabilité civile environnementale, transport",
+};
+function fillModele(m, e) {
+  const p = S.params;
+  const map = { raison: e.raisonSociale, resp: e.responsable ? " " + e.responsable : "", secteur: (e.secteur || "économique").toLowerCase(), ville: e.ville || "Cotonou", activite: (e.activite || "votre activité").toLowerCase(), risques: RISQUES_SECTEUR[e.secteur] || "dommages aux biens, responsabilité civile, flotte automobile", signature: p.signature, opposition: p.mentionOpposition };
+  const f = s => s.replace(/\{(\w+)\}/g, (_, k) => map[k] ?? "");
+  return { sujet: f(m.sujet), corps: f(m.corps) };
+}
+ACTIONS["draft-email"] = d => {
+  if (!requireWrite()) return;
+  const e = S.entreprises.get(d.id); const pr = prospectOf(d.id) || {};
+  if (pr.optOut) { toast("Refus de prospection enregistré : aucune sollicitation possible.", true); return; }
+  const dest = pr.contactDirect && pr.contactDirect.includes("@") ? pr.contactDirect : (e.email || "");
+  const first = fillModele(MODELES_EMAIL.presentation, e);
+  openModal("Proposition d'e-mail", `<div class="banner info small"><div>Ce brouillon n'est <b>jamais envoyé automatiquement</b>. Relisez-le, adaptez-le, puis validez-le : il sera enregistré dans le journal et vous pourrez le copier dans votre messagerie.</div></div>
+    <div class="grid g2"><label>Modèle<select id="em-modele">${Object.entries(MODELES_EMAIL).map(([k, m]) => opt(k, m.l, "presentation")).join("")}</select></label><label>Destinataire<input id="em-dest" value="${esc(dest)}" placeholder="adresse@entreprise.bj"></label></div>
+    <label>Objet<input id="em-sujet" value="${esc(first.sujet)}"></label>
+    <label>Message<textarea id="em-corps" rows="14">${esc(first.corps)}</textarea></label>
+    ${S.sample ? `<div class="row" style="align-items:center"><button type="button" id="em-ai">Personnaliser avec Claude</button><span class="muted small" id="em-ai-st">Claude propose une version adaptée à partir des seules données publiques de la fiche.</span></div>` : ""}
+    <label class="check"><input type="checkbox" id="em-ok"> J'ai relu ce message et je confirme qu'il peut être envoyé à ce destinataire.</label>`,
+    `<button type="button" data-close>Fermer</button><button type="button" id="em-copy">Copier le texte</button><button type="button" class="primary" id="em-validate">Valider et journaliser</button>`);
+  $("#em-modele").onchange = ev => { const r = fillModele(MODELES_EMAIL[ev.target.value], e); $("#em-sujet").value = r.sujet; $("#em-corps").value = r.corps; };
+  $("#em-copy").onclick = async () => { const txt = `Objet : ${$("#em-sujet").value}\n\n${$("#em-corps").value}`; try { await navigator.clipboard.writeText(txt); toast("Texte copié."); } catch (err) { $("#em-corps").select(); toast("Sélectionnez le texte puis copiez-le (Ctrl+C)."); } };
+  const ai = $("#em-ai");
+  if (ai) ai.onclick = async () => {
+    ai.disabled = true; $("#em-ai-st").textContent = "Rédaction en cours…";
+    const pub = { raisonSociale: e.raisonSociale, activite: e.activite, secteur: e.secteur, ville: e.ville, quartier: e.quartier, responsable: e.responsable };
+    try {
+      const r = await S.sample(`Tu es chargé d'affaires dans un cabinet de courtage en assurance au Bénin (cabinet Tadagbé). Rédige en français un e-mail de prospection B2B court (150 à 220 mots), courtois et sobre, sans promesse chiffrée, à partir de ces données publiques : ${JSON.stringify(pub)}. Base-toi sur ce brouillon et améliore-le :\n---\n${$("#em-corps").value}\n---\nConserve la signature et termine par cette mention d'opposition exacte : "${S.params.mentionOpposition}". Réponds uniquement par le corps du message, sans objet.`, { modelTier: "default", cache: false, onText: ({ text }) => { $("#em-corps").value = text; } });
+      $("#em-corps").value = r.text; $("#em-ai-st").textContent = "Version proposée par Claude : relisez-la attentivement avant validation.";
+    } catch (err) { $("#em-ai-st").textContent = err && err.code === "not_granted" ? "Assistance de Claude non autorisée pour cette page." : "Rédaction assistée indisponible pour le moment."; }
+    ai.disabled = false;
+  };
+  $("#em-validate").onclick = async () => {
+    if (!$("#em-ok").checked) { toast("Cochez la case de relecture pour valider le message.", true); return; }
+    const body = { entrepriseId: d.id, entrepriseNom: e.raisonSociale, type: "email", date: nowIso(), objet: $("#em-sujet").value, contenu: `À : ${$("#em-dest").value}\n\n${$("#em-corps").value}`, emailStatut: "Validé — à envoyer depuis la messagerie du cabinet", validePar: S.me.id, auteur: S.me.id };
+    if (await saveDoc("activites", uid("t"), body, "e-mail validé", e.raisonSociale)) {
+      const p2 = { ...(prospectOf(d.id) || { statut: "a_contacter" }) }; delete p2.id;
+      if ((p2.statut || "a_contacter") === "a_contacter") { p2.statut = "contacte"; p2.statutDepuis = nowIso(); }
+      p2.commercial = p2.commercial || S.me.id; p2.dernierContact = nowIso(); p2.entrepriseNom = e.raisonSociale;
+      await saveDoc("prospects", d.id, p2, "suivi commercial", e.raisonSociale, { silentAudit: true });
+      toast("E-mail validé et enregistré dans le journal. Copiez-le pour l'envoyer.");
+    }
+  };
+};
+
+/* ---------- Tableau de bord ---------- */
+VIEWS.tableau = function () {
+  const ents = [...S.entreprises.values()]; const prs = [...S.prospects.values()].filter(p => S.entreprises.has(p.id));
+  const nb = k => prs.filter(p => k(p.statut || "a_contacter")).length;
+  const contactees = nb(s => ST_CONTACTES.has(s)); const interesses = nb(s => ST_INTERESSES.has(s)); const offres = nb(s => ST_OFFRE_ENVOYEE.has(s)); const conclus = nb(s => s === "conclu");
+  const rdvs = [...S.activites.values()].filter(a => a.type === "rdv").length;
+  const contrats = [...S.dossiers.values()].filter(d => d.contrat && d.contrat.police);
+  const primes = contrats.reduce((s, d) => s + (toNum(d.contrat.prime) || 0), 0);
+  const comms = contrats.reduce((s, d) => s + (toNum(d.contrat.commission) || 0), 0);
+  const prev = [...S.dossiers.values()].filter(d => !(d.contrat && d.contrat.police) && d.statut !== "Classé sans suite").reduce((s, d) => s + (toNum(d.primeEstimee) || 0) * (toNum(d.tauxCommission) ?? S.params.tauxCommissionDefaut) / 100, 0);
+  const taux = contactees ? (conclus / contactees * 100) : 0;
+  const k = (v, l, d = "") => `<div class="kpi"><span class="v">${v}</span><span class="l">${esc(l)}</span>${d ? `<span class="d">${esc(d)}</span>` : ""}</div>`;
+  const kpisPub = k(fmtNum(ents.length), "Entreprises recensées", `${fmtNum(ents.filter(e => VILLES_PRIORITAIRES.includes(e.ville)).length)} à Cotonou et Porto-Novo`);
+  const kpis = S.canWrite ? kpisPub + k(fmtNum(contactees), "Entreprises contactées") + k(fmtNum(interesses), "Prospects intéressés", "intéressés et étapes suivantes") + k(fmtNum(rdvs), "Rendez-vous enregistrés") + k(fmtNum(offres), "Offres envoyées") + k(fmtNum(conclus), "Contrats conclus") + k(taux.toFixed(1).replace(".", ",") + " %", "Taux de conversion", "contrats conclus / entreprises contactées") + k(fmtFcfa(primes), "Volume de primes", `${contrats.length} police(s) enregistrée(s)`) + k(fmtFcfa(comms), "Commissions réalisées") + k(fmtFcfa(prev), "Commissions prévisionnelles", "dossiers en cours × taux de commission")
+    : kpisPub + k(fmtNum(new Set(ents.map(e => e.ville).filter(Boolean)).size), "Communes couvertes") + k(fmtNum(new Set(ents.map(e => e.secteur).filter(Boolean)).size), "Secteurs représentés");
+  const group = (keyFn, list) => { const m = new Map(); list.forEach(x => { const kk = keyFn(x) || "Non renseigné"; m.set(kk, (m.get(kk) || 0) + 1); }); return [...m.entries()].sort((a, b) => b[1] - a[1]); };
+  const villeRows = group(e => e.ville, ents).slice(0, 8).map(([l, v]) => ({ l, v }));
+  const sectRows = group(e => e.secteur, ents).slice(0, 10).map(([l, v]) => ({ l, v }));
+  let commercial = "", funnel = "", parVille = "";
+  if (S.canWrite) {
+    funnel = bars(STATUTS.map(s => ({ l: s.l, v: nb(x => x === s.k), c: s.c })), "funnel");
+    const byCom = new Map();
+    prs.forEach(p => { const c = p.commercial || "—"; const o = byCom.get(c) || { suivis: 0, contactes: 0, conclus: 0, primes: 0 }; o.suivis++; if (ST_CONTACTES.has(p.statut || "a_contacter")) o.contactes++; if (p.statut === "conclu") o.conclus++; byCom.set(c, o); });
+    contrats.forEach(d => { const c = (prospectOf(d.entrepriseId) || {}).commercial || d.createdBy || "—"; const o = byCom.get(c) || { suivis: 0, contactes: 0, conclus: 0, primes: 0 }; o.primes += toNum(d.contrat.prime) || 0; byCom.set(c, o); });
+    resolveProfiles([...byCom.keys()].filter(x => x !== "—"));
+    commercial = byCom.size ? `<div class="table-wrap"><table><thead><tr><th>Commercial</th><th class="r">Suivis</th><th class="r">Contactés</th><th class="r">Conclus</th><th class="r">Primes</th></tr></thead><tbody>${[...byCom.entries()].map(([c, o]) => `<tr><td>${esc(c === "—" ? "Non attribué" : personName(c))}</td><td class="r num">${o.suivis}</td><td class="r num">${o.contactes}</td><td class="r num">${o.conclus}</td><td class="r num">${fmtFcfa(o.primes)}</td></tr>`).join("")}</tbody></table></div>` : `<p class="muted small">Aucun prospect suivi pour l'instant.</p>`;
+    const vm = new Map(); prs.forEach(p => { const e = S.entreprises.get(p.id); const v = e.ville || "Non renseigné"; const o = vm.get(v) || { c: 0, i: 0, k: 0 }; if (ST_CONTACTES.has(p.statut || "a_contacter")) o.c++; if (ST_INTERESSES.has(p.statut)) o.i++; if (p.statut === "conclu") o.k++; vm.set(v, o); });
+    parVille = vm.size ? `<div class="table-wrap"><table><thead><tr><th>Ville</th><th class="r">Contactées</th><th class="r">Intéressées</th><th class="r">Conclues</th></tr></thead><tbody>${[...vm.entries()].sort((a, b) => b[1].c - a[1].c).map(([v, o]) => `<tr><td>${esc(v)}</td><td class="r num">${o.c}</td><td class="r num">${o.i}</td><td class="r num">${o.k}</td></tr>`).join("")}</tbody></table></div>` : "";
+  }
+  const alerts = S.canWrite ? rappels().filter(r => r.alerte).slice(0, 6) : [];
+  return `<div class="page-head"><div><div class="eyebrow">Module 6</div><h1>Tableau de bord</h1><p class="sub">Vue d'ensemble de la prospection et du portefeuille. Les indicateurs sont calculés en temps réel à partir des données saisies.</p></div>${S.canWrite ? `<div class="actions"><button type="button" class="primary" data-act="new-entreprise">Nouvelle entreprise</button></div>` : ""}</div>
+  ${!ents.length && S.loaded.entreprises ? `<div class="banner info"><div><b>Premiers pas :</b> l'annuaire est vide. Commencez par <a href="#import">importer</a> un export OpenStreetMap ou Overture de Cotonou et Porto-Novo, ou un fichier Excel/CSV issu d'un annuaire professionnel.</div></div>` : ""}
+  <div class="kpis ${S.canWrite ? "" : "k3"}">${kpis}</div>
+  <div class="grid g2">
+    ${S.canWrite ? `<div class="panel"><div class="panel-h"><h3>Entonnoir de prospection</h3><span class="muted small">prospects par statut</span></div><div class="panel-b">${funnel}</div></div>
+    <div class="panel"><div class="panel-h"><h3>À traiter</h3><a class="small" href="#agenda">Voir l'agenda</a></div><div class="panel-b">${alerts.length ? `<ul class="list-plain">${alerts.map(a => `<li><a href="#fiche-${esc(a.entrepriseId)}">${esc(entName(a.entrepriseId))}</a><div class="small muted">${esc(a.label)} · ${a.type === "rdv" ? fmtDateTime(a.date) : fmtDate(a.date)}${a.retard ? ` · <b style="color:var(--bad)">en retard</b>` : ""}</div></li>`).join("")}</ul>` : `<p class="muted small">Aucune relance ni échéance imminente.</p>`}</div></div>` : ""}
+    <div class="panel"><div class="panel-h"><h3>Entreprises par ville</h3></div><div class="panel-b">${villeRows.length ? bars(villeRows) : '<p class="muted small">Pas encore de données.</p>'}</div></div>
+    <div class="panel"><div class="panel-h"><h3>Entreprises par secteur</h3></div><div class="panel-b">${sectRows.length ? bars(sectRows.map(r => ({ ...r, o: true }))) : '<p class="muted small">Pas encore de données.</p>'}</div></div>
+    ${S.canWrite ? `<div class="panel"><div class="panel-h"><h3>Résultats par commercial</h3></div>${commercial.startsWith("<p") ? `<div class="panel-b">${commercial}</div>` : commercial}</div>
+    <div class="panel"><div class="panel-h"><h3>Résultats par ville</h3></div>${parVille || '<div class="panel-b"><p class="muted small">Aucun prospect suivi pour l\'instant.</p></div>'}</div>` : ""}
+  </div>`;
+};
+
+/* =====================================================================
+   Module 3 — Dossiers d'assurance (analyse des besoins)
+   Module 5 (amorce) — Contrat souscrit et conversion en client
+   ===================================================================== */
+function questionnaires() { return { ...QUESTIONNAIRES_DEFAUT, ...(S.params.questionnaires || {}) }; }
+
+function dossiersTable(ds) {
+  return `<div class="table-wrap"><table><thead><tr><th>Dossier</th><th>Entreprise</th><th class="hide-sm">Branches</th><th>Statut</th><th class="r hide-sm">Prime estimée</th><th class="hide-sm">Mis à jour</th></tr></thead><tbody>${ds.sort((a, b) => (b.updatedAt || "").localeCompare(a.updatedAt || "")).map(d => `<tr class="click" data-act="open-dossier" data-id="${esc(d.id)}">
+    <td><span class="mono small">${esc(d.numero || d.id)}</span></td><td><div class="cell-title">${esc(d.entrepriseNom || entName(d.entrepriseId))}</div></td>
+    <td class="hide-sm">${(d.branches || []).map(b => `<span class="tag">${esc(BRANCHES[b] || b)}</span>`).join(" ")}</td>
+    <td><span class="pill ${d.statut === "Contrat souscrit" ? "s-ok" : d.statut === "Classé sans suite" ? "s-bad" : "s-info"}">${esc(d.statut || "Brouillon")}</span></td>
+    <td class="r num hide-sm">${fmtFcfa(d.contrat && d.contrat.prime ? d.contrat.prime : d.primeEstimee)}</td><td class="hide-sm small muted">${fmtDate(d.updatedAt)}</td></tr>`).join("")}</tbody></table></div>`;
+}
+ACTIONS["open-dossier"] = d => go("dossier-" + d.id);
+
+VIEWS.dossiers = function () {
+  if (!S.canWrite) return needWriteView("Dossiers d'assurance");
+  const ds = [...S.dossiers.values()];
+  return `<div class="page-head"><div><div class="eyebrow">Module 3</div><h1>Dossiers d'assurance</h1><p class="sub">Analyse des besoins des prospects intéressés : questionnaires par branche, capitaux, garanties, franchises, contrats existants et sinistralité. Un dossier se crée depuis la fiche de l'entreprise.</p></div>
+  <div class="actions"><button type="button" data-act="export-dossiers" data-fmt="xlsx">Exporter (Excel)</button></div></div>
+  <div class="panel">${ds.length ? dossiersTable(ds) : emptyState("Aucun dossier", "Ouvrez la fiche d'une entreprise intéressée et cliquez sur « Créer un dossier d'assurance ». Les données publiques et le suivi commercial y sont repris automatiquement.", `<button type="button" onclick="location.hash='prospection'">Voir le pipeline</button>`)}</div>`;
+};
+
+ACTIONS["new-dossier"] = d => {
+  if (!requireWrite()) return;
+  const e = S.entreprises.get(d.id); const pr = prospectOf(d.id) || {};
+  const st = pr.statut || "a_contacter";
+  openModal("Créer un dossier d'assurance", `${!ST_INTERESSES.has(st) ? `<div class="banner warn small"><div>Le statut actuel est « ${esc(STATUT[st].l)} ». Un dossier est normalement ouvert lorsque le prospect est intéressé.</div></div>` : ""}
+    <p>Les informations de <b>${esc(e.raisonSociale)}</b> (identification, coordonnées, RCCM, IFU, effectif, chiffre d'affaires, assureur actuel) seront reprises dans le dossier.</p>
+    <fieldset><legend>Branches d'assurance concernées</legend><div class="grid g2">${Object.entries(BRANCHES).map(([k, l]) => `<label class="check"><input type="checkbox" name="branches" data-multi="1" value="${k}"> ${esc(l)}</label>`).join("")}</div></fieldset>
+    <label class="check"><input type="checkbox" id="nd-statut" ${["interesse", "rdv_fixe", "a_contacter", "contacte", "a_recontacter"].includes(st) ? "checked" : ""}> Passer le prospect au statut « Analyse des besoins »</label>`,
+    `<button type="button" data-close>Annuler</button><button type="button" class="primary" id="nd-ok">Créer le dossier</button>`);
+  $("#nd-ok").onclick = async () => {
+    const branches = $$("input[name=branches]:checked").map(x => x.value);
+    if (!branches.length) { toast("Sélectionnez au moins une branche d'assurance.", true); return; }
+    const id = uid("d"); const n = S.dossiers.size + 1;
+    const snap = {}; ["raisonSociale", "activite", "secteur", "adresse", "quartier", "ville", "telephone", "email", "siteWeb", "responsable", "rccm", "ifu", "effectif", "chiffreAffaires", "lat", "lon"].forEach(k => { if (e[k] != null && e[k] !== "") snap[k] = e[k]; });
+    const body = { numero: `DOS-${new Date().getFullYear()}-${String(n).padStart(4, "0")}`, entrepriseId: d.id, entrepriseNom: e.raisonSociale, entreprise: snap, interlocuteur: pr.interlocuteur || e.responsable || "", contactDirect: pr.contactDirect || "", branches, reponses: {}, capitaux: [], garanties: "", franchises: "", contratsExistants: pr.assureurActuel ? [{ assureur: pr.assureurActuel, branche: "", police: "", echeance: "", prime: null }] : [], sinistres: [], documents: [], statut: "Brouillon", primeEstimee: pr.potentiel ?? null, tauxCommission: S.params.tauxCommissionDefaut, contrat: null, commercial: pr.commercial || S.me.id };
+    if (!await saveDoc("dossiers", id, body, "dossier créé", e.raisonSociale)) return;
+    if ($("#nd-statut").checked) { const p2 = { ...(pr.statut ? pr : { statut: "a_contacter" }) }; delete p2.id; p2.statut = "analyse"; p2.statutDepuis = nowIso(); p2.commercial = p2.commercial || S.me.id; p2.entrepriseNom = e.raisonSociale; await saveDoc("prospects", d.id, p2, "suivi commercial", e.raisonSociale); }
+    closeModal(); toast("Dossier créé."); go("dossier-" + id);
+  };
+};
+
+/* Lignes répétables (capitaux, contrats, sinistres, documents) */
+const REPEAT = {
+  capitaux: { l: "Capitaux à assurer", add: "Ajouter un capital", cols: [["libelle", "Bien ou risque", "text"], ["branche", "Branche", "branche"], ["montant", "Montant (FCFA)", "num"]] },
+  contratsExistants: { l: "Contrats existants", add: "Ajouter un contrat", cols: [["assureur", "Assureur", "text"], ["branche", "Branche", "branche"], ["police", "N° de police", "text"], ["echeance", "Échéance", "date"], ["prime", "Prime annuelle (FCFA)", "num"]] },
+  sinistres: { l: "Sinistres antérieurs (5 dernières années)", add: "Ajouter un sinistre", cols: [["date", "Date", "date"], ["branche", "Branche", "branche"], ["nature", "Nature et circonstances", "text"], ["montant", "Montant (FCFA)", "num"], ["statut", "Statut", "text"]] },
+  documents: { l: "Documents et pièces jointes (références)", add: "Ajouter un document", cols: [["nom", "Intitulé", "text"], ["type", "Type", "doctype"], ["reference", "Emplacement / référence", "text"], ["date", "Reçu le", "date"]] },
+};
+const DOC_TYPES = ["Contrat existant", "Conditions particulières", "Relevé de sinistralité", "Inventaire / liste de biens", "Carte grise", "Plan / photos du site", "Statuts / RCCM", "Autre"];
+function repeatField(key, rows) {
+  const def = REPEAT[key];
+  const cell = (c, r, i) => { const [k, , t] = c; const v = r[k] ?? ""; const nm = `${key}.${i}.${k}`; const idA = `rp-${key}-${i}-${k}`;
+    if (t === "branche") return `<select name="${nm}" id="${idA}">${opt("", "—", v)}${Object.entries(BRANCHES).map(([bk, bl]) => opt(bk, bl, v)).join("")}</select>`;
+    if (t === "doctype") return `<select name="${nm}" id="${idA}">${opt("", "—", v)}${DOC_TYPES.map(x => opt(x, x, v)).join("")}</select>`;
+    return `<input name="${nm}" id="${idA}" ${t === "date" ? 'type="date"' : t === "num" ? 'inputmode="numeric"' : ""} value="${esc(v)}">`; };
+  return `<fieldset><legend>${esc(def.l)}</legend><div class="table-wrap"><table><thead><tr>${def.cols.map(c => `<th>${esc(c[1])}</th>`).join("")}<th></th></tr></thead><tbody>${rows.map((r, i) => `<tr>${def.cols.map(c => `<td style="min-width:${c[2] === "text" ? 180 : 130}px">${cell(c, r, i)}</td>`).join("")}<td><button type="button" class="sm ghost" data-act="rp-del" data-k="${key}" data-i="${i}" aria-label="Retirer la ligne">✕</button></td></tr>`).join("") || `<tr><td colspan="${def.cols.length + 1}" class="muted small">Aucune ligne.</td></tr>`}</tbody></table></div><button type="button" class="sm" style="margin-top:8px" data-act="rp-add" data-k="${key}">${esc(def.add)}</button></fieldset>`;
+}
+
+let DRAFT = null; // copie de travail du dossier ouvert
+VIEWS.dossier = function (id) {
+  if (!S.canWrite) return needWriteView("Dossier d'assurance");
+  const d = S.dossiers.get(id);
+  if (!d) return S.loaded.dossiers ? emptyState("Dossier introuvable", "Ce dossier n'existe pas ou a été supprimé.") : `<div class="loading">Chargement…</div>`;
+  if (!DRAFT || DRAFT.id !== id) DRAFT = JSON.parse(JSON.stringify(d));
+  const x = DRAFT; const e = x.entreprise || {}; const Q = questionnaires(); const c = x.contrat || {};
+  const sum = (x.capitaux || []).reduce((s, r) => s + (toNum(r.montant) || 0), 0);
+  return `<div class="page-head"><div><div class="eyebrow"><a href="#dossiers">Dossiers</a> / <span class="mono">${esc(x.numero)}</span></div><h1>${esc(x.entrepriseNom)}</h1><p class="sub">Dossier d'analyse des besoins · ${(x.branches || []).map(b => esc(BRANCHES[b])).join(", ")}</p></div>
+  <div class="actions"><a class="btn" href="#fiche-${esc(x.entrepriseId)}">Fiche entreprise</a><button type="button" data-act="pdf-dossier" data-id="${esc(id)}">Synthèse PDF</button><button type="button" class="primary" data-act="save-dossier" data-id="${esc(id)}">Enregistrer le dossier</button></div></div>
+  <form id="dos-form" class="stack" novalidate>
+  <div class="grid g2">
+    <div class="panel"><div class="panel-h"><h3>Entreprise (repris de la fiche)</h3><span class="tag">Public</span></div><div class="panel-b"><dl class="kv" style="grid-template-columns:130px minmax(0,1fr)">
+      ${[["Raison sociale", e.raisonSociale], ["Activité", e.activite], ["Secteur", e.secteur], ["Adresse", [e.adresse, e.quartier, e.ville].filter(Boolean).join(", ")], ["RCCM / IFU", [e.rccm, e.ifu].filter(Boolean).join(" · ")], ["Effectif", e.effectif != null ? fmtNum(e.effectif) : ""], ["Chiffre d'affaires", e.chiffreAffaires != null ? fmtFcfa(e.chiffreAffaires) : ""]].map(([l, v]) => `<dt>${esc(l)}</dt><dd>${v ? esc(v) : '<span class="muted">—</span>'}</dd>`).join("")}
+    </dl></div></div>
+    <div class="panel"><div class="panel-h"><h3>Suivi du dossier</h3><span class="tag conf">Confidentiel</span></div><div class="panel-b grid g2">
+      <label>Statut<select name="statut" id="dx-statut">${DOSSIER_STATUTS.map(s => opt(s, s, x.statut)).join("")}</select></label>
+      <label>Interlocuteur<input name="interlocuteur" id="dx-inter" value="${esc(x.interlocuteur || "")}"></label>
+      <label>Prime annuelle estimée (FCFA)<input name="primeEstimee" id="dx-prime" inputmode="numeric" value="${esc(x.primeEstimee ?? "")}"></label>
+      <label>Taux de commission prévu (%)<input name="tauxCommission" id="dx-taux" inputmode="decimal" value="${esc(x.tauxCommission ?? "")}"></label>
+      <fieldset class="span-all" style="padding:8px 12px"><legend>Branches</legend><div class="grid g2">${Object.entries(BRANCHES).map(([k, l]) => `<label class="check"><input type="checkbox" name="branches" data-multi="1" value="${k}" ${(x.branches || []).includes(k) ? "checked" : ""} data-act="dx-branches"> ${esc(l)}</label>`).join("")}</div></fieldset>
+    </div></div>
+  </div>
+  ${(x.branches || []).map(b => `<fieldset><legend>Questionnaire — ${esc(BRANCHES[b])}</legend><div class="grid g2">${(Q[b] || []).map((q, i) => `<label>${esc(q)}<input name="rep.${b}.${i}" id="q-${b}-${i}" value="${esc(((x.reponses || {})[b] || {})[q] ?? "")}"></label>`).join("")}</div></fieldset>`).join("")}
+  ${repeatField("capitaux", x.capitaux || [])}
+  <div class="panel"><div class="panel-b"><b>Total des capitaux déclarés :</b> <span class="num">${fmtFcfa(sum)}</span></div></div>
+  <div class="grid g2"><label>Garanties souhaitées<textarea name="garanties" id="dx-gar" rows="4" placeholder="Ex. Incendie, explosion, dégâts des eaux, émeutes et mouvements populaires…">${esc(x.garanties || "")}</textarea></label>
+  <label>Franchises acceptables<textarea name="franchises" id="dx-fr" rows="4" placeholder="Ex. 10 % du sinistre, minimum 250 000 FCFA">${esc(x.franchises || "")}</textarea></label></div>
+  ${repeatField("contratsExistants", x.contratsExistants || [])}
+  ${repeatField("sinistres", x.sinistres || [])}
+  ${repeatField("documents", x.documents || [])}
+  <p class="muted small">Le dépôt de fichiers n'est pas encore activé : indiquez l'emplacement des pièces (dossier partagé du cabinet, référence courrier). Voir la feuille de route.</p>
+  <fieldset><legend>Contrat souscrit (Module 5)</legend>
+    <p class="muted small" style="margin-bottom:10px">La saisie d'un numéro de police transforme automatiquement le prospect en client et place le statut à « Contrat conclu ».</p>
+    <div class="grid g3">
+      <label>Compagnie d'assurance<input name="c.compagnie" id="cx-cie" value="${esc(c.compagnie || "")}"></label>
+      <label>Numéro de police<input name="c.police" id="cx-pol" class="mono" value="${esc(c.police || "")}"></label>
+      <label>Statut du paiement<select name="c.paiement" id="cx-pai">${PAIEMENT_STATUTS.map(s => opt(s, s, c.paiement || "En attente")).join("")}</select></label>
+      <label>Date d'effet<input type="date" name="c.effet" id="cx-eff" value="${esc(c.effet || "")}"></label>
+      <label>Date d'échéance<input type="date" name="c.echeance" id="cx-ech" value="${esc(c.echeance || "")}"></label>
+      <label>Prime annuelle (FCFA)<input name="c.prime" id="cx-prime" inputmode="numeric" value="${esc(c.prime ?? "")}"></label>
+      <label>Commission du courtier (FCFA)<input name="c.commission" id="cx-com" inputmode="numeric" value="${esc(c.commission ?? "")}"></label>
+      <label class="span2">Garanties souscrites<input name="c.garanties" id="cx-gar" value="${esc(c.garanties || "")}"></label>
+    </div></fieldset>
+  </form>`;
+};
+function readDossierForm() {
+  const f = $("#dos-form"); if (!f || !DRAFT) return DRAFT;
+  const x = DRAFT; const Q = questionnaires();
+  x.statut = $("#dx-statut").value; x.interlocuteur = $("#dx-inter").value.trim(); x.primeEstimee = toNum($("#dx-prime").value); x.tauxCommission = toNum($("#dx-taux").value);
+  x.branches = $$("input[name=branches]:checked", f).map(i => i.value);
+  x.garanties = $("#dx-gar").value; x.franchises = $("#dx-fr").value;
+  x.reponses = x.reponses || {};
+  $$("[name^='rep.']", f).forEach(el => { const [, b, i] = el.name.split("."); const q = (Q[b] || [])[i]; if (!q) return; (x.reponses[b] ||= {})[q] = el.value.trim(); });
+  for (const key of Object.keys(REPEAT)) {
+    const rows = x[key] || [];
+    $$(`[name^='${key}.']`, f).forEach(el => { const [, i, k] = el.name.split("."); const t = REPEAT[key].cols.find(c => c[0] === k)[2]; rows[i] = rows[i] || {}; rows[i][k] = t === "num" ? toNum(el.value) : el.value.trim(); });
+    x[key] = rows;
+  }
+  const c = {}; $$("[name^='c.']", f).forEach(el => { const k = el.name.slice(2); c[k] = ["prime", "commission"].includes(k) ? toNum(el.value) : el.value.trim(); });
+  x.contrat = Object.values(c).some(v => v != null && v !== "" && v !== "En attente") ? c : null;
+  return x;
+}
+ACTIONS["rp-add"] = d => { readDossierForm(); (DRAFT[d.k] ||= []).push({}); render(true); };
+ACTIONS["rp-del"] = d => { readDossierForm(); DRAFT[d.k].splice(Number(d.i), 1); render(true); };
+document.addEventListener("change", e => { if (e.target.matches("[data-act='dx-branches']")) { readDossierForm(); render(true); } });
+ACTIONS["dx-branches"] = () => {}; // géré par l'événement change
+ACTIONS["save-dossier"] = async d => {
+  const x = readDossierForm(); if (!x) return;
+  if (!x.branches.length) { toast("Le dossier doit comporter au moins une branche.", true); return; }
+  const c = x.contrat;
+  if (c && c.police && (!c.compagnie || !c.effet || !c.echeance)) { toast("Pour enregistrer le contrat, indiquez la compagnie, la date d'effet et la date d'échéance.", true); return; }
+  if (c && c.effet && c.echeance && c.echeance <= c.effet) { toast("La date d'échéance doit être postérieure à la date d'effet.", true); return; }
+  const wasContract = !!(S.dossiers.get(d.id)?.contrat?.police);
+  if (c && c.police) x.statut = "Contrat souscrit";
+  const body = { ...x }; delete body.id;
+  if (!await saveDoc("dossiers", d.id, body, "dossier modifié", x.entrepriseNom)) return;
+  if (c && c.police && !wasContract) {
+    const p2 = { ...(prospectOf(x.entrepriseId) || { statut: "a_contacter" }) }; delete p2.id;
+    Object.assign(p2, { statut: "conclu", statutDepuis: nowIso(), client: true, clientDepuis: nowIso(), commercial: p2.commercial || S.me.id, prochaineRelance: null, entrepriseNom: x.entrepriseNom });
+    await saveDoc("prospects", x.entrepriseId, p2, "conversion en client", x.entrepriseNom);
+    toast("Contrat enregistré : l'entreprise est désormais cliente.");
+  } else toast("Dossier enregistré.");
+  DRAFT = null; render(true);
+};
+
+/* =====================================================================
+   Doublons, import, exports, administration (Module 7), feuille de route, démarrage
+   ===================================================================== */
+
+/* ---------- Doublons ---------- */
+VIEWS.doublons = function () {
+  const pairs = allDupPairs();
+  const card = e => `<div><a href="#fiche-${esc(e.id)}" class="cell-title">${esc(e.raisonSociale)}</a><div class="cell-sub">${esc([e.activite, e.quartier, e.ville].filter(Boolean).join(" · "))}</div><div class="cell-sub num">${esc([e.telephone, e.ifu && "IFU " + e.ifu, e.rccm].filter(Boolean).join(" · "))}</div><div class="cell-sub">${esc(e.source || "")} · ${e.dateVerification ? "vérifié le " + fmtDate(e.dateVerification) : "non vérifié"}</div></div>`;
+  return `<div class="page-head"><div><div class="eyebrow">Module 1</div><h1>Détection des doublons</h1><p class="sub">Rapprochement par IFU, RCCM, téléphone (format à 8 ou 10 chiffres), e-mail, nom normalisé (sans SARL, SA, Ets…) et proximité GPS. La fusion conserve la première fiche et la complète avec les champs vides de la seconde.</p></div></div>
+  <div class="panel"><div class="panel-h"><h3>${pairs.length} paire(s) à examiner</h3></div>${pairs.length ? pairs.slice(0, 100).map(p => `<div class="dup-pair">${card(p.a)}${card(p.b)}<div class="stack" style="gap:6px;min-width:180px"><span class="small"><b>Score ${p.score}</b> · ${esc(p.reasons.join(", "))}</span>${S.canWrite ? `<button type="button" class="sm primary" data-act="merge" data-a="${esc(p.a.id)}" data-b="${esc(p.b.id)}">Fusionner dans la 1re</button><button type="button" class="sm" data-act="merge" data-a="${esc(p.b.id)}" data-b="${esc(p.a.id)}">Fusionner dans la 2de</button><button type="button" class="sm ghost" data-act="not-dup" data-k="${esc(p.k)}">Ce ne sont pas des doublons</button>` : ""}</div></div>`).join("") : `<div class="panel-b">${emptyState("Aucun doublon détecté", "L'annuaire ne contient pas de fiches suspectées d'être en double.")}</div>`}</div>`;
+};
+ACTIONS["merge"] = async d => {
+  const a = S.entreprises.get(d.a), b = S.entreprises.get(d.b); if (!a || !b) return;
+  if (!await confirmBox("Fusionner les fiches", `La fiche « ${b.raisonSociale} » sera supprimée après avoir complété « ${a.raisonSociale} ». Ses activités, son suivi et ses dossiers seront rattachés à la fiche conservée.`, "Fusionner", false)) return;
+  const m = { ...a }; delete m.id;
+  for (const [k, v] of Object.entries(b)) if (k !== "id" && (m[k] == null || m[k] === "") && v != null && v !== "") m[k] = v;
+  m.sourcesFusionnees = [...(a.sourcesFusionnees || []), { source: b.source, ref: b.sourceRef || b.id, le: today() }];
+  if (!await saveDoc("entreprises", a.id, m, "fusion", `${a.raisonSociale} ← ${b.raisonSociale}`)) return;
+  for (const act of S.activites.values()) if (act.entrepriseId === b.id) { const x = { ...act, entrepriseId: a.id, entrepriseNom: a.raisonSociale }; delete x.id; await saveDoc("activites", act.id, x, "rattachement", a.raisonSociale, { silentAudit: true }); }
+  for (const dos of S.dossiers.values()) if (dos.entrepriseId === b.id) { const x = { ...dos, entrepriseId: a.id }; delete x.id; await saveDoc("dossiers", dos.id, x, "rattachement", a.raisonSociale, { silentAudit: true }); }
+  const pb = prospectOf(b.id); if (pb && !prospectOf(a.id)) { const x = { ...pb, entrepriseNom: a.raisonSociale }; delete x.id; await saveDoc("prospects", a.id, x, "rattachement", a.raisonSociale, { silentAudit: true }); }
+  if (pb) await S.db.collection("prospects").doc(b.id).delete().catch(() => {});
+  await deleteDoc("entreprises", b.id, b.raisonSociale);
+  toast("Fiches fusionnées.");
+};
+ACTIONS["not-dup"] = async d => {
+  if (!requireWrite()) return;
+  const next = [...S.ignores, d.k];
+  try { await S.db.doc("meta/doublons").set({ ignores: next, updatedAt: nowIso() }); S.ignores = new Set(next); logAudit("doublon écarté", { col: "meta", id: "doublons", label: d.k }); render(true); } catch (e) { toast(dbErr(e), true); }
+};
+
+/* ---------- Import ---------- */
+const FIELDS = [
+  ["raisonSociale", "Raison sociale", ["raison sociale", "raison", "nom", "name", "entreprise", "societe", "denomination", "company", "nom commercial"]],
+  ["activite", "Activité économique", ["activite", "activity", "objet", "categorie", "category", "type", "metier"]],
+  ["secteur", "Secteur d'activité", ["secteur", "sector", "branche", "industrie"]],
+  ["adresse", "Adresse", ["adresse", "address", "rue", "localisation"]],
+  ["quartier", "Quartier", ["quartier", "arrondissement", "district", "zone"]],
+  ["ville", "Commune / ville", ["ville", "commune", "city", "localite", "town"]],
+  ["lat", "Latitude", ["latitude", "lat", "y"]],
+  ["lon", "Longitude", ["longitude", "lon", "lng", "long", "x"]],
+  ["telephone", "Téléphone", ["telephone", "tel", "phone", "mobile", "contact", "numero"]],
+  ["email", "E-mail", ["email", "e mail", "mail", "courriel"]],
+  ["siteWeb", "Site Internet", ["site", "site web", "website", "web", "url", "internet"]],
+  ["responsable", "Responsable", ["responsable", "dirigeant", "gerant", "directeur", "manager", "contact principal", "dg"]],
+  ["rccm", "RCCM", ["rccm", "registre", "registre du commerce"]],
+  ["ifu", "IFU", ["ifu", "identifiant fiscal", "nif"]],
+  ["effectif", "Nombre de salariés", ["effectif", "salaries", "employes", "employees", "nombre de salaries"]],
+  ["chiffreAffaires", "Chiffre d'affaires", ["chiffre d affaires", "ca", "revenue", "chiffre"]],
+  ["sourceRef", "Référence source", ["reference", "ref", "id", "identifiant", "source id"]],
+  ["dateVerification", "Date de vérification", ["date de verification", "verification", "date maj", "mis a jour"]],
+];
+const OSM_ACT = {
+  "shop=supermarket": ["Supermarché", "Commerce et distribution"], "shop=convenience": ["Alimentation générale", "Commerce et distribution"], "shop=hardware": ["Quincaillerie", "Commerce et distribution"], "shop=car": ["Concession automobile", "Commerce et distribution"], "shop=car_repair": ["Garage automobile", "Services aux entreprises"], "shop=car_parts": ["Pièces automobiles", "Commerce et distribution"], "shop=clothes": ["Prêt-à-porter", "Commerce et distribution"], "shop=electronics": ["Électronique", "Commerce et distribution"], "shop=mobile_phone": ["Téléphonie mobile", "Télécoms, informatique et médias"], "shop=bakery": ["Boulangerie", "Agriculture et agro-industrie"], "shop=furniture": ["Ameublement", "Commerce et distribution"], "shop=beauty": ["Institut de beauté", "Services aux entreprises"], "shop=hairdresser": ["Salon de coiffure", "Artisanat"], "shop=cosmetics": ["Cosmétiques", "Commerce et distribution"], "shop=wholesale": ["Commerce de gros", "Commerce et distribution"], "shop=doityourself": ["Matériaux et bricolage", "BTP et immobilier"], "shop=optician": ["Opticien", "Santé et pharmacie"], "shop=computer": ["Informatique", "Télécoms, informatique et médias"], "shop=books": ["Librairie", "Commerce et distribution"], "shop=beverages": ["Boissons", "Commerce et distribution"], "shop=tyres": ["Pneumatiques", "Commerce et distribution"],
+  "amenity=bank": ["Banque", "Banque, finance et assurance"], "amenity=microfinance": ["Microfinance", "Banque, finance et assurance"], "amenity=bureau_de_change": ["Bureau de change", "Banque, finance et assurance"], "amenity=pharmacy": ["Pharmacie", "Santé et pharmacie"], "amenity=clinic": ["Clinique", "Santé et pharmacie"], "amenity=hospital": ["Hôpital", "Santé et pharmacie"], "amenity=doctors": ["Cabinet médical", "Santé et pharmacie"], "amenity=dentist": ["Cabinet dentaire", "Santé et pharmacie"], "amenity=restaurant": ["Restaurant", "Hôtellerie, restauration et tourisme"], "amenity=fast_food": ["Restauration rapide", "Hôtellerie, restauration et tourisme"], "amenity=cafe": ["Café", "Hôtellerie, restauration et tourisme"], "amenity=bar": ["Bar", "Hôtellerie, restauration et tourisme"], "amenity=fuel": ["Station-service", "Énergie et carburants"], "amenity=school": ["École", "Éducation et formation"], "amenity=university": ["Université", "Éducation et formation"], "amenity=college": ["Établissement d'enseignement", "Éducation et formation"], "amenity=kindergarten": ["École maternelle", "Éducation et formation"], "amenity=car_rental": ["Location de véhicules", "Transport et logistique"], "amenity=marketplace": ["Marché", "Commerce et distribution"],
+  "tourism=hotel": ["Hôtel", "Hôtellerie, restauration et tourisme"], "tourism=guest_house": ["Maison d'hôtes", "Hôtellerie, restauration et tourisme"], "tourism=motel": ["Motel", "Hôtellerie, restauration et tourisme"],
+  "office=insurance": ["Assurance", "Banque, finance et assurance"], "office=lawyer": ["Cabinet d'avocats", "Services aux entreprises"], "office=accountant": ["Cabinet comptable", "Services aux entreprises"], "office=company": ["Entreprise", "Services aux entreprises"], "office=logistics": ["Logistique", "Transport et logistique"], "office=telecommunication": ["Télécommunications", "Télécoms, informatique et médias"], "office=it": ["Services informatiques", "Télécoms, informatique et médias"], "office=estate_agent": ["Agence immobilière", "BTP et immobilier"], "office=ngo": ["ONG", "Associations, ONG et institutions"], "office=government": ["Administration", "Associations, ONG et institutions"], "office=construction_company": ["Entreprise de construction", "BTP et immobilier"], "office=financial": ["Services financiers", "Banque, finance et assurance"], "office=travel_agent": ["Agence de voyages", "Hôtellerie, restauration et tourisme"], "office=newspaper": ["Presse", "Télécoms, informatique et médias"],
+  "craft=tailor": ["Couture", "Artisanat"], "craft=carpenter": ["Menuiserie", "Artisanat"], "craft=metal_construction": ["Construction métallique", "Industrie et transformation"], "craft=electrician": ["Électricité", "BTP et immobilier"], "craft=plumber": ["Plomberie", "BTP et immobilier"], "craft=welder": ["Soudure", "Artisanat"],
+  "industrial=factory": ["Usine", "Industrie et transformation"], "man_made=works": ["Usine", "Industrie et transformation"], "industrial=warehouse": ["Entrepôt", "Transport et logistique"],
+};
+const OVERTURE_SECT = [[/bank|financ|insur|atm|money/, "Banque, finance et assurance"], [/hotel|restaurant|food|bar|cafe|lodging|tour/, "Hôtellerie, restauration et tourisme"], [/hospital|clinic|pharma|doctor|dentist|health|medical/, "Santé et pharmacie"], [/school|universit|college|education/, "Éducation et formation"], [/gas_station|fuel|energy/, "Énergie et carburants"], [/transport|logistic|freight|shipping|car_rental|taxi/, "Transport et logistique"], [/construct|contractor|real_estate|hardware/, "BTP et immobilier"], [/store|shop|retail|market|supermarket|wholesale/, "Commerce et distribution"], [/telecom|software|it_service|computer|media/, "Télécoms, informatique et médias"], [/farm|agri/, "Agriculture et agro-industrie"], [/manufact|factory|industr/, "Industrie et transformation"], [/ngo|non_profit|government|embassy/, "Associations, ONG et institutions"]];
+
+function guessVille(lat, lon, txt) {
+  const t = norm(txt || "");
+  if (t) { const hit = COMMUNES.find(c => norm(c.c) === t || t.includes(norm(c.c))); if (hit) return hit.c; }
+  if (lat != null) { let best = null, bd = 1e12; for (const [v, c] of Object.entries(CENTRES)) { const d = distM({ lat, lon }, { lat: c[0], lon: c[1] }); if (d < bd) { bd = d; best = v; } } if (bd < 12000) return best; }
+  return "";
+}
+function centroid(g) {
+  if (!g) return [null, null];
+  if (g.type === "Point") return [g.coordinates[1], g.coordinates[0]];
+  const pts = []; const walk = a => { if (typeof a[0] === "number") pts.push(a); else a.forEach(walk); }; walk(g.coordinates);
+  if (!pts.length) return [null, null];
+  return [pts.reduce((s, p) => s + p[1], 0) / pts.length, pts.reduce((s, p) => s + p[0], 0) / pts.length];
+}
+function fromOsm(tags, lat, lon, ref) {
+  let act = null;
+  for (const k of ["shop", "amenity", "office", "tourism", "craft", "industrial", "man_made", "healthcare"]) if (tags[k]) { act = OSM_ACT[`${k}=${tags[k]}`] || [`${k} : ${tags[k]}`.replace(/_/g, " "), k === "shop" ? "Commerce et distribution" : k === "craft" ? "Artisanat" : k === "office" ? "Services aux entreprises" : "Autre"]; break; }
+  const adr = [tags["addr:housenumber"], tags["addr:street"]].filter(Boolean).join(" ") || tags["addr:full"] || "";
+  return { raisonSociale: tags.name || tags["name:fr"] || tags.brand || "", activite: act ? act[0] : "", secteur: act ? act[1] : "", adresse: adr, quartier: tags["addr:suburb"] || tags["addr:quarter"] || tags["addr:neighbourhood"] || "", ville: guessVille(lat, lon, tags["addr:city"]), lat, lon, telephone: tags.phone || tags["contact:phone"] || tags["contact:mobile"] || "", email: tags.email || tags["contact:email"] || "", siteWeb: tags.website || tags["contact:website"] || "", responsable: "", rccm: tags["ref:RCCM"] || "", ifu: tags["ref:IFU"] || "", effectif: null, chiffreAffaires: null, sourceRef: ref, source: "OpenStreetMap", licence: "ODbL — © contributeurs OpenStreetMap" };
+}
+function fromOverture(p, lat, lon) {
+  const cat = (p.categories && p.categories.primary) || p["categories.primary"] || "";
+  const sect = (OVERTURE_SECT.find(([re]) => re.test(cat)) || [null, "Autre"])[1];
+  const adr0 = (p.addresses && p.addresses[0]) || {};
+  const first = v => Array.isArray(v) ? v[0] : (typeof v === "string" && v.startsWith("[") ? (JSON.parse(v)[0] || "") : v);
+  return { raisonSociale: (p.names && p.names.primary) || p["names.primary"] || p.name || "", activite: cat.replace(/_/g, " "), secteur: sect, adresse: adr0.freeform || "", quartier: "", ville: guessVille(lat, lon, adr0.locality), lat, lon, telephone: first(p.phones) || "", email: first(p.emails) || "", siteWeb: first(p.websites) || "", responsable: "", rccm: "", ifu: "", effectif: null, chiffreAffaires: null, sourceRef: p.id ? "overture:" + p.id : "", source: "Overture Maps", licence: "CDLA-Permissive-2.0 / ODbL selon la source" };
+}
+
+let IMP = null;
+const OVERPASS_Q = `[out:json][timeout:180];
+area["name"="Cotonou"]["boundary"="administrative"]->.a;
+area["name"="Porto-Novo"]["boundary"="administrative"]->.b;
+(.a; .b;)->.villes;
+(
+  nwr["name"]["shop"](area.villes);
+  nwr["name"]["office"](area.villes);
+  nwr["name"]["craft"](area.villes);
+  nwr["name"]["amenity"~"^(bank|microfinance|bureau_de_change|pharmacy|clinic|hospital|doctors|dentist|restaurant|fast_food|bar|cafe|fuel|school|university|college|car_rental|marketplace)$"](area.villes);
+  nwr["name"]["tourism"~"^(hotel|guest_house|motel)$"](area.villes);
+  nwr["name"]["industrial"](area.villes);
+);
+out center tags;`;
+
+VIEWS.import = function () {
+  const head = `<div class="page-head"><div><div class="eyebrow">Module 1</div><h1>Importer des données</h1><p class="sub">Fichiers Excel (.xlsx, .xls), CSV, exports GeoJSON ou JSON d'OpenStreetMap (Overpass) et d'Overture Maps. Chaque fiche importée garde sa source, sa licence et sa date de vérification ; les doublons sont signalés avant l'enregistrement.</p></div></div>`;
+  if (!S.canWrite) return head + emptyState("Accès réservé", "L'import est réservé aux commerciaux et aux administrateurs.");
+  if (!IMP) return head + `<div class="grid g2"><div class="panel"><div class="panel-h"><h3>1. Choisir un fichier</h3></div><div class="panel-b stack">
+    <label>Fichier<input type="file" id="imp-file" accept=".csv,.xlsx,.xls,.json,.geojson,.txt"></label>
+    <p class="muted small">CSV : séparateur virgule ou point-virgule, encodage UTF-8. Excel : la première feuille est lue, la première ligne doit contenir les intitulés de colonnes.</p></div></div>
+    <div class="panel"><div class="panel-h"><h3>Récupérer les entreprises depuis OpenStreetMap</h3></div><div class="panel-b stack small">
+    <p>1. Ouvrez <a href="https://overpass-turbo.eu/" target="_blank" rel="noopener">overpass-turbo.eu</a> et collez la requête ci-dessous (Cotonou et Porto-Novo).</p>
+    <pre class="code" id="ovp">${esc(OVERPASS_Q)}</pre><div><button type="button" class="sm" data-act="copy-ovp">Copier la requête</button></div>
+    <p>2. Cliquez sur « Exécuter », puis « Exporter » → « GeoJSON » (ou « données brutes »). 3. Importez le fichier ici. Pour étendre à d'autres communes, remplacez les noms de zones.</p>
+    <p class="muted">Données OSM sous licence ODbL : l'attribution « © contributeurs OpenStreetMap » est conservée sur chaque fiche. Overture Maps : exportez le thème <i>places</i> filtré sur le Bénin au format GeoJSON.</p></div></div></div>`;
+  return head + importStep2();
+};
+ACTIONS["copy-ovp"] = async () => { try { await navigator.clipboard.writeText(OVERPASS_Q); toast("Requête copiée."); } catch (e) { const r = document.createRange(); r.selectNodeContents($("#ovp")); getSelection().removeAllRanges(); getSelection().addRange(r); toast("Requête sélectionnée : copiez-la avec Ctrl+C."); } };
+VIEWS.import.after = function () {
+  const inp = $("#imp-file"); if (inp) inp.addEventListener("change", () => inp.files[0] && readImportFile(inp.files[0]));
+  const f = $("#imp-form"); if (f) f.addEventListener("change", ev => { if (ev.target.id === "imp-dupmode") { IMP.dupMode = ev.target.value; return; } readImportForm(); render(true); });
+};
+async function readImportFile(file) {
+  const ext = (file.name.split(".").pop() || "").toLowerCase();
+  try {
+    let kind = "table", rows = [], headers = [];
+    if (ext === "json" || ext === "geojson") {
+      const j = JSON.parse(await file.text());
+      if (j.type === "FeatureCollection") {
+        const isOverture = j.features.some(f => f.properties && (f.properties.names || f.properties["names.primary"] || f.properties.categories));
+        kind = isOverture ? "overture" : "osm";
+        rows = j.features.map(f => { const [lat, lon] = centroid(f.geometry); const p = f.properties || {}; if (isOverture) return fromOverture(p, lat, lon); const tags = p.tags || p; const ref = p["@id"] || p.id || f.id || ""; return fromOsm(tags, lat, lon, ref ? "osm:" + String(ref).replace(/^osm:/, "") : ""); });
+      } else if (Array.isArray(j.elements)) {
+        kind = "osm"; rows = j.elements.filter(e => e.tags).map(e => { const lat = e.lat ?? (e.center && e.center.lat) ?? null, lon = e.lon ?? (e.center && e.center.lon) ?? null; return fromOsm(e.tags, lat, lon, `osm:${e.type}/${e.id}`); });
+      } else if (Array.isArray(j)) { rows = j; headers = Object.keys(j[0] || {}); }
+      else throw new Error("format");
+    } else {
+      if (typeof XLSX === "undefined") throw new Error("xlsx");
+      let wb;
+      if (ext === "csv" || ext === "txt") { const txt = await file.text(); const l1 = txt.split(/\r?\n/)[0] || ""; wb = XLSX.read(txt, { type: "string", FS: (l1.split(";").length > l1.split(",").length) ? ";" : "," }); }
+      else wb = XLSX.read(await file.arrayBuffer(), { type: "array" });
+      const ws = wb.Sheets[wb.SheetNames[0]]; rows = XLSX.utils.sheet_to_json(ws, { defval: "", raw: false });
+      headers = rows.length ? Object.keys(rows[0]) : [];
+    }
+    if (!rows.length) { toast("Le fichier ne contient aucune ligne exploitable.", true); return; }
+    const mapping = {};
+    if (kind === "table") for (const [k, , syn] of FIELDS) { const h = headers.find(h => syn.includes(norm(h).replace(/\s+/g, " ")) || norm(h) === norm(k)); if (h) mapping[k] = h; }
+    IMP = { fileName: file.name, kind, rows, headers, mapping, source: kind === "osm" ? "OpenStreetMap" : kind === "overture" ? "Overture Maps" : file.name.replace(/\.[^.]+$/, ""), dateVerif: today(), villeDefaut: "", secteurDefaut: "", dupMode: "skip", progress: null };
+    render(true);
+  } catch (e) { toast(e.message === "xlsx" ? "La bibliothèque de lecture Excel n'est pas chargée." : "Fichier illisible : vérifiez le format (CSV, Excel, GeoJSON ou JSON Overpass).", true); }
+}
+function readImportForm() {
+  const f = $("#imp-form"); if (!f) return;
+  IMP.source = $("#imp-source").value.trim(); IMP.dateVerif = $("#imp-date").value; IMP.villeDefaut = $("#imp-ville").value; IMP.secteurDefaut = $("#imp-secteur").value; IMP.dupMode = $("#imp-dupmode").value;
+  if (IMP.kind === "table") for (const [k] of FIELDS) { const el = $("#map-" + k); if (el) IMP.mapping[k] = el.value; }
+}
+function importRecords() {
+  const out = []; const seen = new Map();
+  IMP.rows.forEach((r, i) => {
+    let x;
+    if (IMP.kind === "table") { x = {}; for (const [k] of FIELDS) { const h = IMP.mapping[k]; x[k] = h ? String(r[h] ?? "").trim() : ""; } x.lat = toNum(x.lat); x.lon = toNum(x.lon); x.effectif = toNum(x.effectif); x.chiffreAffaires = toNum(x.chiffreAffaires); x.ifu = (x.ifu || "").replace(/\s/g, ""); const v = COMMUNES.find(c => norm(c.c) === norm(x.ville)); x.ville = v ? v.c : (x.ville ? guessVille(x.lat, x.lon, x.ville) || x.ville : ""); if (x.secteur && !SECTEURS.includes(x.secteur)) { const s = SECTEURS.find(s => norm(s).includes(norm(x.secteur))); x.secteur = s || "Autre"; } }
+    else x = { ...r };
+    x.source = IMP.source || x.source; x.dateVerification = x.dateVerification || IMP.dateVerif;
+    if (!x.ville && IMP.villeDefaut) x.ville = IMP.villeDefaut; if (!x.secteur && IMP.secteurDefaut) x.secteur = IMP.secteurDefaut;
+    x.departement = DEP_OF[x.ville] || ""; x.nomNorm = norm(x.raisonSociale);
+    const id = x.sourceRef && /^(osm|overture):/.test(x.sourceRef) ? x.sourceRef.replace(/[^A-Za-z0-9_-]/g, "-") : null;
+    let statut = "nouveau", motif = "";
+    if (!x.raisonSociale) { statut = "invalide"; motif = "raison sociale absente"; }
+    else if (x.lat != null && (x.lat < 6 || x.lat > 12.5 || x.lon < 0.7 || x.lon > 3.9)) { statut = "invalide"; motif = "coordonnées hors Bénin"; }
+    else if (id && S.entreprises.has(id)) { statut = "maj"; motif = "déjà importée : complément des champs vides"; }
+    else { const d = findDupsFor(x, null); if (d.length) { statut = d[0].score >= 100 ? "doublon" : "probable"; motif = `${d[0].e.raisonSociale} (${d[0].reasons.join(", ")})`; }
+      const k = x.nomNorm + "|" + (x.ville || "") + "|" + phoneKey(x.telephone); if (statut === "nouveau" && seen.has(k)) { statut = "doublon"; motif = "en double dans le fichier (ligne " + (seen.get(k) + 2) + ")"; } seen.set(k, i); }
+    out.push({ x, id, statut, motif, ligne: i + 2 });
+  });
+  return out;
+}
+function importStep2() {
+  const recs = importRecords(); const cnt = s => recs.filter(r => r.statut === s).length;
+  const lab = { nouveau: ["Nouvelle", "s-ok"], maj: ["Mise à jour", "s-info"], probable: ["Doublon probable", "s-warn"], doublon: ["Doublon certain", "s-bad"], invalide: ["Invalide", "s-neutral"] };
+  const mapping = IMP.kind === "table" ? `<fieldset class="span-all"><legend>Correspondance des colonnes</legend><div class="grid g4">${FIELDS.map(([k, l]) => `<label>${esc(l)}<select id="map-${k}">${opt("", "— ignorer —", IMP.mapping[k])}${IMP.headers.map(h => opt(h, h, IMP.mapping[k])).join("")}</select></label>`).join("")}</div></fieldset>` : `<div class="banner info span-all small"><div>Format reconnu : <b>${IMP.kind === "osm" ? "OpenStreetMap" : "Overture Maps"}</b>. Les champs sont associés automatiquement (nom, activité, adresse, téléphone, e-mail, site, coordonnées).</div></div>`;
+  const pr = IMP.progress;
+  return `<div class="panel"><div class="panel-h"><h3>2. Vérifier « ${esc(IMP.fileName)} » — ${fmtNum(recs.length)} ligne(s)</h3><button type="button" class="sm ghost" data-act="imp-cancel">Changer de fichier</button></div><div class="panel-b">
+    <form id="imp-form" class="grid g4" onsubmit="return false">
+      <label>Source *<input id="imp-source" value="${esc(IMP.source)}"></label>
+      <label>Date de vérification<input type="date" id="imp-date" value="${esc(IMP.dateVerif)}"></label>
+      <label>Commune si absente${villeSelect("imp-ville", IMP.villeDefaut, "— ne pas remplir —", "imp-ville")}</label>
+      <label>Secteur si absent<select id="imp-secteur">${opt("", "— ne pas remplir —", IMP.secteurDefaut)}${SECTEURS.map(s => opt(s, s, IMP.secteurDefaut)).join("")}</select></label>
+      ${mapping}
+      <label class="span2">Doublons probables<select id="imp-dupmode">${opt("skip", "Ne pas les importer (recommandé)", IMP.dupMode)}${opt("import", "Les importer quand même (à fusionner ensuite)", IMP.dupMode)}</select></label>
+    </form>
+    <div class="row" style="margin-top:12px;gap:8px">${Object.entries(lab).map(([k, [l, c]]) => `<span class="pill ${c}">${l} : ${cnt(k)}</span>`).join("")}</div>
+    ${pr ? `<div style="margin-top:14px"><div class="progress"><div style="width:${(pr.done / pr.total * 100).toFixed(1)}%"></div></div><p class="small muted" style="margin-top:6px">${pr.done} / ${pr.total} enregistrée(s)${pr.errors ? ` · ${pr.errors} erreur(s)` : ""}${pr.finished ? " · terminé" : ""}</p></div>` : ""}
+    <div class="actions" style="margin-top:14px"><button type="button" class="primary" data-act="imp-run" ${pr && !pr.finished ? "disabled" : ""}>Importer ${cnt("nouveau") + cnt("maj") + (IMP.dupMode === "import" ? cnt("probable") : 0)} fiche(s)</button></div></div>
+    <div class="table-wrap"><table><thead><tr><th>Ligne</th><th>Résultat</th><th>Raison sociale</th><th class="hide-sm">Activité / secteur</th><th>Commune</th><th class="hide-sm">Téléphone</th><th class="hide-sm">GPS</th></tr></thead><tbody>${recs.slice(0, 200).map(r => `<tr><td class="num small">${r.ligne}</td><td><span class="pill ${lab[r.statut][1]}">${lab[r.statut][0]}</span>${r.motif ? `<div class="cell-sub">${esc(r.motif)}</div>` : ""}</td><td class="cell-title">${esc(r.x.raisonSociale || "—")}</td><td class="hide-sm small">${esc(r.x.activite || "")}<div class="cell-sub">${esc(r.x.secteur || "")}</div></td><td>${esc(r.x.ville || "—")}</td><td class="hide-sm num small">${esc(r.x.telephone || "")}</td><td class="hide-sm mono small">${r.x.lat != null ? Number(r.x.lat).toFixed(4) + ", " + Number(r.x.lon).toFixed(4) : ""}</td></tr>`).join("")}</tbody></table></div>${recs.length > 200 ? `<p class="muted small" style="padding:10px 16px">Aperçu limité aux 200 premières lignes.</p>` : ""}</div>`;
+}
+ACTIONS["imp-cancel"] = () => { IMP = null; render(true); };
+ACTIONS["imp-run"] = async () => {
+  if (!requireWrite()) return; readImportForm();
+  if (!IMP.source) { toast("Indiquez la source des données.", true); return; }
+  const recs = importRecords().filter(r => r.statut === "nouveau" || r.statut === "maj" || (r.statut === "probable" && IMP.dupMode === "import"));
+  if (!recs.length) { toast("Aucune fiche à importer.", true); return; }
+  IMP.progress = { done: 0, total: recs.length, errors: 0, finished: false }; render(true);
+  const stamp = nowIso(); let idx = 0; let created = 0, updated = 0;
+  const worker = async () => {
+    while (idx < recs.length) {
+      const r = recs[idx++]; const id = r.id || uid("e");
+      let body = clean({ ...r.x, createdAt: stamp, createdBy: S.me.id, updatedAt: stamp, updatedBy: S.me.id, importFichier: IMP.fileName });
+      if (r.statut === "maj") { const prev = { ...S.entreprises.get(id) }; delete prev.id; for (const [k, v] of Object.entries(body)) if (["createdAt", "createdBy"].includes(k) || (prev[k] != null && prev[k] !== "" && !["dateVerification", "updatedAt", "updatedBy"].includes(k))) delete body[k]; body = { ...prev, ...body }; }
+      for (const k of Object.keys(body)) if (body[k] === "" || body[k] == null) delete body[k];
+      try { await withRetry(() => S.db.collection("entreprises").doc(id).set(body)); r.statut === "maj" ? updated++ : created++; }
+      catch (e) { IMP.progress.errors++; if (e.code === "quota_exceeded" || e.code === "invalid_argument") { toast(dbErr(e), true); idx = recs.length; } }
+      IMP.progress.done++; if (IMP.progress.done % 10 === 0 || IMP.progress.done === recs.length) render(true);
+    }
+  };
+  await Promise.all([worker(), worker(), worker()]);
+  IMP.progress.finished = true;
+  logAudit("import", { col: "entreprises", id: "import", label: IMP.fileName }, { source: IMP.source, crees: created, misesAJour: updated, erreurs: IMP.progress.errors });
+  toast(`${created} fiche(s) créée(s), ${updated} mise(s) à jour.`); render(true);
+};
+
+/* ---------- Exports ---------- */
+const ENT_COLS = [["raisonSociale", "Raison sociale"], ["activite", "Activité"], ["secteur", "Secteur"], ["adresse", "Adresse"], ["quartier", "Quartier"], ["ville", "Commune"], ["departement", "Département"], ["lat", "Latitude"], ["lon", "Longitude"], ["telephone", "Téléphone"], ["email", "E-mail"], ["siteWeb", "Site Internet"], ["responsable", "Responsable"], ["rccm", "RCCM"], ["ifu", "IFU"], ["effectif", "Salariés"], ["chiffreAffaires", "Chiffre d'affaires (FCFA)"], ["source", "Source"], ["licence", "Licence"], ["dateVerification", "Date de vérification"]];
+function rowsFor(kind) {
+  if (kind === "annuaire") return { title: "Annuaire des entreprises", cols: ENT_COLS.map(c => c[1]), rows: filteredEntreprises().map(e => ENT_COLS.map(([k]) => e[k] ?? "")), pdfCols: [0, 1, 5, 4, 9, 17, 19] };
+  if (kind === "prospects") { const cols = ["Entreprise", "Commune", "Secteur", "Statut", "Commercial", "Prochaine relance", "Dernier contact", "Opposition", "Potentiel (FCFA)", "Assureur actuel"]; return { title: "Suivi de prospection", cols, rows: [...S.prospects.values()].filter(p => S.entreprises.has(p.id)).map(p => { const e = S.entreprises.get(p.id); return [e.raisonSociale, e.ville || "", e.secteur || "", STATUT[p.statut || "a_contacter"].l, personName(p.commercial), p.prochaineRelance || "", (p.dernierContact || "").slice(0, 10), p.optOut ? "OUI" : "", p.potentiel ?? "", p.assureurActuel || ""]; }), pdfCols: [0, 1, 3, 4, 5, 7] }; }
+  if (kind === "activites") { const cols = ["Date", "Entreprise", "Type", "Objet", "Résultat", "Auteur", "Relance", "Contenu"]; return { title: "Journal des activités", cols, rows: [...S.activites.values()].map(a => [(a.date || "").slice(0, 16).replace("T", " "), a.entrepriseNom || entName(a.entrepriseId), ACT_TYPES[a.type]?.l || a.type, a.objet || "", a.resultat || "", personName(a.auteur), a.relance || "", a.contenu || ""]), pdfCols: [0, 1, 2, 3, 4, 5] }; }
+  if (kind === "dossiers") { const cols = ["N°", "Entreprise", "Branches", "Statut", "Prime estimée", "Compagnie", "Police", "Effet", "Échéance", "Prime annuelle", "Commission", "Paiement"]; return { title: "Dossiers et contrats", cols, rows: [...S.dossiers.values()].map(d => { const c = d.contrat || {}; return [d.numero, d.entrepriseNom, (d.branches || []).map(b => BRANCHES[b]).join(", "), d.statut, d.primeEstimee ?? "", c.compagnie || "", c.police || "", c.effet || "", c.echeance || "", c.prime ?? "", c.commission ?? "", c.paiement || ""]; }), pdfCols: [0, 1, 3, 5, 6, 8, 9, 11] }; }
+}
+async function saveFile(filename, data) {
+  if (!S.downloads) { toast("Le téléchargement de fichiers n'est pas disponible dans cette vue.", true); return; }
+  try { await S.downloads.save({ filename, data }); toast("Fichier prêt : " + filename); }
+  catch (e) { if (e && e.code === "declined") return; toast(e && e.code === "rate_limited" ? "Un téléchargement est déjà en attente de confirmation." : "Le téléchargement a échoué.", true); }
+}
+async function exportData(kind, fmt) {
+  const conf = kind !== "annuaire";
+  if (conf && !S.isAdmin) { toast("L'export des données confidentielles est réservé aux administrateurs.", true); return; }
+  if (!S.canWrite && kind === "annuaire" && fmt !== "pdf") { /* lecture publique : export autorisé de l'annuaire */ }
+  const { title, cols, rows, pdfCols } = rowsFor(kind);
+  if (!rows.length) { toast("Aucune donnée à exporter.", true); return; }
+  const base = `tadagbe-${kind}-${today()}`;
+  if (fmt === "csv") { const q = v => { const s = String(v ?? ""); return /[;"\n\r]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; }; await saveFile(base + ".csv", "﻿" + [cols, ...rows].map(r => r.map(q).join(";")).join("\r\n")); }
+  else if (fmt === "xlsx") { const ws = XLSX.utils.aoa_to_sheet([cols, ...rows]); const wb = XLSX.utils.book_new(); XLSX.utils.book_append_sheet(wb, ws, title.slice(0, 31)); const out = XLSX.write(wb, { bookType: "xlsx", type: "array" }); await saveFile(base + ".xlsx", new Uint8Array(out)); }
+  else if (fmt === "pdf") { const doc = pdfDoc(title, "landscape"); doc.autoTable({ startY: 30, head: [pdfCols.map(i => cols[i])], body: rows.map(r => pdfCols.map(i => String(r[i] ?? ""))), styles: { fontSize: 8, cellPadding: 1.6 }, headStyles: { fillColor: [11, 93, 87] }, margin: { left: 12, right: 12 } }); pdfFooter(doc); await saveFile(base + ".pdf", doc.output("blob")); }
+  logAudit("export", { col: kind, id: fmt, label: `${title} (${fmt.toUpperCase()}, ${rows.length} lignes)` });
+}
+function pdfDoc(title, orientation = "portrait") {
+  const { jsPDF } = window.jspdf; const doc = new jsPDF({ orientation, unit: "mm", format: "a4" });
+  doc.setFillColor(11, 93, 87); doc.rect(0, 0, doc.internal.pageSize.getWidth(), 20, "F");
+  doc.setTextColor(255, 255, 255); doc.setFont("helvetica", "bold"); doc.setFontSize(13); doc.text("Tadagbé Business CRM", 12, 9);
+  doc.setFont("helvetica", "normal"); doc.setFontSize(10); doc.text(title, 12, 15);
+  doc.text("Édité le " + new Date().toLocaleDateString("fr-FR"), doc.internal.pageSize.getWidth() - 12, 15, { align: "right" });
+  doc.setTextColor(20, 33, 31); return doc;
+}
+function pdfFooter(doc) { const n = doc.getNumberOfPages(); for (let i = 1; i <= n; i++) { doc.setPage(i); doc.setFontSize(7); doc.setTextColor(115, 132, 127); doc.text(`Document interne — ${i}/${n}`, doc.internal.pageSize.getWidth() - 12, doc.internal.pageSize.getHeight() - 6, { align: "right" }); } }
+ACTIONS["export-annuaire"] = d => exportData("annuaire", d.fmt);
+ACTIONS["export-prospects"] = d => exportData("prospects", d.fmt);
+ACTIONS["export-dossiers"] = d => exportData("dossiers", d.fmt);
+ACTIONS["export"] = d => exportData(d.kind, d.fmt);
+ACTIONS["pdf-dossier"] = async d => {
+  const x = readDossierForm() || S.dossiers.get(d.id); const e = x.entreprise || {}; const Q = questionnaires();
+  const doc = pdfDoc(`Analyse des besoins — ${x.numero}`); let y = 30;
+  doc.setFontSize(14); doc.setFont("helvetica", "bold"); doc.text(x.entrepriseNom || "", 12, y); y += 6;
+  doc.setFont("helvetica", "normal"); doc.setFontSize(9); doc.text([e.activite, e.secteur, [e.adresse, e.quartier, e.ville].filter(Boolean).join(", ")].filter(Boolean).join(" · "), 12, y); y += 4;
+  const at = (head, body) => { doc.autoTable({ startY: y + 2, head: [head], body, styles: { fontSize: 8.5 }, headStyles: { fillColor: [11, 93, 87] }, margin: { left: 12, right: 12 } }); y = doc.lastAutoTable.finalY + 4; };
+  at(["Élément", "Valeur"], [["RCCM / IFU", [e.rccm, e.ifu].filter(Boolean).join(" / ") || "—"], ["Effectif", e.effectif ?? "—"], ["Chiffre d'affaires", e.chiffreAffaires != null ? fmtFcfa(e.chiffreAffaires) : "—"], ["Interlocuteur", x.interlocuteur || "—"], ["Statut du dossier", x.statut], ["Branches", (x.branches || []).map(b => BRANCHES[b]).join(", ")]]);
+  for (const b of x.branches || []) at([BRANCHES[b], "Réponse"], (Q[b] || []).map(q => [q, ((x.reponses || {})[b] || {})[q] || "—"]));
+  if ((x.capitaux || []).length) at(["Capital", "Branche", "Montant"], x.capitaux.map(r => [r.libelle || "", BRANCHES[r.branche] || "", fmtFcfa(r.montant)]));
+  at(["Garanties souhaitées", "Franchises"], [[x.garanties || "—", x.franchises || "—"]]);
+  if ((x.contratsExistants || []).length) at(["Assureur", "Branche", "Police", "Échéance", "Prime"], x.contratsExistants.map(r => [r.assureur || "", BRANCHES[r.branche] || "", r.police || "", r.echeance || "", fmtFcfa(r.prime)]));
+  if ((x.sinistres || []).length) at(["Date", "Branche", "Nature", "Montant", "Statut"], x.sinistres.map(r => [r.date || "", BRANCHES[r.branche] || "", r.nature || "", fmtFcfa(r.montant), r.statut || ""]));
+  pdfFooter(doc); await saveFile(`${x.numero}.pdf`, doc.output("blob"));
+};
+
+/* ---------- Administration ---------- */
+VIEWS.admin = function () {
+  const role = S.isAdmin ? "Administrateur" : S.canWrite ? "Commercial" : "Lecture seule";
+  const p = S.params; const Q = questionnaires();
+  const roles = `<div class="panel"><div class="panel-h"><h3>Authentification et droits d'accès</h3></div><div class="panel-b stack small">
+    <p>Connexion par compte claude.ai. Votre rôle : <b>${role}</b>.</p>
+    <div class="table-wrap"><table><thead><tr><th>Rôle</th><th>Niveau de partage</th><th>Droits</th></tr></thead><tbody>
+      <tr><td><b>Administrateur</b></td><td>Propriétaire ou Éditeur</td><td>Tout, y compris paramètres, sauvegardes, restauration, exports confidentiels, suppression de fiches</td></tr>
+      <tr><td><b>Commercial</b></td><td>Contributeur</td><td>Annuaire, prospection, agenda, dossiers d'assurance, import, export de l'annuaire</td></tr>
+      <tr><td><b>Lecture seule</b></td><td>Lecteur / Commentateur</td><td>Annuaire public uniquement ; aucune donnée de prospection ni de dossier client</td></tr></tbody></table></div>
+    <p class="muted">Les droits sont appliqués par la base de données elle-même (règles d'accès) et non seulement par l'interface. Pour ajouter un collaborateur, utilisez le menu « Partager » de l'application sur claude.ai et choisissez son niveau.</p></div></div>`;
+  if (!S.isAdmin) return `<div class="page-head"><div><div class="eyebrow">Module 7</div><h1>Administration</h1></div></div>${roles}`;
+  const params = `<div class="panel"><div class="panel-h"><h3>Rappels automatiques et paramètres</h3></div><div class="panel-b"><form id="par-form" class="grid g2">
+    <label>Alerte avant une relance (jours)<input id="par-rel" inputmode="numeric" value="${esc(p.rappelRelanceJours)}"></label>
+    <label>Alerte avant un rendez-vous (jours)<input id="par-rdv" inputmode="numeric" value="${esc(p.rappelRdvJours)}"></label>
+    <label>Alertes avant échéance de contrat (jours, séparés par des virgules)<input id="par-ech" value="${esc((p.echeanceJours || []).join(", "))}"></label>
+    <label>Taux de commission par défaut (%)<input id="par-taux" inputmode="decimal" value="${esc(p.tauxCommissionDefaut)}"></label>
+    <label class="span2">Signature des e-mails<textarea id="par-sig" rows="3">${esc(p.signature)}</textarea></label>
+    <label class="span2">Mention d'opposition ajoutée aux e-mails de prospection<textarea id="par-opp" rows="3">${esc(p.mentionOpposition)}</textarea></label>
+    <div class="span-all"><button type="submit" class="primary">Enregistrer les paramètres</button></div></form></div></div>`;
+  const quest = `<div class="panel"><div class="panel-h"><h3>Questionnaires par branche</h3><span class="muted small">une question par ligne</span></div><div class="panel-b"><form id="q-form" class="grid g2">${Object.entries(BRANCHES).map(([k, l]) => `<label>${esc(l)}<textarea id="qq-${k}" rows="5">${esc((Q[k] || []).join("\n"))}</textarea></label>`).join("")}<div class="span-all actions"><button type="submit" class="primary">Enregistrer les questionnaires</button><button type="button" data-act="q-reset">Rétablir les questionnaires par défaut</button></div></form></div></div>`;
+  const exps = `<div class="panel"><div class="panel-h"><h3>Exports</h3></div><div class="panel-b"><div class="table-wrap"><table><tbody>${[["annuaire", "Annuaire public (filtres de l'annuaire appliqués)"], ["prospects", "Suivi de prospection (confidentiel)"], ["activites", "Journal des activités (confidentiel)"], ["dossiers", "Dossiers et contrats (confidentiel)"]].map(([k, l]) => `<tr><td>${esc(l)}</td><td class="r" style="white-space:nowrap"><button type="button" class="sm" data-act="export" data-kind="${k}" data-fmt="csv">CSV</button> <button type="button" class="sm" data-act="export" data-kind="${k}" data-fmt="xlsx">Excel</button> <button type="button" class="sm" data-act="export" data-kind="${k}" data-fmt="pdf">PDF</button></td></tr>`).join("")}</tbody></table></div><p class="muted small" style="margin-top:8px">Chaque export est inscrit au journal des modifications.</p></div></div>`;
+  const backups = `<div class="panel"><div class="panel-h"><h3>Sauvegardes</h3><div class="actions"><button type="button" class="sm primary" data-act="backup">Créer une sauvegarde</button><label class="btn sm" style="flex-direction:row;cursor:pointer">Restaurer un fichier<input type="file" id="restore-file" accept=".json" hidden></label></div></div>${S.sauvegardes.length ? `<div class="table-wrap"><table><thead><tr><th>Date</th><th>Contenu</th><th>Auteur</th><th></th></tr></thead><tbody>${S.sauvegardes.map(b => `<tr><td>${fmtDateTime(b.date)}</td><td class="small">${esc(Object.entries(b.counts || {}).map(([k, v]) => `${v} ${k}`).join(", "))}</td><td class="small">${esc(personName(b.auteur))}</td><td class="r" style="white-space:nowrap"><button type="button" class="sm" data-act="backup-dl" data-id="${esc(b.id)}">Télécharger</button> <button type="button" class="sm" data-act="backup-restore" data-id="${esc(b.id)}">Restaurer</button> <button type="button" class="sm ghost" data-act="backup-del" data-id="${esc(b.id)}">Supprimer</button></td></tr>`).join("")}</tbody></table></div>` : `<div class="panel-b"><p class="muted small">Aucune sauvegarde. Une sauvegarde copie l'ensemble des données (annuaire, prospection, activités, dossiers, paramètres) dans un espace réservé aux administrateurs ; vous pouvez aussi la télécharger au format JSON.</p></div>`}</div>`;
+  const rgpd = `<div class="panel"><div class="panel-h"><h3>Protection des données</h3></div><div class="panel-b stack small">
+    <p>Séparation stricte : les fiches entreprises (données publiques) sont lisibles par tous les utilisateurs de l'application ; le suivi commercial, les activités et les dossiers clients sont stockés dans des collections distinctes, illisibles pour les comptes en lecture seule.</p>
+    <p>Les refus de prospection sont datés, bloquent les propositions d'e-mail et sont signalés dans les listes. Référence : loi n° 2017-20 du 20 avril 2018 portant Code du numérique (livre V, protection des données à caractère personnel) et autorité de contrôle APDP. La déclaration du traitement auprès de l'APDP reste à effectuer par le cabinet.</p>
+    <p class="muted">Pour effacer les données personnelles d'un responsable (droit à l'effacement), modifiez la fiche et videz les champs Responsable et E-mail, puis supprimez les activités concernées.</p></div></div>`;
+  return `<div class="page-head"><div><div class="eyebrow">Module 7</div><h1>Administration</h1><p class="sub">Droits d'accès, paramètres des rappels, questionnaires, exports, sauvegardes et journal des modifications.</p></div></div>
+  <div class="stack"><div class="grid g2">${roles}${rgpd}</div>${params}${quest}<div class="grid g2">${exps}${backups}</div>
+  <div class="panel"><div class="panel-h"><h3>Journal des modifications</h3><input id="aud-q" type="search" placeholder="Filtrer (action, fiche…)" value="${esc(S.f.aq || "")}" style="width:240px"></div>${auditTable(S.audit.filter(a => !S.f.aq || norm(JSON.stringify(a)).includes(norm(S.f.aq))))}</div></div>`;
+};
+function auditTable(rows) {
+  if (!rows.length) return `<div class="panel-b"><p class="muted small">Aucune opération enregistrée.</p></div>`;
+  resolveProfiles(rows.map(r => r.auteur));
+  return `<div class="table-wrap"><table><thead><tr><th>Date</th><th>Utilisateur</th><th>Action</th><th>Élément</th><th class="hide-sm">Détail</th></tr></thead><tbody>${rows.slice(0, 300).map(a => { const ch = a.details && a.details.changes ? Object.entries(a.details.changes).map(([k, v]) => `${k} : ${JSON.stringify(v.avant)} → ${JSON.stringify(v.apres)}`).join(" ; ") : a.details && Object.keys(a.details).length ? JSON.stringify(a.details) : ""; return `<tr><td class="small num" style="white-space:nowrap">${fmtDateTime(a.ts)}</td><td class="small">${esc(personName(a.auteur))}</td><td>${esc(a.action)}</td><td class="small">${esc((a.cible && a.cible.label) || "")}<div class="cell-sub">${esc((a.cible && a.cible.col) || "")}</div></td><td class="hide-sm small muted" style="max-width:420px;overflow-wrap:anywhere">${esc(ch.slice(0, 400))}</td></tr>`; }).join("")}</tbody></table></div>`;
+}
+VIEWS.admin.after = function () {
+  const aq = $("#aud-q"); if (aq) aq.addEventListener("input", debounce(() => { S.f.aq = aq.value; render(true); }, 250));
+  const pf = $("#par-form"); if (pf) pf.addEventListener("submit", async ev => { ev.preventDefault(); S.formDirty = false;
+    const next = { ...S.params, rappelRelanceJours: toNum($("#par-rel").value) ?? 1, rappelRdvJours: toNum($("#par-rdv").value) ?? 1, echeanceJours: $("#par-ech").value.split(",").map(toNum).filter(n => n != null && n >= 0).sort((a, b) => b - a), tauxCommissionDefaut: toNum($("#par-taux").value) ?? 15, signature: $("#par-sig").value, mentionOpposition: $("#par-opp").value };
+    await saveParams(next, "paramètres modifiés"); });
+  const qf = $("#q-form"); if (qf) qf.addEventListener("submit", async ev => { ev.preventDefault(); S.formDirty = false; const q = {}; for (const k of Object.keys(BRANCHES)) q[k] = $("#qq-" + k).value.split("\n").map(s => s.trim()).filter(Boolean); await saveParams({ ...S.params, questionnaires: q }, "questionnaires modifiés"); });
+  const rf = $("#restore-file"); if (rf) rf.addEventListener("change", async () => { try { const j = JSON.parse(await rf.files[0].text()); await restoreBackup(j); } catch (e) { toast("Fichier de sauvegarde illisible.", true); } });
+};
+async function saveParams(next, action) {
+  if (!requireWrite()) return;
+  try { await withRetry(() => S.db.doc("config/parametres").set(clean(next))); S.params = next; logAudit(action, { col: "config", id: "parametres", label: "Paramètres" }); toast("Paramètres enregistrés."); render(true); }
+  catch (e) { toast(e.code === "invalid_argument" ? "Seuls les administrateurs peuvent modifier les paramètres." : dbErr(e), true); }
+}
+ACTIONS["q-reset"] = () => saveParams({ ...S.params, questionnaires: null }, "questionnaires réinitialisés");
+
+/* ---------- Sauvegarde / restauration ---------- */
+const BACKUP_COLS = ["entreprises", "prospects", "activites", "dossiers", "config", "meta"];
+async function collectAll() {
+  const data = {};
+  for (const c of BACKUP_COLS) { const snap = await S.db.collection(c).get(); data[c] = {}; snap.docs.forEach(d => { data[c][d.id] = d.data(); }); }
+  return { app: "Tadagbé Business CRM", version: APP_VERSION, date: nowIso(), auteur: S.me.id, data };
+}
+ACTIONS["backup"] = async (d, btn) => {
+  if (!S.isAdmin) return; btn.disabled = true; toast("Sauvegarde en cours…");
+  try {
+    const dump = await collectAll(); const txt = JSON.stringify(dump); const CH = 200000; const parts = Math.ceil(txt.length / CH); const bid = "b" + Date.now().toString(36);
+    for (let i = 0; i < parts; i++) await withRetry(() => S.db.collection("sauvegardes").doc(`${bid}-p${i}`).set({ type: "part", backup: bid, i, data: txt.slice(i * CH, (i + 1) * CH) }));
+    const counts = Object.fromEntries(Object.entries(dump.data).map(([k, v]) => [k, Object.keys(v).length]));
+    await S.db.collection("sauvegardes").doc(bid).set({ type: "index", date: dump.date, auteur: S.me.id, parts, taille: txt.length, counts });
+    logAudit("sauvegarde", { col: "sauvegardes", id: bid, label: "Sauvegarde complète" }, counts); toast("Sauvegarde créée.");
+  } catch (e) { toast(dbErr(e), true); }
+  btn.disabled = false;
+};
+async function loadBackup(bid) {
+  const idx = S.sauvegardes.find(b => b.id === bid); let txt = "";
+  for (let i = 0; i < idx.parts; i++) { const s = await S.db.collection("sauvegardes").doc(`${bid}-p${i}`).get(); txt += s.data().data; }
+  return JSON.parse(txt);
+}
+ACTIONS["backup-dl"] = async d => { try { const j = await loadBackup(d.id); await saveFile(`tadagbe-sauvegarde-${j.date.slice(0, 10)}.json`, JSON.stringify(j, null, 1)); } catch (e) { toast("Lecture de la sauvegarde impossible.", true); } };
+ACTIONS["backup-restore"] = async d => { try { await restoreBackup(await loadBackup(d.id)); } catch (e) { toast("Lecture de la sauvegarde impossible.", true); } };
+ACTIONS["backup-del"] = async d => { if (!await confirmBox("Supprimer la sauvegarde", "Cette sauvegarde sera définitivement supprimée.", "Supprimer")) return; const idx = S.sauvegardes.find(b => b.id === d.id); for (let i = 0; i < idx.parts; i++) await S.db.collection("sauvegardes").doc(`${d.id}-p${i}`).delete().catch(() => {}); await S.db.collection("sauvegardes").doc(d.id).delete(); logAudit("sauvegarde supprimée", { col: "sauvegardes", id: d.id, label: fmtDateTime(idx.date) }); };
+async function restoreBackup(j) {
+  if (!S.isAdmin) { toast("Restauration réservée aux administrateurs.", true); return; }
+  if (!j || j.app !== "Tadagbé Business CRM" || !j.data) { toast("Ce fichier n'est pas une sauvegarde de Tadagbé Business CRM.", true); return; }
+  const n = Object.values(j.data).reduce((s, c) => s + Object.keys(c).length, 0);
+  if (!await confirmBox("Restaurer la sauvegarde", `Restaurer ${n} documents de la sauvegarde du ${fmtDateTime(j.date)} ? Les fiches existantes portant le même identifiant seront remplacées ; les fiches créées depuis seront conservées.`, "Restaurer", false)) return;
+  let done = 0; toast("Restauration en cours…");
+  for (const [c, docs] of Object.entries(j.data)) { if (!BACKUP_COLS.includes(c)) continue; for (const [id, body] of Object.entries(docs)) { try { await withRetry(() => S.db.collection(c).doc(id).set(body)); done++; } catch (e) { } } }
+  logAudit("restauration", { col: "sauvegardes", id: "restauration", label: `Sauvegarde du ${j.date}` }, { documents: done }); toast(`${done} document(s) restauré(s).`);
+}
+
+/* ---------- Feuille de route ---------- */
+VIEWS.feuille = function () {
+  const ok = ["Annuaire des entreprises : fiches complètes (raison sociale, activité, secteur, adresse, quartier, GPS, téléphone, e-mail, site, responsable, RCCM, IFU, effectif, chiffre d'affaires, source, licence, date de vérification)", "Recherche plein texte (nom, activité, quartier, téléphone, IFU, RCCM) et filtres par ville, secteur, statut, source, opposition, « mes prospects »", "Carte interactive des entreprises colorées par statut (fond Natural Earth, sans tuiles externes)", "Couverture Cotonou et Porto-Novo, référentiel des 77 communes et 12 départements pour l'extension nationale", "Import Excel, CSV, GeoJSON / JSON OpenStreetMap (Overpass) et Overture Maps, avec correspondance des colonnes, aperçu et contrôle des doublons", "Détection des doublons (IFU, RCCM, téléphone 8/10 chiffres, e-mail, nom normalisé, proximité GPS) et fusion des fiches", "Pipeline des 13 statuts de prospection, attribution aux commerciaux", "Journal des appels, e-mails, rendez-vous, comptes rendus et notes, avec prochaines relances", "Agenda commercial et rappels configurables (relances, rendez-vous, échéances), compteur d'alertes", "Propositions d'e-mails personnalisées (modèles et rédaction assistée par Claude), validation humaine obligatoire, aucun envoi automatique", "Refus de prospection daté, bloquant et tracé", "Dossiers d'assurance créés depuis la fiche avec reprise automatique des données, questionnaires par branche personnalisables, capitaux, garanties, franchises, contrats existants, sinistres, références de documents, synthèse PDF", "Saisie du contrat souscrit (compagnie, police, effet, échéance, prime, commission, garanties, paiement) et conversion automatique en client", "Tableau de bord : indicateurs, entonnoir, résultats par ville, secteur et commercial, primes et commissions réalisées / prévisionnelles", "Base de données persistante partagée, authentification claude.ai, rôles administrateur / commercial / lecture appliqués par la base", "Journal des modifications, sauvegardes et restauration, exports CSV / Excel / PDF journalisés", "Séparation stricte données publiques / données confidentielles", "Interface responsive ordinateur, tablette, smartphone ; thème clair et sombre"];
+  const todo = [["Module 1", ["Collecte automatique planifiée depuis Overpass / Overture (nécessite un serveur ou une tâche planifiée ; l'environnement actuel bloque ces hôtes)", "Intégration optionnelle de Google Places API côté serveur : stockage limité au place_id, affichage des détails à la demande, conformément aux conditions de Google", "Connexion aux registres officiels (RCCM, IFU) si une source réutilisable est ouverte", "Fond de carte détaillé (rues) via un serveur de tuiles autorisé"]],
+    ["Module 2", ["Envoi d'e-mails depuis l'application (après validation) via la messagerie du cabinet", "Notifications push / e-mail des rappels", "Synchronisation avec un agenda externe (Google, Outlook)"]],
+    ["Module 3", ["Dépôt de fichiers (pièces jointes) avec stockage confidentiel chiffré", "Éditeur de questionnaires avec types de champs (nombre, liste, oui/non)"]],
+    ["Module 4", ["Annuaire des compagnies d'assurance partenaires", "Préparation et envoi des demandes de cotation", "Comparatif des offres (primes, garanties, exclusions, franchises) et tableau comparatif PDF"]],
+    ["Module 5", ["Fiche client consolidée multi-contrats, avenants, encaissements et quittances", "Rappels de renouvellement par e-mail au client"]],
+    ["Module 7", ["Gestion fine des utilisateurs dans l'application (aujourd'hui via le menu Partager)", "Sauvegardes automatiques planifiées", "Purge automatique des données au-delà des durées de conservation", "Hébergement dédié du cabinet si besoin (au-delà de quelques milliers de fiches par collection)"]]];
+  return `<div class="page-head"><div><div class="eyebrow">Prototype ${APP_VERSION}</div><h1>Feuille de route</h1><p class="sub">Ce qui fonctionne dans cette version et ce qui reste à développer.</p></div></div>
+  <div class="grid g2"><div class="panel"><div class="panel-h"><h3>Opérationnel</h3><span class="pill s-ok">${ok.length}</span></div><div class="panel-b"><ul class="roadmap">${ok.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div></div>
+  <div class="panel"><div class="panel-h"><h3>À développer</h3></div><div class="panel-b stack">${todo.map(([m, xs]) => `<div><div class="eyebrow">${esc(m)}</div><ul class="roadmap">${xs.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>`).join("")}</div></div></div>`;
+};
+
+/* ---------- Démarrage ---------- */
+async function boot() {
+  S.route = parseHash(); renderNav();
+  let c = window.claude; for (let i = 0; i < 20 && !(c && c.use); i++) { await new Promise(r => setTimeout(r, 100)); c = window.claude; }
+  if (!c || !c.use) { S.dbMissing = true; S.ready = true; render(true); return; }
+  const use = n => c.use(n).catch(() => null);
+  const [db, user, downloads, sample] = await Promise.all([use("db"), use("user"), use("downloads"), use("sample")]);
+  Object.assign(S, { db, user, downloads, sample });
+  if (user) {
+    const me = await user.me(); S.me = me;
+    S.isAdmin = !!(await user.canEdit());
+    const cw = await user.can("data.write");
+    S.canWrite = !!db && (S.isAdmin || cw === true || (cw === null && !!me.id));
+  }
+  if (!db) S.dbMissing = true; else subscribe();
+  S.ready = true; render(true);
+}
+setInterval(() => { if (S.ready && S.canWrite) resolveProfiles([...S.prospects.values()].map(p => p.commercial).concat([...S.activites.values()].map(a => a.auteur))); }, 4000);
+boot();
+
+</script>
