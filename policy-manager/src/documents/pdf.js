@@ -7,12 +7,15 @@ const WIN = new Set([..."€‚ƒ„…†‡ˆ‰Š‹ŒŽ‘’“”•–—
 const MAP = { " ": " ", " ": " ", "−": "-", "→": "->", "≠": "<>", "≤": "<=", "≥": ">=", "✓": "OK", "²": "²", "‑": "-" };
 function txt(s) { return String(s ?? "").replace(/./gsu, ch => { if (MAP[ch] !== undefined) return MAP[ch]; const c = ch.codePointAt(0); return (c < 0x80 || (c >= 0xa0 && c <= 0xff) || WIN.has(c) || c === 10) ? ch : "?"; }); }
 
+// Concaténation compatible Node.js et navigateur.
+function concat(c) { if (typeof Buffer !== "undefined" && Buffer.concat) return Buffer.concat(c); let n = 0; c.forEach(x => n += x.length); const o = new Uint8Array(n); let p = 0; c.forEach(x => { o.set(x, p); p += x.length; }); return o; }
+
 const C = { encre: "#1d2733", accent: "#0f5c4d", gris: "#5b6670", ligne: "#c9d1d6", fond: "#eef3f1", alerte: "#9a3412", fondAlerte: "#fff4ed" };
 
 function rendre(model) {
   return new Promise((resolve, reject) => {
     const doc = new PDFDocument({ size: "A4", margins: { top: 62, bottom: 62, left: 54, right: 54 }, bufferPages: true, info: { Title: txt(`${model.meta.titre} ${model.meta.numero}`), Author: "Tadagbé Policy Manager", Subject: txt(model.meta.titre) } });
-    const chunks = []; doc.on("data", c => chunks.push(c)); doc.on("end", () => resolve(Buffer.concat(chunks))); doc.on("error", reject);
+    const chunks = []; doc.on("data", c => chunks.push(c)); doc.on("end", () => resolve(concat(chunks))); doc.on("error", reject);
     const W = doc.page.width - doc.page.margins.left - doc.page.margins.right, L = doc.page.margins.left;
     const bas = () => doc.page.height - doc.page.margins.bottom;
     const place = h => { if (doc.y + h > bas()) doc.addPage(); };

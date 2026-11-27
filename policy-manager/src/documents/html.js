@@ -34,13 +34,14 @@ html{background:#d9dfe3}body{max-width:794px;margin:16px auto;background:#fff;pa
 .entete{display:flex;justify-content:space-between;font-size:8pt;color:#5b6670;border-bottom:1px solid #c9d1d6;margin-bottom:10px}.pied{margin-top:24px;font-size:8pt;color:#5b6670;border-top:1px solid #c9d1d6;padding-top:6px}
 @media print{html{background:#fff}body{box-shadow:none;margin:0;max-width:none}}</style></head><body>${fil ? `<div class="fil"><span>${esc(fil)}</span></div>` : ""}<div class="entete"><span>${esc(model.meta.titre)} — ${esc(model.meta.numero)}${model.meta.fictif ? " — DONNÉES FICTIVES" : ""}</span><span>Aperçu avant téléchargement</span></div>${corps(model)}<div class="pied">${esc(model.meta.pied || "")}</div></body></html>`;
 }
+const octets = t => typeof Buffer !== "undefined" ? Buffer.from(t, "utf8") : new TextEncoder().encode(t);
 function word(model) {
   const fil = model.meta.filigrane;
-  return Buffer.from(`﻿<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word" xmlns="http://www.w3.org/TR/REC-html40"><head><meta charset="utf-8"><title>${esc(model.meta.titre)}</title>
+  return octets(`﻿<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word" xmlns="http://www.w3.org/TR/REC-html40"><head><meta charset="utf-8"><title>${esc(model.meta.titre)}</title>
 <!--[if gte mso 9]><xml><w:WordDocument><w:View>Print</w:View><w:Zoom>100</w:Zoom></w:WordDocument></xml><![endif]-->
 <style>@page Section1{size:595.3pt 841.9pt;margin:56pt 50pt 56pt 50pt;mso-header-margin:28pt;mso-footer-margin:28pt;mso-header:h1;mso-footer:f1}div.Section1{page:Section1}${CSS}p.MsoHeader,p.MsoFooter{font-size:8pt;color:#5b6670}</style></head>
 <body><div class="Section1">${fil ? `<p class="alerte" style="text-align:center;font-size:14pt">${esc(fil)}</p>` : ""}${corps(model)}
 <div style="mso-element:header" id="h1"><p class="MsoHeader">${esc(model.meta.titre)} — ${esc(model.meta.numero)}${fil ? " — " + esc(fil) : ""}</p></div>
-<div style="mso-element:footer" id="f1"><p class="MsoFooter">${esc(model.meta.pied || "")} — Page <span style="mso-field-code:' PAGE '"></span> / <span style="mso-field-code:' NUMPAGES '"></span></p></div></div></body></html>`, "utf8");
+<div style="mso-element:footer" id="f1"><p class="MsoFooter">${esc(model.meta.pied || "")} — Page <span style="mso-field-code:' PAGE '"></span> / <span style="mso-field-code:' NUMPAGES '"></span></p></div></div></body></html>`);
 }
 module.exports = { pageApercu, word };

@@ -6,6 +6,15 @@ Application entièrement en français, montants en **FCFA (XOF)**, installable c
 
 > Tadagbé est un **intermédiaire (courtier)**, pas une compagnie d'assurance. Le logiciel n'invente ni clause validée, ni tarif officiel, ni agrément : tout ce qui n'est pas justifié reste au stade de projet ou de simulation.
 
+## Version en ligne (sans installation)
+
+Une démonstration complète tourne directement dans le navigateur, sous forme d'artifact privé claude.ai : https://claude.ai/artifact/Rh7jBCTvrCRj9ooYNDE2Hm
+
+- Le même code métier (`src/`) s'exécute dans la page : SQLite via sql.js, PDF via pdfkit. La base est enregistrée automatiquement dans le stockage de l'artifact.
+- Données fictives et comptes de démonstration affichés sur l'écran de connexion.
+- C'est une version de démonstration : connexion simplifiée, champs non chiffrés, un seul utilisateur à la fois conseillé (la dernière sauvegarde l'emporte). La production doit utiliser le serveur ci-dessous.
+- Construction : `node artifact/build.js` → `artifact/dist/policy-manager.html` ; test : `node tests/artifact-e2e.js <dossier contenant sql.js et pdfkit extraits>`.
+
 ## Installation
 
 Prérequis : **Node.js 22.13 ou plus récent** (ou Node 24 LTS). Aucune base de données à installer : SQLite est intégré à Node.js.
