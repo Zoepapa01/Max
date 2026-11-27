@@ -9,6 +9,7 @@ const scr = s => s.replace(/<\/script/gi, "<\\/script");
 const css = R("public/styles.css") + `
 #tpm-stockage{position:fixed;left:max(12px,env(safe-area-inset-left,0px));bottom:calc(10px + env(safe-area-inset-bottom,0px));z-index:45;font-size:.75rem;padding:4px 10px;border-radius:999px;background:var(--surface2);color:var(--muted);border:1px solid var(--line);max-width:70vw}
 #tpm-stockage.ok{color:var(--ok);background:var(--okbg)}#tpm-stockage.attente{color:var(--warn);background:var(--warnbg)}#tpm-stockage.erreur{color:var(--bad);background:var(--badbg)}
+.login{padding-bottom:56px}main{padding-bottom:70px}
 code{font-family:ui-monospace,Consolas,monospace;font-size:.85em;background:var(--surface2);padding:1px 4px;border-radius:4px}`;
 const page = `<title>Tadagbé Policy Manager</title>
 <meta name="theme-color" content="#0f5c4d">

@@ -78,10 +78,22 @@ ACT["liste-suppr"] = (d, el) => el.closest("tr").remove();
 function bandeauEnv() { $("#env").innerHTML = S.env === "test" ? `<div class="bandeau">ENVIRONNEMENT DE TEST — données fictives uniquement — aucune valeur contractuelle</div>` : ""; }
 function vueLogin(msg) {
   bandeauEnv();
+  if (LOCAL) return vueProfils(msg);
   $("#app").innerHTML = `<div class="login"><div class="panel"><h1>Tadagbé Policy Manager</h1><p class="muted small">Gestion technique des contrats, tarification, coassurance et polices. Tadagbé est un courtier : il n'est pas une compagnie d'assurance.</p>
-  ${msg ? `<div class="banner warn">${esc(msg)}</div>` : ""}${LOCAL ? `<div class="banner info small"><b>Version de démonstration en ligne</b> (données fictives). Comptes : ${LOCAL.comptes.map(c => `<code>${esc(c)}</code>`).join(", ")} — mot de passe <code>${esc(LOCAL.motDePasse)}</code>.<br>Commencez par <code>commercial</code>, puis <code>gestionnaire</code> pour le placement et <code>validateur</code> pour les validations.</div>` : ""}<form id="login-form">${formulaire([{ k: "login", l: "Identifiant", req: true }, { k: "mot_de_passe", l: "Mot de passe", t: "password", req: true }], {}, 1)}<button class="primary mt" type="submit" style="width:100%">Se connecter</button></form></div></div>`;
+  ${msg ? `<div class="banner warn">${esc(msg)}</div>` : ""}<form id="login-form">${formulaire([{ k: "login", l: "Identifiant", req: true }, { k: "mot_de_passe", l: "Mot de passe", t: "password", req: true }], {}, 1)}<button class="primary mt" type="submit" style="width:100%">Se connecter</button></form></div></div>`;
   $("#login-form").onsubmit = async e => { e.preventDefault(); try { const r = await api("POST", "/api/auth/login", lire(e.target)); S.me = r.utilisateur; S.csrf = r.csrf; S.env = r.environnement; await demarrer(); } catch (err) { toast(err.message, true); } };
 }
+/* Version en ligne : accès sans code. Le lien est privé et protégé par le compte claude.ai ; on choisit simplement son profil. */
+const AIDE_ROLE = { administrateur: "Tout l'application, utilisateurs et paramètres", commercial: "Clients, dossiers, sites, biens et garanties", gestionnaire: "Placement entre assureurs, signatures et paiement", technique: "Tarifs, garanties et paramètres de tarification", validateur: "Validations, conformité et mise en vigueur", partenaire: "Vue limitée d'une compagnie d'assurance" };
+async function vueProfils(msg) {
+  const dernier = LOCAL.dernierProfil();
+  if (dernier && !msg && !S._autoTente) { S._autoTente = true; try { return await entrer(dernier); } catch { /* profil disparu : on affiche la liste */ } }
+  $("#app").innerHTML = `<div class="login"><div class="panel"><h1>Tadagbé Policy Manager</h1><p class="muted small">Choisissez votre profil pour entrer. Aucun identifiant ni mot de passe n'est demandé : l'accès est protégé par votre lien privé claude.ai.</p>${msg ? `<div class="banner info">${esc(msg)}</div>` : ""}<div id="profils" class="grid mt"><div class="muted">Chargement…</div></div><p class="small muted mt">Données fictives de démonstration. Votre choix est mémorisé pour les prochaines ouvertures.</p></div></div>`;
+  const ps = await LOCAL.profils();
+  $("#profils").innerHTML = ps.map(p => `<button type="button" class="${p.login === dernier ? "primary" : ""}" data-act="entrer" data-login="${esc(p.login)}" style="justify-content:flex-start;text-align:left;width:100%;padding:10px 12px"><span><b>${esc(p.nom)}</b><br><span class="small" style="opacity:.8">${esc(AIDE_ROLE[p.role] || p.role)}</span></span></button>`).join("");
+}
+async function entrer(login) { const r = await LOCAL.entrer(login); S.me = r.utilisateur; S.csrf = r.csrf; S.env = r.environnement; await demarrer(); }
+ACT.entrer = d => entrer(d.login);
 async function demarrer() {
   if (!S.me) { try { const r = await api("GET", "/api/auth/moi"); S.me = r.utilisateur; S.csrf = r.csrf; S.env = r.environnement; } catch { return; } }
   bandeauEnv();
@@ -92,7 +104,7 @@ function vueMotDePasse(force) {
   $("#app").innerHTML = `<div class="login"><div class="panel"><h1>Changer le mot de passe</h1>${force ? `<div class="banner warn">Votre mot de passe est provisoire : choisissez-en un nouveau (10 caractères minimum, majuscule, minuscule et chiffre).</div>` : ""}<form id="mdp">${formulaire([{ k: "ancien", l: "Mot de passe actuel", t: "password", req: true }, { k: "nouveau", l: "Nouveau mot de passe", t: "password", req: true }], {}, 1)}<button class="primary mt" type="submit">Enregistrer</button></form></div></div>`;
   $("#mdp").onsubmit = async e => { e.preventDefault(); try { await api("POST", "/api/auth/mot-de-passe", lire(e.target)); S.me.doit_changer = false; toast("Mot de passe modifié."); await demarrer(); } catch (err) { toast(err.message, true); } };
 }
-ACT.logout = async () => { await api("POST", "/api/auth/logout", {}); S.me = null; vueLogin("Vous êtes déconnecté."); };
+ACT.logout = async () => { await api("POST", "/api/auth/logout", {}); S.me = null; if (LOCAL) LOCAL.oublierProfil(); vueLogin(LOCAL ? "Vous avez quitté votre profil. Choisissez-en un pour revenir." : "Vous êtes déconnecté."); };
 ACT.menu = () => $("nav.side").classList.toggle("open");
 
 /* ---------- Routage ---------- */
@@ -104,7 +116,7 @@ async function route() {
   const vue = VUES[v] ? v : "tableau";
   $("#app").innerHTML = `<div class="burger"><b>Policy Manager</b><button type="button" data-act="menu" aria-label="Menu">☰ Menu</button></div><div class="shell"><nav class="side"><div class="marque">Tadagbé<br>Policy Manager<small>Module technique du courtier</small></div>
   ${NAV.filter(n => peut(n[2])).map(n => `<a href="#/${n[0]}" class="${n[0] === vue ? "on" : ""}">${esc(n[1])}</a>`).join("")}
-  <div class="moi"><b>${esc(S.me.nom)}</b><br>${esc(S.meta.roles[S.me.role])}<br><a href="#/compte">Mon compte</a> · <a href="#" data-act="logout">Déconnexion</a></div></nav><main id="main"><div class="chargement">Chargement…</div></main></div>`;
+  <div class="moi"><b>${esc(S.me.nom)}</b><br>${esc(S.meta.roles[S.me.role])}<br>${LOCAL ? "" : `<a href="#/compte">Mon compte</a> · `}<a href="#" data-act="logout">${LOCAL ? "Changer de profil" : "Déconnexion"}</a></div></nav><main id="main"><div class="chargement">Chargement…</div></main></div>`;
   try { $("#main").innerHTML = await VUES[vue](id, onglet); window.scrollTo(0, 0); if (VUES[vue].apres) VUES[vue].apres(); } catch (e) { $("#main").innerHTML = `<div class="banner bad">${esc(e.message)}</div>`; }
 }
 window.addEventListener("hashchange", route);
@@ -471,4 +483,4 @@ VUES.audit = async () => { const a = await api("GET", "/api/audit?limite=500"); 
 
 /* ---------- Démarrage ---------- */
 if (!LOCAL && "serviceWorker" in navigator) window.addEventListener("load", () => navigator.serviceWorker.register("/sw.js").catch(() => {}));
-demarrer().then(() => { if (!S.me) vueLogin(); });
+demarrer().then(() => { if (!S.me && !LOCAL) vueLogin(); });

@@ -158,8 +158,21 @@
     return traiter((opts.method || "GET").toUpperCase(), url, opts.body, opts.headers);
   };
 
+  const CLE_PROFIL = "tpm_profil";
   window.TPM_LOCAL = {
-    comptes: ["admin", "commercial", "gestionnaire", "technique", "validateur", "alpha"], motDePasse: "Demo-Tadagbe-2026",
+    async profils() { await PRET; return req("./db").all("SELECT login, nom, role FROM utilisateurs WHERE actif=1 ORDER BY CASE role WHEN 'commercial' THEN 1 WHEN 'gestionnaire' THEN 2 WHEN 'validateur' THEN 3 WHEN 'technique' THEN 4 WHEN 'administrateur' THEN 5 ELSE 6 END, nom"); },
+    // Entrée sans code : ouvre une session pour le profil choisi (le lien de l'artifact est déjà privé).
+    async entrer(login) {
+      await PRET; const db = req("./db"); const sec = SHIMS["./securite"];
+      const u = db.one("SELECT * FROM utilisateurs WHERE login=? AND actif=1", login); if (!u) throw new Error("Profil introuvable.");
+      db.run("UPDATE utilisateurs SET doit_changer=0, echecs=0, bloque_jusqua=NULL WHERE id=?", u.id);
+      const t = sec.token(), csrf = sec.token(); db.run("INSERT INTO sessions(jeton_hash, utilisateur_id, csrf, expire_le) VALUES (?,?,?,?)", sec.sha256(t), u.id, csrf, new Date(Date.now() + 30 * 864e5).toISOString());
+      S.audit(u, "connexion.sans_code", "utilisateur", u.id); memoriser(t); try { localStorage.setItem(CLE_PROFIL, login); } catch {}
+      planifier();
+      return { utilisateur: { id: u.id, login: u.login, nom: u.nom, role: u.role, compagnie_id: u.compagnie_id, doit_changer: false }, csrf, environnement: cfg.ENV };
+    },
+    dernierProfil() { try { return localStorage.getItem(CLE_PROFIL); } catch { return null; } },
+    oublierProfil() { try { localStorage.removeItem(CLE_PROFIL); } catch {} },
     texte: async url => (await traiter("GET", url)).text(),
     async telecharger(id) {
       const r = await traiter("GET", `/api/documents/${id}/telecharger`); if (!r.ok) throw new Error((await r.json()).erreur);
